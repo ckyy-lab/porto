@@ -485,44 +485,6 @@
                 </div>
                 <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-bold text-xs px-3 py-1.5 rounded-full shadow-xs" data-i18n="proj1_date">Mar – Apr 2026</span>
               </div>
-
-              <!-- Real Screenshots Container with Graceful Fallback -->
-              <div class="relative z-10 max-w-md mx-auto w-full">
-                <!-- Dual Screenshot Preview -->
-                <div class="grid grid-cols-2 gap-2 group-hover:scale-[1.02] transition-transform">
-                  <!-- Screenshot 1 -->
-                  <div class="relative bg-white dark:bg-[#112019] rounded-xl overflow-hidden border border-gray-200 dark:border-[#1F3D30] shadow-md h-28 flex items-center justify-center">
-                    <img 
-                      src="assets/images/mbg-anomaly.png" 
-                      alt="MBG Anomaly Ratio by Province Screenshot" 
-                      loading="lazy" 
-                      class="w-full h-full object-cover object-top"
-                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
-                    <!-- Fallback if file not yet uploaded -->
-                    <div class="hidden flex flex-col items-center justify-center text-center p-2 w-full h-full bg-[#F3F4F0] dark:bg-[#172B22]">
-                      <svg class="w-5 h-5 text-amber-brand mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
-                      <span class="text-[10px] font-bold text-forest dark:text-white">Anomaly Ratio</span>
-                      <span class="text-[9px] text-slate dark:text-white/60">mbg-anomaly.png</span>
-                    </div>
-                  </div>
-                  <!-- Screenshot 2 -->
-                  <div class="relative bg-white dark:bg-[#112019] rounded-xl overflow-hidden border border-gray-200 dark:border-[#1F3D30] shadow-md h-28 flex items-center justify-center">
-                    <img 
-                      src="assets/images/mbg-density.png" 
-                      alt="MBG Catering Distribution Density Screenshot" 
-                      loading="lazy" 
-                      class="w-full h-full object-cover object-top"
-                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
-                    <!-- Fallback if file not yet uploaded -->
-                    <div class="hidden flex flex-col items-center justify-center text-center p-2 w-full h-full bg-[#F3F4F0] dark:bg-[#172B22]">
-                      <svg class="w-5 h-5 text-forest dark:text-[#64D8A4] mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path></svg>
-                      <span class="text-[10px] font-bold text-forest dark:text-white">Density vs Cost</span>
-                      <span class="text-[9px] text-slate dark:text-white/60">mbg-density.png</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="absolute -right-12 -bottom-12 w-44 h-44 rounded-full bg-amber-brand/20 blur-xl pointer-events-none"></div>
             </div>
 
             <!-- Card Content Body -->
@@ -536,14 +498,10 @@
                 </p>
 
                 <!-- Metric Summary Strip (Consistent & Verified) -->
-                <div class="grid grid-cols-3 gap-2 pt-2">
+                <div class="grid grid-cols-2 gap-2 pt-2">
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
                     <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj1_stat1_label">Records</span>
                     <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">5,420</span>
-                  </div>
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj1_stat2_label">[ISI: Label Metrik 94.8%]</span>
-                    <span class="text-sm font-extrabold text-amber-brand">94.8%</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
                     <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj1_stat3_label">Provinces</span>
@@ -588,44 +546,6 @@
                 <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-bold px-3 py-1.5 rounded-full" data-i18n="proj2_badge">ERP &amp; BPMN</span>
                 <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-bold text-xs px-3 py-1.5 rounded-full shadow-xs" data-i18n="proj2_date">May – Jul 2026</span>
               </div>
-
-              <!-- Real Screenshots Container -->
-              <div class="relative z-10 max-w-md mx-auto w-full">
-                <!-- Dual Screenshot Preview -->
-                <div class="grid grid-cols-2 gap-2 group-hover:scale-[1.02] transition-transform">
-                  <!-- Screenshot 1: Odoo Dashboard -->
-                  <div class="relative bg-white dark:bg-[#112019] rounded-xl overflow-hidden border border-gray-200 dark:border-[#1F3D30] shadow-md h-28 flex items-center justify-center">
-                    <img 
-                      src="assets/images/erp-dashboard.png" 
-                      alt="Odoo 17 Enterprise Dashboard Screenshot" 
-                      loading="lazy" 
-                      class="w-full h-full object-cover object-top"
-                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
-                    <!-- Fallback -->
-                    <div class="hidden flex flex-col items-center justify-center text-center p-2 w-full h-full bg-[#F3F4F0] dark:bg-[#172B22]">
-                      <svg class="w-5 h-5 text-forest dark:text-[#64D8A4] mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path></svg>
-                      <span class="text-[10px] font-bold text-forest dark:text-white">Odoo 17</span>
-                      <span class="text-[9px] text-slate dark:text-white/60">Dashboard</span>
-                    </div>
-                  </div>
-                  <!-- Screenshot 2: BPMN Model -->
-                  <div class="relative bg-white dark:bg-[#112019] rounded-xl overflow-hidden border border-gray-200 dark:border-[#1F3D30] shadow-md h-28 flex items-center justify-center p-1">
-                    <img 
-                      src="assets/images/erp-produce-to-stock.png" 
-                      alt="BPMN 2.0 Process Diagram Screenshot" 
-                      loading="lazy" 
-                      class="w-full h-full object-contain"
-                      onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');">
-                    <!-- Fallback -->
-                    <div class="hidden flex flex-col items-center justify-center text-center p-2 w-full h-full bg-[#F3F4F0] dark:bg-[#172B22]">
-                      <svg class="w-5 h-5 text-amber-brand mb-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                      <span class="text-[10px] font-bold text-forest dark:text-white">BPMN 2.0</span>
-                      <span class="text-[9px] text-slate dark:text-white/60">Flow Diagram</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="absolute -left-12 -bottom-12 w-44 h-44 rounded-full bg-forest/20 blur-xl pointer-events-none"></div>
             </div>
 
             <!-- Card Content Body -->
