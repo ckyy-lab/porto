@@ -281,6 +281,63 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // 6. Copy Email Button in Footer
+  const copyEmailBtn = document.getElementById('copy-email-btn');
+  if (copyEmailBtn) {
+    const EMAIL_ADDRESS = 'vickyjunihendri@gmail.com';
+    const labelSpan = copyEmailBtn.querySelector('[data-i18n="footer_copy_email"]');
+    let resetTimer = null;
+
+    function copyFallback(text) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      let success = false;
+      try {
+        success = document.execCommand('copy');
+      } catch (err) {
+        success = false;
+      }
+      document.body.removeChild(textarea);
+      return success;
+    }
+
+    function showCopiedFeedback() {
+      if (!labelSpan) return;
+      const isIndonesian = document.documentElement.lang === 'id';
+      labelSpan.textContent = isIndonesian ? 'Tersalin!' : 'Copied!';
+
+      if (resetTimer) clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => {
+        const currentLang = document.documentElement.lang === 'id' ? 'id' : 'en';
+        const dict = window.i18nManager ? window.i18nManager.getDictionary(currentLang) : null;
+        labelSpan.textContent = (dict && dict.footer_copy_email) || (currentLang === 'id' ? 'Salin Email' : 'Copy Email');
+        resetTimer = null;
+      }, 2000);
+    }
+
+    copyEmailBtn.addEventListener('click', async () => {
+      let copied = false;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+          await navigator.clipboard.writeText(EMAIL_ADDRESS);
+          copied = true;
+        } catch (err) {
+          copied = copyFallback(EMAIL_ADDRESS);
+        }
+      } else {
+        copied = copyFallback(EMAIL_ADDRESS);
+      }
+      if (copied) {
+        showCopiedFeedback();
+      }
+    });
+  }
+
   // Open modal from URL query parameter (e.g. ?modal=modal-mbg)
   const urlParams = new URLSearchParams(window.location.search);
   const targetModal = urlParams.get('modal');

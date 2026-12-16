@@ -23,10 +23,11 @@
       nav_skills: 'Skills',
       nav_cv: 'CV',
       nav_contact: 'Contact Me',
+      nav_settings: 'Settings',
       
       // Hero
       hero_badge: 'Hello There!',
-      hero_headline: 'I\'m <span class="italic text-amber-brand underline decoration-amber-brand decoration-wavy decoration-2 underline-offset-8">Vicky Juni Hendri</span>, Information Systems Student Focused on Data & BI.',
+      hero_headline: 'I\'m <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Information Systems Student Focused on <span class="whitespace-nowrap">Data &amp; BI.</span>',
       hero_bio: 'Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. I turn operational data into KPI dashboards and insights using Python, SQL, and BI tools.',
       hero_location: 'Depok, Indonesia',
       hero_cta_projects: 'View My Projects',
@@ -92,6 +93,7 @@
       proj1_desc: 'Interactive BI dashboard turning 5,000+ operational records across 38 provinces into KPI insights; engineered data cleaning and ETL pipelines, and built geographic allocation heatmaps with high-frequency drill-down filters.',
       proj1_cta: 'View Case Study',
       proj_cta: 'View Case Study',
+      proj_live_demo: 'Live App ↗',
       
       proj2_badge: 'ERP & BPMN',
       proj2_date: 'May – Jul 2026',
@@ -161,6 +163,7 @@
       certificates_tag: '05 • Credentials',
       certificates_heading: 'Certificates',
       certificates_sub: 'Short courses and credentials in data and AI fundamentals.',
+      cert_verify: 'Verify credential',
       
       // Skills (06)
       skills_tag: '06 • Competency Toolkit',
@@ -192,6 +195,7 @@
       footer_tag: 'Let\'s Collaborate',
       footer_heading: 'Let\'s turn data into <span class="italic text-amber-brand">decisions.</span>',
       footer_desc: 'Open for internships, Business Intelligence analyst roles, and process modeling collaborations.',
+      footer_copy_email: 'Copy Email',
       footer_credits: 'Designed with "The Friendly Analyst" System • Urbanist & Tailwind',
       footer_copyright: '© 2026 Vicky Juni Hendri. All rights reserved. Depok, Indonesia.',
       
@@ -237,6 +241,7 @@
       mbg_modal_live_btn: 'Open Live Streamlit App ↗',
       mbg_source_code_btn: 'Source Code ↗',
       mbg_live_demo: 'Live Streamlit App ↗',
+      mbg_overview_zoom: 'Full Dashboard Overview (Click to enlarge)',
       
       // ERP Modal
       erp_modal_title: 'ERP Supply Chain Implementation – B2RP Collection',
@@ -285,10 +290,11 @@
       nav_skills: 'Keahlian',
       nav_cv: 'CV',
       nav_contact: 'Hubungi Saya',
+      nav_settings: 'Pengaturan',
       
       // Hero
       hero_badge: 'Halo Semuanya!',
-      hero_headline: 'Saya <span class="italic text-amber-brand underline decoration-amber-brand decoration-wavy decoration-2 underline-offset-8">Vicky Juni Hendri</span>, Mahasiswa Sistem Informasi Berfokus pada Data & BI.',
+      hero_headline: 'Saya <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Mahasiswa Sistem Informasi Fokus pada <span class="whitespace-nowrap">Data &amp; BI.</span>',
       hero_bio: 'Mahasiswa S1 Sistem Informasi dengan pengalaman langsung dalam analisis data, Business Intelligence, dan analisis proses bisnis. Saya mentransformasikan data operasional menjadi dasbor KPI dan wawasan strategis menggunakan Python, SQL, dan tools BI.',
       hero_location: 'Depok, Indonesia',
       hero_cta_projects: 'Lihat Proyek Saya',
@@ -354,6 +360,7 @@
       proj1_desc: 'Dasbor BI interaktif yang mengubah 5.000+ catatan operasional di 38 provinsi menjadi wawasan KPI; merancang alur pembersihan dan ETL data, serta membangun heatmap alokasi geografis dengan filter drill-down.',
       proj1_cta: 'Lihat Studi Kasus',
       proj_cta: 'Lihat Studi Kasus',
+      proj_live_demo: 'Live App ↗',
       
       proj2_badge: 'ERP & BPMN',
       proj2_date: 'Mei – Jul 2026',
@@ -423,6 +430,7 @@
       certificates_tag: '05 • Kredensial',
       certificates_heading: 'Sertifikat',
       certificates_sub: 'Kursus singkat dan kredensial dalam dasar-dasar data dan AI.',
+      cert_verify: 'Verifikasi kredensial',
       
       // Skills (06)
       skills_tag: '06 • Toolkit Kompetensi',
@@ -454,6 +462,7 @@
       footer_tag: 'Mari Berkolaborasi',
       footer_heading: 'Mari ubah data menjadi <span class="italic text-amber-brand">keputusan.</span>',
       footer_desc: 'Terbuka untuk posisi magang, peran analis Business Intelligence, dan kolaborasi pemodelan proses bisnis.',
+      footer_copy_email: 'Salin Email',
       footer_credits: 'Dirancang dengan Sistem "The Friendly Analyst" • Urbanist & Tailwind',
       footer_copyright: '© 2026 Vicky Juni Hendri. Hak cipta dilindungi. Depok, Indonesia.',
       
@@ -499,6 +508,7 @@
       mbg_modal_live_btn: 'Buka Live Streamlit App ↗',
       mbg_source_code_btn: 'Kode Sumber ↗',
       mbg_live_demo: 'Live Streamlit App ↗',
+      mbg_overview_zoom: 'Tampilan Lengkap Dasbor (Klik untuk memperbesar)',
       
       // ERP Modal
       erp_modal_title: 'Implementasi Supply Chain ERP – B2RP Collection',

@@ -64,7 +64,7 @@
 <body class="bg-[#F8F8F5] dark:bg-[#0C1511] text-ink dark:text-[#F2F5F3] antialiased selection:bg-amber-brand selection:text-ink transition-colors duration-300">
 
   <!-- TOP FLOATING NAVBAR -->
-  <header class="fixed top-5 left-0 right-0 z-50 px-4 sm:px-6 max-w-[1240px] mx-auto">
+  <header class="fixed top-4 left-0 right-0 z-50 px-4 sm:px-6 max-w-6xl mx-auto">
     <nav class="bg-forest dark:bg-[#0D2218] text-white rounded-full px-5 sm:px-7 py-3 flex items-center justify-between shadow-[0_8px_30px_rgba(18,67,46,0.18)] dark:shadow-[0_8px_32px_rgba(0,0,0,0.6)] border border-[#1b563d]/40 dark:border-[#1E4A34] backdrop-blur-md transition-colors">
       <!-- Brand Logo -->
       <a class="flex items-center gap-2.5 group" href="#hero">
@@ -154,7 +154,7 @@
 
       <div class="pt-4 border-t border-white/15 flex flex-col gap-3">
         <div class="flex items-center justify-between">
-          <span class="text-xs text-white/70 font-semibold uppercase tracking-wider">Settings</span>
+          <span class="text-xs text-white/70 font-semibold uppercase tracking-wider" data-i18n="nav_settings">Settings</span>
           <div class="flex items-center gap-2">
             <!-- Language toggle inside mobile menu -->
             <div class="flex items-center bg-black/30 rounded-full p-0.5 border border-white/15 text-xs font-bold">
@@ -183,10 +183,10 @@
 
   <main>
     <!-- HERO SECTION -->
-    <section class="pt-32 pb-16 md:pt-44 md:pb-24 max-w-[1240px] mx-auto px-6" id="hero">
+    <section class="pt-24 pb-12 lg:pt-28 lg:pb-16 max-w-6xl mx-auto px-6" id="hero">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
         <!-- Left Column (58%) -->
-        <div class="lg:col-span-7 flex flex-col items-start space-y-6">
+        <div class="lg:col-span-7 flex flex-col items-start space-y-4 lg:space-y-5">
           <!-- Selection Box Intro Badge -->
           <div class="relative inline-block border-2 border-dashed border-forest dark:border-amber-brand/70 px-4 py-1.5 rounded-[4px] bg-white/80 dark:bg-[#12211A]/80 shadow-xs">
             <!-- 4 tiny orange corner handles -->
@@ -201,12 +201,12 @@
           </div>
 
           <!-- Headline (with accessible contrast on light background) -->
-          <h1 class="text-ink dark:text-white text-4xl sm:text-5xl lg:text-[62px] font-black leading-[1.08] tracking-tight">
-            I'm <span class="italic text-amber-contrast dark:text-amber-brand underline decoration-amber-contrast dark:decoration-amber-brand decoration-wavy decoration-2 underline-offset-8">Vicky Juni Hendri</span>, Information Systems Student Focused on Data &amp; BI.
+          <h1 class="text-ink dark:text-white text-3xl sm:text-4xl lg:text-[46px] xl:text-[52px] font-black leading-[1.2] tracking-tight" data-i18n-html="hero_headline">
+            I'm <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Information Systems Student Focused on <span class="whitespace-nowrap">Data &amp; BI.</span>
           </h1>
 
           <!-- Bio Paragraph -->
-          <p class="text-slate dark:text-[#9BA9A2] text-lg lg:text-[19px] leading-relaxed max-w-xl font-normal" data-i18n="hero_bio">
+          <p class="text-slate dark:text-[#9BA9A2] text-base lg:text-[17px] leading-relaxed max-w-xl font-normal" data-i18n="hero_bio">
             Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. I turn operational data into KPI dashboards and insights using Python, SQL, and BI tools.
           </p>
 
@@ -249,7 +249,7 @@
 
         <!-- Right Column (42%): Portrait Composition with Blobs & Stickers -->
         <div class="lg:col-span-5 flex justify-center lg:justify-end relative">
-          <div class="relative w-full max-w-[440px] aspect-[4/5] flex items-center justify-center">
+          <div class="relative w-full max-w-[340px] lg:max-w-[360px] xl:max-w-[400px] aspect-[4/5] flex items-center justify-center">
             <!-- Amber Background Blob -->
             <div class="absolute inset-0 bg-gradient-to-tr from-amber-brand to-amber-soft rounded-[42%_58%_70%_30%/45%_45%_55%_55%] opacity-95 shadow-[0_20px_40px_rgba(255,168,0,0.25)] transform rotate-2"></div>
             <!-- Subtle Inner Pattern -->
@@ -352,7 +352,7 @@
     </div>
 
     <!-- SECTION 1: ABOUT & KPI BADGE CARDS (01) -->
-    <section class="py-24 max-w-[1240px] mx-auto px-6" id="about">
+    <section class="py-14 lg:py-16 max-w-6xl mx-auto px-6" id="about">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
         <!-- Bio Summary Left -->
         <div class="lg:col-span-5 space-y-6">
@@ -392,7 +392,7 @@
               <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             </div>
             <div class="my-5">
-              <div class="text-5xl font-black text-amber-brand tracking-tight">
+              <div class="text-3xl lg:text-4xl font-black text-amber-brand tracking-tight">
                 <span class="kpi-counter" data-target="3.84" data-decimal="true">3.84</span>
               </div>
               <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi1_label">GPA / 4.00 Scale</div>
@@ -407,7 +407,7 @@
               <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             </div>
             <div class="my-5">
-              <div class="text-5xl font-black text-amber-brand tracking-tight">
+              <div class="text-3xl lg:text-4xl font-black text-amber-brand tracking-tight">
                 <span class="kpi-counter" data-target="5000" data-suffix="+">5,000+</span>
               </div>
               <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi2_label">Operational Records Analyzed</div>
@@ -422,7 +422,7 @@
               <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             </div>
             <div class="my-5">
-              <div class="text-5xl font-black text-amber-brand tracking-tight">
+              <div class="text-3xl lg:text-4xl font-black text-amber-brand tracking-tight">
                 <span class="kpi-counter" data-target="2">2</span>
               </div>
               <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi3_label">Academic Projects</div>
@@ -447,15 +447,15 @@
     </section>
 
     <!-- SECTION 2: FEATURED PROJECTS (02) -->
-    <section class="py-20 bg-white dark:bg-[#101C16] border-y border-gray-200/80 dark:border-[#1F3D30] transition-colors" id="projects">
-      <div class="max-w-[1240px] mx-auto px-6">
+    <section class="py-14 lg:py-16 bg-white dark:bg-[#101C16] border-y border-gray-200/80 dark:border-[#1F3D30] transition-colors" id="projects">
+      <div class="max-w-6xl mx-auto px-6">
         <!-- Section Header -->
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 lg:mb-10 gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
               <span data-i18n="projects_tag">02 • Featured Case Studies</span>
             </div>
-            <h2 class="text-3xl md:text-5xl font-black text-ink dark:text-white" data-i18n-html="projects_heading">
+            <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white" data-i18n-html="projects_heading">
               High-Impact <span class="italic text-amber-brand">Data &amp; Systems</span> Projects
             </h2>
           </div>
@@ -467,7 +467,7 @@
           <!-- Project 1: MBG Dashboard (With Real Screenshots / Graceful Fallback) -->
           <div class="bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 group">
             <!-- Mockup / Real Screenshot Header -->
-            <div class="h-64 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
+            <div class="h-52 lg:h-56 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
               <!-- Real Project Cover Background -->
               <img 
                 src="assets/images/cover-mbg.png" 
@@ -488,7 +488,7 @@
             </div>
 
             <!-- Card Content Body -->
-            <div class="p-8 flex flex-col flex-1 justify-between space-y-6">
+            <div class="p-6 flex flex-col flex-1 justify-between space-y-6">
               <div class="space-y-3">
                 <h3 class="text-2xl font-black text-ink dark:text-white group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj1_title">
                   Business Intelligence Dashboard – Nutritious Meal Program (MBG)
@@ -500,11 +500,11 @@
                 <!-- Metric Summary Strip (Consistent & Verified) -->
                 <div class="grid grid-cols-2 gap-2 pt-2">
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj1_stat1_label">Records</span>
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj1_stat1_label">Records</span>
                     <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">5,420</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj1_stat3_label">Provinces</span>
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj1_stat3_label">Provinces</span>
                     <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">38</span>
                   </div>
                 </div>
@@ -518,12 +518,17 @@
                   <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Pandas</span>
                   <span class="bg-amber-brand text-ink text-xs font-extrabold px-3 py-1.5 rounded-full">Plotly Geo</span>
                 </div>
-                <button type="button" data-open-modal="modal-mbg" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-bold text-sm px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm">
-                  <span data-i18n="proj_cta">View Case Study</span>
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                    <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
-                  </svg>
-                </button>
+                <div class="flex items-center gap-2.5">
+                  <button type="button" data-open-modal="modal-mbg" aria-label="View MBG Dashboard Case Study" class="flex-1 inline-flex items-center justify-between bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-bold text-sm px-5 sm:px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
+                    <span data-i18n="proj_cta">View Case Study</span>
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                  </button>
+                  <a href="https://dashboard-mbg-kelompok-4.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Live MBG Streamlit App in a new tab" class="inline-flex items-center justify-center bg-amber-brand hover:bg-amber-soft text-ink font-extrabold text-sm px-4 py-3 rounded-full whitespace-nowrap transition-all duration-200 shadow-sm hover:shadow" data-i18n="proj_live_demo">
+                    Live App ↗
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -531,7 +536,7 @@
           <!-- Project 2: ERP Implementation -->
           <div class="bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 group">
             <!-- Mockup / Real Screenshot Header -->
-            <div class="h-64 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
+            <div class="h-52 lg:h-56 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
               <!-- Real Project Cover Background -->
               <img 
                 src="assets/images/cover-erp.png" 
@@ -549,7 +554,7 @@
             </div>
 
             <!-- Card Content Body -->
-            <div class="p-8 flex flex-col flex-1 justify-between space-y-6">
+            <div class="p-6 flex flex-col flex-1 justify-between space-y-6">
               <div class="space-y-3">
                 <h3 class="text-2xl font-black text-ink dark:text-white group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj2_title">
                   ERP Supply Chain Implementation – B2RP Collection
@@ -561,15 +566,15 @@
                 <!-- Metric Summary Strip (Verified ERP Results) -->
                 <div class="grid grid-cols-3 gap-2 pt-2">
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj2_stat1_label">Core Modules</span>
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj2_stat1_label">Core Modules</span>
                     <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">4</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj2_stat2_label">BOM Validation</span>
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj2_stat2_label">BOM Validation</span>
                     <span class="text-sm font-extrabold text-amber-brand">100%</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-[10px] text-slate dark:text-white/60 block" data-i18n="proj2_stat3_label">Business UAT</span>
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj2_stat3_label">Business UAT</span>
                     <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">100%</span>
                   </div>
                 </div>
@@ -597,8 +602,8 @@
     </section>
 
     <!-- SECTION 3: ACHIEVEMENT SPOTLIGHT (03) -->
-    <section class="py-20 max-w-[1240px] mx-auto px-6" id="achievement">
-      <div class="bg-gradient-to-r from-forest via-forest-dark to-[#092217] dark:from-[#0E281C] dark:via-[#091D14] dark:to-[#05110B] rounded-[32px] p-8 md:p-12 text-white shadow-xl relative overflow-hidden border border-[#1b563d] dark:border-[#1E4E37]">
+    <section class="py-12 lg:py-16 max-w-6xl mx-auto px-6" id="achievement">
+      <div class="bg-gradient-to-r from-forest via-forest-dark to-[#092217] dark:from-[#0E281C] dark:via-[#091D14] dark:to-[#05110B] rounded-[32px] p-6 md:p-9 text-white shadow-xl relative overflow-hidden border border-[#1b563d] dark:border-[#1E4E37]">
         <!-- Background Decorative Accents -->
         <div class="absolute -right-20 -top-20 w-80 h-80 rounded-full bg-amber-brand/10 blur-3xl pointer-events-none"></div>
         <div class="absolute right-12 bottom-0 w-32 h-32 bg-amber-brand opacity-10 rounded-full pointer-events-none"></div>
@@ -633,20 +638,20 @@
     </section>
 
     <!-- SECTION 4: LEADERSHIP & EXPERIENCE (04) -->
-    <section class="py-20 bg-white dark:bg-[#101C16] border-y border-gray-200/80 dark:border-[#1F3D30] transition-colors" id="experience">
-      <div class="max-w-[1240px] mx-auto px-6">
+    <section class="py-14 lg:py-16 bg-white dark:bg-[#101C16] border-y border-gray-200/80 dark:border-[#1F3D30] transition-colors" id="experience">
+      <div class="max-w-6xl mx-auto px-6">
         <!-- Section Header -->
-        <div class="mb-14">
+        <div class="mb-8 lg:mb-10">
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
             <span data-i18n="exp_tag">04 • Organizational Timeline</span>
           </div>
-          <h2 class="text-3xl md:text-5xl font-black text-ink dark:text-white" data-i18n-html="exp_heading">
+          <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white" data-i18n-html="exp_heading">
             Leadership &amp; <span class="italic text-amber-brand">Organizational</span> Impact
           </h2>
         </div>
 
         <!-- Vertical Timeline -->
-        <div class="relative border-l-2 border-forest/30 dark:border-emerald-600/30 ml-4 md:ml-8 space-y-12">
+        <div class="relative border-l-2 border-forest/30 dark:border-emerald-600/30 ml-4 md:ml-8 space-y-6 lg:space-y-8">
           <!-- Experience 1 -->
           <div class="relative pl-8 md:pl-12 group">
             <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-brand border-4 border-forest dark:border-[#101C16] shadow-sm group-hover:scale-125 transition-transform"></div>
@@ -738,13 +743,13 @@
     </section>
 
     <!-- SECTION 5: CERTIFICATES -->
-    <section class="py-24 max-w-[1240px] mx-auto px-6" id="certificates">
+    <section class="py-14 lg:py-16 max-w-6xl mx-auto px-6" id="certificates">
       <!-- Section Header -->
-      <div class="mb-14">
+      <div class="mb-8 lg:mb-10">
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
           <span data-i18n="certificates_tag">05 • Credentials</span>
         </div>
-        <h2 class="text-3xl md:text-5xl font-black text-ink dark:text-white mb-3" data-i18n="certificates_heading">
+        <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white mb-3" data-i18n="certificates_heading">
           Certificates
         </h2>
         <p class="text-slate dark:text-[#9BA9A2] text-base" data-i18n="certificates_sub">
@@ -753,7 +758,7 @@
       </div>
 
       <!-- 2x2 Grid Desktop, 1 Column Mobile -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8" role="list">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-6" role="list">
         <!-- Certificate 1 -->
         <article role="listitem" class="bg-white dark:bg-[#12211A] rounded-3xl p-6 sm:p-7 border border-gray-200 dark:border-[#1F3D30] shadow-none flex flex-col sm:flex-row gap-5 lg:gap-6 items-start transition-colors">
           <!-- Thumbnail (Left, 4:3, 12px radius, 1px border) -->
@@ -780,7 +785,7 @@
                 Jul 22, 2026
               </p>
               <div class="mt-1">
-                <a href="https://www.credly.com/badges/bdfafea2-83ac-4ade-8fbc-e3ac549908e1" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors">
+                <a href="https://www.credly.com/badges/bdfafea2-83ac-4ade-8fbc-e3ac549908e1" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors" data-i18n="cert_verify">
                   Verify credential
                 </a>
               </div>
@@ -905,7 +910,7 @@
                 Jun 15, 2026 • Valid until Jun 15, 2029
               </p>
               <div class="mt-1">
-                <a href="https://dicoding.com/certificates/ERZRLV4VMZYV" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors">
+                <a href="https://dicoding.com/certificates/ERZRLV4VMZYV" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors" data-i18n="cert_verify">
                   Verify credential
                 </a>
               </div>
@@ -926,12 +931,12 @@
     </section>
 
     <!-- SECTION 6: SKILLS MATRIX (06) -->
-    <section class="py-24 max-w-[1240px] mx-auto px-6" id="skills">
-      <div class="text-center max-w-2xl mx-auto mb-16">
+    <section class="py-14 lg:py-16 max-w-6xl mx-auto px-6" id="skills">
+      <div class="text-center max-w-2xl mx-auto mb-10">
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
           <span data-i18n="skills_tag">06 • Competency Toolkit</span>
         </div>
-        <h2 class="text-3xl md:text-5xl font-black text-ink dark:text-white mb-4" data-i18n-html="skills_heading">
+        <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white mb-4" data-i18n-html="skills_heading">
           Technical &amp; <span class="italic text-amber-brand">Analytical</span> Capabilities
         </h2>
         <p class="text-slate dark:text-[#9BA9A2] text-base" data-i18n="skills_sub">
@@ -953,7 +958,7 @@
             
             <!-- Sub-group: Core -->
             <div class="mb-4">
-              <span class="text-[11px] font-black uppercase tracking-wider text-forest dark:text-[#64D8A4] block mb-2" data-i18n="skill_core_badge">Core &amp; Hands-on</span>
+              <span class="text-xs font-black uppercase tracking-wider text-forest dark:text-[#64D8A4] block mb-2" data-i18n="skill_core_badge">Core &amp; Hands-on</span>
               <div class="flex flex-wrap gap-1.5">
                 <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">SQL</span>
                 <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">Python</span>
@@ -967,7 +972,7 @@
 
             <!-- Sub-group: Learning / In Progress -->
             <div>
-              <span class="text-[11px] font-black uppercase tracking-wider text-amber-contrast dark:text-amber-brand block mb-2" data-i18n="skill_learning_badge">Learning / In Progress</span>
+              <span class="text-xs font-black uppercase tracking-wider text-amber-contrast dark:text-amber-brand block mb-2" data-i18n="skill_learning_badge">Learning / In Progress</span>
               <div class="flex flex-wrap gap-1.5">
                 <span class="bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-300 font-semibold text-xs px-2.5 py-1 rounded-full border border-amber-200 dark:border-amber-800/40">Power BI (In Progress)</span>
                 <span class="bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-300 font-semibold text-xs px-2.5 py-1 rounded-full border border-amber-200 dark:border-amber-800/40">Looker (In Progress)</span>
@@ -1055,18 +1060,18 @@
   </main>
 
   <!-- SECTION 6: FOOTER / CTA -->
-  <footer class="bg-forest dark:bg-[#081810] text-white pt-20 pb-12 relative overflow-hidden transition-colors" id="contact">
+  <footer class="bg-forest dark:bg-[#081810] text-white pt-14 pb-8 relative overflow-hidden transition-colors" id="contact">
     <!-- Diagonal Orange Wedge Accent -->
     <div class="absolute top-0 right-0 w-32 h-32 bg-amber-brand -mr-16 -mt-16 rotate-45 pointer-events-none"></div>
 
-    <div class="max-w-[1240px] mx-auto px-6 relative z-10">
+    <div class="max-w-6xl mx-auto px-6 relative z-10">
       <!-- Big CTA Banner -->
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-16 border-b border-white/15">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-8 pb-10 border-b border-white/15">
         <div class="space-y-3 max-w-xl">
           <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-brand text-ink font-black text-xs uppercase tracking-wider">
             <span data-i18n="footer_tag">Let's Collaborate</span>
           </div>
-          <h2 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-tight" data-i18n-html="footer_heading">
+          <h2 class="text-3xl md:text-4xl font-black tracking-tight leading-tight" data-i18n-html="footer_heading">
             Let's turn data into <span class="italic text-amber-brand">decisions.</span>
           </h2>
           <p class="text-white/70 text-base" data-i18n="footer_desc">
@@ -1074,14 +1079,23 @@
           </p>
         </div>
 
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+        <div class="flex flex-col sm:flex-row sm:flex-wrap lg:justify-end items-stretch sm:items-center gap-3">
           <!-- Email Button -->
-          <a class="bg-white hover:bg-softwhite text-forest font-bold text-base px-8 py-4 rounded-full flex items-center justify-center gap-3 transition-all duration-200 shadow-lg hover:scale-105" href="mailto:vickyjunihendri@gmail.com">
-            <svg class="w-5 h-5 text-forest" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <a class="bg-white hover:bg-softwhite text-forest font-bold text-base px-6 py-3.5 rounded-full flex items-center justify-center gap-3 transition-all duration-200 shadow-lg hover:scale-105" href="mailto:vickyjunihendri@gmail.com">
+            <svg class="w-5 h-5 text-forest shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
             <span>vickyjunihendri@gmail.com</span>
           </a>
+
+          <!-- Copy Email Button -->
+          <button type="button" id="copy-email-btn" aria-label="Copy email address vickyjunihendri@gmail.com" class="bg-white/10 hover:bg-white/20 dark:bg-white/10 dark:hover:bg-white/20 text-white font-bold text-sm px-5 py-3.5 rounded-full border border-white/25 flex items-center justify-center gap-2 transition-all duration-200 cursor-pointer whitespace-nowrap">
+            <svg class="w-4 h-4 text-amber-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" stroke-linecap="round" stroke-linejoin="round"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span data-i18n="footer_copy_email">Copy Email</span>
+          </button>
 
           <!-- Social Icons (GitHub points to https://github.com/ckyy-lab as required) -->
           <div class="flex items-center justify-center gap-3">
@@ -1267,7 +1281,7 @@
                 <div class="absolute inset-0 bg-black/25 group-hover:bg-black/10 transition-colors flex items-end p-3">
                   <span class="text-xs font-bold text-white bg-black/70 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-1.5 shadow">
                     <svg class="w-3.5 h-3.5 text-amber-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path></svg>
-                    Full Dashboard Overview (Click to enlarge)
+                    <span data-i18n="mbg_overview_zoom">Full Dashboard Overview (Click to enlarge)</span>
                   </span>
                 </div>
               </div>
