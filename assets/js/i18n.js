@@ -50,11 +50,15 @@
       // About (01)
       about_tag: '01 • About Vicky',
       about_heading: 'Translating complex operational workflows into <span class="text-amber-brand italic">actionable</span> intelligence.',
-      about_bio: 'As an Information Systems undergraduate at Universitas Pembangunan Nasional "Veteran" Jakarta, I combine data analytical rigor with end-to-end business process modeling. My core focus lies in extracting raw records from databases, conducting meticulous ETL pipelines, and synthesizing them into intuitive executive dashboards.',
+      about_bio: 'I combine data analytical rigor with end-to-end business process modeling. My core focus lies in extracting raw records from databases, conducting structured ETL pipelines, and synthesizing them into intuitive executive dashboards.',
       edu_tag: 'Education',
       edu_degree: 'B.Sc. Information Systems',
       edu_school: 'Universitas Pembangunan Nasional "Veteran" Jakarta',
-      edu_details: 'Aug 2024 – Present • Coursework: BI, Database Systems, Supply Chain Management',
+      edu_period: 'Aug 2024 – Present',
+      edu_coursework_label: 'Relevant Coursework',
+      edu_cw_1: 'Business Intelligence',
+      edu_cw_2: 'Database Systems',
+      edu_cw_3: 'Supply Chain Management',
       
       // KPI Badges
       kpi1_title: 'Academic Performance',
@@ -171,19 +175,17 @@
       skills_sub: 'A balanced synergy of technical scripting, database queries, enterprise process modeling, and cross-functional leadership.',
       
       skill_group1_title: 'Technical Stack',
-      skill_core_badge: 'Core & Hands-on',
-      skill_learning_badge: 'Learning / In Progress',
       skill_group2_title: 'Business & Process',
       skill_group3_title: 'Demonstrated Soft Skills',
       
       skill_soft1_title: 'Cross-Functional Team Leadership',
-      skill_soft1_desc: 'Led a 4-member independent election supervisory team auditing campus-wide democratic voting transparency.',
+      skill_soft1_desc: 'Audited voting transparency for 4-member supervisory team.',
       skill_soft2_title: 'Operational Coordination & Logistics',
-      skill_soft2_desc: 'Orchestrated asset staging, resource allocations, and vendor logistics for dozens of student organizations at UKM EXPO.',
+      skill_soft2_desc: 'Managed facility & vendor logistics for dozens of student orgs.',
       skill_soft3_title: 'Stakeholder Engagement & Mentorship',
-      skill_soft3_desc: 'Coordinated student empowerment programs, academic tutoring, and faculty feedback forums within HIMA SI.',
+      skill_soft3_desc: 'Coordinated academic programs & faculty feedback at HIMA SI.',
       skill_soft4_title: 'Team Coordination',
-      skill_soft4_desc: 'Led and coordinated multi-member divisions in logistics and meal operations.',
+      skill_soft4_desc: 'Led multi-member divisions in logistics and meal operations.',
       
       skill_group4_title: 'Languages',
       lang_id_name: 'Indonesian',
@@ -317,11 +319,15 @@
       // About (01)
       about_tag: '01 • Tentang Vicky',
       about_heading: 'Menerjemahkan alur operasional kompleks menjadi kecerdasan yang <span class="text-amber-brand italic">dapat ditindaklanjuti</span>.',
-      about_bio: 'Sebagai mahasiswa S1 Sistem Informasi di Universitas Pembangunan Nasional "Veteran" Jakarta, saya memadukan ketajaman analisis data dengan pemodelan proses bisnis terintegrasi. Fokus utama saya adalah mengekstraksi data mentah dari basis data, menjalankan alur ETL terstruktur, dan merangkumnya menjadi dasbor eksekutif yang intuitif.',
+      about_bio: 'Saya memadukan ketajaman analisis data dengan pemodelan proses bisnis terintegrasi. Fokus utama saya adalah mengekstraksi data mentah dari basis data, menjalankan alur ETL terstruktur, dan merangkumnya menjadi dasbor eksekutif yang intuitif.',
       edu_tag: 'Pendidikan',
       edu_degree: 'S1 Sistem Informasi',
       edu_school: 'Universitas Pembangunan Nasional "Veteran" Jakarta',
-      edu_details: 'Agu 2024 – Sekarang • Mata Kuliah: BI, Sistem Basis Data, Manajemen Rantai Pasok',
+      edu_period: 'Agu 2024 – Sekarang',
+      edu_coursework_label: 'Mata Kuliah Relevan',
+      edu_cw_1: 'Business Intelligence',
+      edu_cw_2: 'Sistem Basis Data',
+      edu_cw_3: 'Manajemen Rantai Pasok',
       
       // KPI Badges
       kpi1_title: 'Prestasi Akademik',
@@ -438,19 +444,17 @@
       skills_sub: 'Sinergi berimbang antara penulisan kode teknis, kueri basis data, pemodelan proses bisnis, dan kepemimpinan tim.',
       
       skill_group1_title: 'Keahlian Teknis',
-      skill_core_badge: 'Keahlian Utama (Core)',
-      skill_learning_badge: 'Sedang Dipelajari (In Progress)',
       skill_group2_title: 'Bisnis & Proses',
       skill_group3_title: 'Keterampilan Interpersonal Terbukti',
       
       skill_soft1_title: 'Kepemimpinan Tim Lintas Fungsi',
-      skill_soft1_desc: 'Memimpin tim pengawas independen beranggotakan 4 orang dalam mengawal transparansi voting pemilihan raya mahasiswa.',
+      skill_soft1_desc: 'Mengawal transparansi pemilu bersama tim pengawas (4 orang).',
       skill_soft2_title: 'Koordinasi Operasional & Logistik',
-      skill_soft2_desc: 'Mengorkestrasi tata letak fasilitas, alokasi aset, dan jadwal vendor untuk puluhan organisasi pada perhelatan UKM EXPO.',
+      skill_soft2_desc: 'Mengelola logistik fasilitas & vendor untuk puluhan organisasi.',
       skill_soft3_title: 'Kolaborasi Pemangku Kepentingan',
-      skill_soft3_desc: 'Mengoordinasikan program penguatan akademik, mentoring mahasiswa, dan forum aspirasi berbasis data dengan pihak fakultas di HIMA SI.',
+      skill_soft3_desc: 'Mengoordinasikan program akademik & forum fakultas di HIMA SI.',
       skill_soft4_title: 'Koordinasi Tim',
-      skill_soft4_desc: 'Memimpin dan mengoordinasikan divisi dalam logistik dan operasional konsumsi.',
+      skill_soft4_desc: 'Memimpin divisi operasional logistik dan pengelolaan konsumsi.',
       
       skill_group4_title: 'Bahasa',
       lang_id_name: 'Bahasa Indonesia',

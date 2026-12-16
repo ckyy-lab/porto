@@ -353,7 +353,7 @@
 
     <!-- SECTION 1: ABOUT & KPI BADGE CARDS (01) -->
     <section class="py-14 lg:py-16 max-w-6xl mx-auto px-6" id="about">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <!-- Bio Summary Left -->
         <div class="lg:col-span-5 space-y-6">
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest border border-forest-light/40">
@@ -363,24 +363,8 @@
             Translating complex operational workflows into <span class="text-amber-contrast dark:text-amber-brand italic">actionable</span> intelligence.
           </h2>
           <p class="text-slate dark:text-[#9BA9A2] text-base leading-relaxed" data-i18n="about_bio">
-            As an Information Systems undergraduate at Universitas Pembangunan Nasional "Veteran" Jakarta, I combine data analytical rigor with end-to-end business process modeling. My core focus lies in extracting raw records from databases, conducting meticulous ETL pipelines, and synthesizing them into intuitive executive dashboards.
+            I combine data analytical rigor with end-to-end business process modeling. My core focus lies in extracting raw records from databases, conducting structured ETL pipelines, and synthesizing them into intuitive executive dashboards.
           </p>
-
-          <!-- Education Card -->
-          <div class="bg-white dark:bg-[#12211A] p-6 rounded-3xl border border-gray-200/80 dark:border-[#1F3D30] shadow-sm flex items-start gap-4 transition-colors">
-            <div class="w-12 h-12 rounded-2xl bg-forest/10 dark:bg-forest/30 flex items-center justify-center text-forest dark:text-[#64D8A4] flex-shrink-0">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M12 14l9-5-9-5-9 5 9 5z" stroke-linecap="round" stroke-linejoin="round"></path>
-                <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </div>
-            <div>
-              <div class="text-xs font-bold uppercase tracking-wider text-amber-brand" data-i18n="edu_tag">Education</div>
-              <div class="font-extrabold text-ink dark:text-white text-base" data-i18n="edu_degree">B.Sc. Information Systems</div>
-              <div class="text-slate dark:text-[#9BA9A2] text-sm font-medium" data-i18n="edu_school">Universitas Pembangunan Nasional "Veteran" Jakarta</div>
-              <div class="text-xs text-slate dark:text-[#83928B] mt-1 font-semibold" data-i18n="edu_details">Aug 2024 – Present • Coursework: BI, Database Systems, Supply Chain Management</div>
-            </div>
-          </div>
         </div>
 
         <!-- 4 Green KPI Cards Right -->
@@ -441,6 +425,38 @@
               <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi4_label">Gandeng Business Case 2026</div>
             </div>
             <p class="text-xs text-white/70 border-t border-white/10 pt-3" data-i18n="kpi4_desc">National competition in collaboration with Bank Central Asia (BCA).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-Width Horizontal Education Card -->
+      <div class="mt-8 lg:mt-10 bg-white dark:bg-[#12211A] p-6 rounded-3xl border border-gray-200/80 dark:border-[#1F3D30] shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-5 transition-colors">
+        <!-- Left: Icon + Degree, School, Period -->
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-forest/10 dark:bg-forest/30 flex items-center justify-center text-forest dark:text-[#64D8A4] flex-shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 14l9-5-9-5-9 5 9 5z" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-contrast dark:text-amber-brand" data-i18n="edu_tag">Education</span>
+              <span class="text-xs text-slate dark:text-[#83928B]" aria-hidden="true">•</span>
+              <span class="text-xs text-slate dark:text-[#83928B] font-semibold" data-i18n="edu_period">Aug 2024 – Present</span>
+            </div>
+            <div class="font-extrabold text-ink dark:text-white text-base mt-0.5" data-i18n="edu_degree">B.Sc. Information Systems</div>
+            <div class="text-slate dark:text-[#9BA9A2] text-sm font-medium" data-i18n="edu_school">Universitas Pembangunan Nasional "Veteran" Jakarta</div>
+          </div>
+        </div>
+
+        <!-- Right: Relevant Coursework Label + 3 Pills -->
+        <div class="flex flex-col lg:items-end gap-2 lg:shrink-0 pt-4 border-t border-gray-200/70 dark:border-[#1F3D30] lg:pt-0 lg:border-t-0">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate dark:text-[#9BA9A2]" data-i18n="edu_coursework_label">Relevant Coursework</span>
+          <div class="flex flex-wrap lg:justify-end gap-2">
+            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-xs font-bold px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_1">Business Intelligence</span>
+            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-xs font-bold px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_2">Database Systems</span>
+            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-xs font-bold px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_3">Supply Chain Management</span>
           </div>
         </div>
       </div>
@@ -944,9 +960,9 @@
         </p>
       </div>
 
-      <!-- Skills Grid (Reorganized into Core vs Learning + Evidence-backed Soft Skills) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Card 1: Technical Stack (Core vs Learning) -->
+      <!-- Skills Grid (3 Balanced Columns) -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Card 1: Technical Stack -->
         <div class="bg-white dark:bg-[#12211A] rounded-3xl p-7 border border-gray-200 dark:border-[#1F3D30] shadow-sm flex flex-col justify-between hover:-translate-y-1 transition-all">
           <div>
             <div class="w-12 h-12 rounded-full bg-amber-brand flex items-center justify-center text-ink mb-6 shadow-sm">
@@ -954,29 +970,17 @@
                 <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </div>
-            <h3 class="text-xl font-black text-ink dark:text-white mb-3" data-i18n="skill_group1_title">Technical Stack</h3>
-            
-            <!-- Sub-group: Core -->
-            <div class="mb-4">
-              <span class="text-xs font-black uppercase tracking-wider text-forest dark:text-[#64D8A4] block mb-2" data-i18n="skill_core_badge">Core &amp; Hands-on</span>
-              <div class="flex flex-wrap gap-1.5">
-                <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">SQL</span>
-                <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">Python</span>
-                <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">Pandas</span>
-                <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">Streamlit</span>
-                <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">Plotly</span>
-                <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">Git / GitHub</span>
-                <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-2.5 py-1 rounded-full border border-gray-200 dark:border-[#214334]">Google Sheets</span>
-              </div>
-            </div>
-
-            <!-- Sub-group: Learning / In Progress -->
-            <div>
-              <span class="text-xs font-black uppercase tracking-wider text-amber-contrast dark:text-amber-brand block mb-2" data-i18n="skill_learning_badge">Learning / In Progress</span>
-              <div class="flex flex-wrap gap-1.5">
-                <span class="bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-300 font-semibold text-xs px-2.5 py-1 rounded-full border border-amber-200 dark:border-amber-800/40">Power BI (In Progress)</span>
-                <span class="bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-300 font-semibold text-xs px-2.5 py-1 rounded-full border border-amber-200 dark:border-amber-800/40">Looker (In Progress)</span>
-              </div>
+            <h3 class="text-xl font-black text-ink dark:text-white mb-4" data-i18n="skill_group1_title">Technical Stack</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">SQL</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Python</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Pandas</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Streamlit</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Plotly</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Git / GitHub</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Google Sheets</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Power BI</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Looker</span>
             </div>
           </div>
         </div>
@@ -1012,46 +1016,47 @@
               </svg>
             </div>
             <h3 class="text-xl font-black text-ink dark:text-white mb-3" data-i18n="skill_group3_title">Demonstrated Soft Skills</h3>
-            <div class="space-y-2.5 text-xs">
-              <div class="p-2 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
+            <div class="space-y-2 text-xs">
+              <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
                 <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft1_title">Cross-Functional Team Leadership</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft1_desc">Led a 4-member independent election supervisory team.</span>
+                <span class="text-slate dark:text-white/70" data-i18n="skill_soft1_desc">Audited voting transparency for 4-member supervisory team.</span>
               </div>
-              <div class="p-2 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
+              <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
                 <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft2_title">Operational Coordination &amp; Logistics</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft2_desc">Orchestrated staging and vendor logistics at UKM EXPO.</span>
+                <span class="text-slate dark:text-white/70" data-i18n="skill_soft2_desc">Managed facility &amp; vendor logistics for dozens of student orgs.</span>
               </div>
-              <div class="p-2 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
+              <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
                 <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft3_title">Stakeholder Engagement &amp; Mentorship</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft3_desc">Coordinated student empowerment programs in HIMA SI.</span>
+                <span class="text-slate dark:text-white/70" data-i18n="skill_soft3_desc">Coordinated academic programs &amp; faculty feedback at HIMA SI.</span>
               </div>
-              <div class="p-2 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
+              <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
                 <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft4_title">Team Coordination</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft4_desc">Led and coordinated multi-member divisions in logistics and meal operations.</span>
+                <span class="text-slate dark:text-white/70" data-i18n="skill_soft4_desc">Led multi-member divisions in logistics and meal operations.</span>
               </div>
             </div>
           </div>
         </div>
+      </div>
 
-        <!-- Card 4: Languages -->
-        <div class="bg-white dark:bg-[#12211A] rounded-3xl p-7 border border-gray-200 dark:border-[#1F3D30] shadow-sm flex flex-col justify-between hover:-translate-y-1 transition-all">
-          <div>
-            <div class="w-12 h-12 rounded-full bg-amber-brand flex items-center justify-center text-ink mb-6 shadow-sm">
-              <svg class="w-6 h-6 text-forest-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-            </div>
-            <h3 class="text-xl font-black text-ink dark:text-white mb-4" data-i18n="skill_group4_title">Languages</h3>
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-sm">
-                <span class="font-bold text-ink dark:text-white" data-i18n="lang_id_name">Indonesian</span>
-                <span class="bg-forest/10 dark:bg-forest/40 text-forest dark:text-[#64D8A4] text-xs font-semibold px-2.5 py-1 rounded-full border border-forest/20" data-i18n="lang_id_lvl">Native</span>
-              </div>
-              <div class="flex items-center justify-between text-sm">
-                <span class="font-bold text-ink dark:text-white" data-i18n="lang_en_name">English</span>
-                <span class="bg-amber-brand/20 dark:bg-amber-brand/30 text-ink dark:text-amber-brand text-xs font-bold px-2.5 py-1 rounded-full border border-amber-brand/30" data-i18n="lang_en_lvl">Professional Working</span>
-              </div>
-            </div>
+      <!-- Full-Width Horizontal Languages Strip -->
+      <div class="mt-6 bg-white dark:bg-[#12211A] rounded-3xl p-5 sm:p-6 border border-gray-200 dark:border-[#1F3D30] shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors">
+        <div class="flex items-center gap-3.5">
+          <div class="w-10 h-10 rounded-full bg-amber-brand flex items-center justify-center text-ink shrink-0 shadow-sm">
+            <svg class="w-5 h-5 text-forest-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <h3 class="text-lg sm:text-xl font-black text-ink dark:text-white" data-i18n="skill_group4_title">Languages</h3>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+          <div class="flex items-center gap-2.5 text-sm">
+            <span class="font-bold text-ink dark:text-white" data-i18n="lang_id_name">Indonesian</span>
+            <span class="bg-forest/10 dark:bg-forest/40 text-forest dark:text-[#64D8A4] text-xs font-semibold px-2.5 py-1 rounded-full border border-forest/20" data-i18n="lang_id_lvl">Native</span>
+          </div>
+          <div class="flex items-center gap-2.5 text-sm">
+            <span class="font-bold text-ink dark:text-white" data-i18n="lang_en_name">English</span>
+            <span class="bg-amber-brand/20 dark:bg-amber-brand/30 text-ink dark:text-amber-brand text-xs font-bold px-2.5 py-1 rounded-full border border-amber-brand/30" data-i18n="lang_en_lvl">Professional Working</span>
           </div>
         </div>
       </div>
