@@ -72,9 +72,9 @@
       kpi2_desc: 'Processed, cleaned, and modeled into KPI analytics pipelines with Python & SQL.',
       
       kpi3_title: 'System Delivery',
-      kpi3_score: '2',
+      kpi3_score: '3',
       kpi3_label: 'Academic Projects',
-      kpi3_desc: 'Full lifecycle BI deployment and end-to-end Odoo 17 ERP manufacturing implementation.',
+      kpi3_desc: 'Full lifecycle BI dashboard, end-to-end Odoo 17 ERP, and autonomous n8n + Gemini AI procurement workflow.',
       
       kpi4_title: 'Competition',
       kpi4_score: 'Semifinalist',
@@ -112,6 +112,15 @@
       proj2_stat2_label: 'BOM Validation',
       proj2_stat3_label: 'Business UAT',
       proj2_cta: 'View Case Study',
+      
+      proj3_badge: 'AI & Workflow Automation',
+      proj3_badge_group: 'Group Project • 2 Members',
+      proj3_date: '2026',
+      proj3_title: 'Autonomous Procure-to-Pay & RFQ System – B2RP Collection',
+      proj3_desc: 'Built an autonomous n8n workflow integrating Google Sheets, Google Gemini AI, and Gmail API to monitor 10 core raw materials daily. Predicts burn rate and enables 1-click RFQ approval to vendors.',
+      proj3_stat1_label: 'Core Materials',
+      proj3_stat2_label: 'n8n Workflows',
+      proj3_stat3_label: 'Duplicate RFQ',
       
       // Achievement (03)
       achieve_tag: '03 • Semifinalist Distinction',
@@ -269,6 +278,31 @@
       erp_p2p_caption: 'To-Be Procure-to-Pay (P2P) Workflow',
       erp_odoo_caption: 'Odoo 17 Enterprise Operations',
       
+      // Autonomous Procure-to-Pay & RFQ Modal
+      b2rp_auto_modal_title: 'Autonomous Procure-to-Pay & RFQ System – B2RP Collection',
+      b2rp_auto_modal_role: 'Automation Engineer • n8n, Google Gemini AI & Gmail API',
+      b2rp_auto_overview_title: 'Overview & Problem Statement',
+      b2rp_auto_overview_text: 'Apparel manufacturer B2RP Collection (~8,000 hijab pcs/month capacity) struggled with duplicate manual logs, reactive purchasing after stockouts, lack of proactive alerts for the Owner, and procurement budget spikes—while a full ERP system was overly complex for daily MSME operations.',
+      b2rp_auto_arch_title: 'Hybrid Architecture (2 Autonomous Workflows)',
+      b2rp_auto_wf1_title: 'Workflow 1 • Daily Monitoring & AI',
+      b2rp_auto_wf1_desc: 'Schedule Trigger (08:00 WIB) reads 3 relational sheets (Master_Stok, Log_Pemakaian, Log_RFQ), applies a deterministic JavaScript filter (critical stock + anti-duplication), and runs Google Gemini AI + Structured Output Parser to compute daily burn rate, days until stockout, urgency level, and procurement smoothing before emailing an HTML report to the Owner & Admin.',
+      b2rp_auto_wf2_title: 'Workflow 2 • 1-Click Webhook Approval',
+      b2rp_auto_wf2_desc: 'Clicking the green approval button in the Owner\'s email triggers a Webhook Trigger (GET /approve-rfq), automatically updates the status in Log_RFQ, and dispatches an official PO/RFQ email to the vendor via Gmail API.',
+      b2rp_auto_role_1: 'Provisioned the Docker n8n container with persistent volume mapping and 3-sheet relational read/write integration.',
+      b2rp_auto_role_2: 'Configured Google Cloud OAuth2 credentials (Gmail API) and Google Gemini API with a strict JSON Structured Output Parser.',
+      b2rp_auto_role_3: 'Built the deterministic anti-duplication RFQ filter (JavaScript Code Node) and 1-click Webhook Approval flow through to official vendor email dispatch.',
+      b2rp_auto_role_4: 'Executed workflow simulations and technical verification across Unit, End-to-End, and Negative Testing scenarios.',
+      b2rp_auto_result_title: 'Results & Efficiency Projections',
+      b2rp_auto_res1_val: '< 10 sec',
+      b2rp_auto_res1_label: 'Automated stock scan vs ±30–45 min manual',
+      b2rp_auto_res2_val: 'AI Smoothing',
+      b2rp_auto_res2_label: 'Prevents procurement spikes with predictive burn rate',
+      b2rp_auto_res3_val: '0%',
+      b2rp_auto_res3_label: 'Target RFQ duplication via relational filtering',
+      b2rp_auto_overview_zoom: 'Full Hybrid Workflow Overview (Click to enlarge)',
+      b2rp_auto_wf1_caption: 'Workflow 1: Daily Monitoring & Gemini AI',
+      b2rp_auto_wf2_caption: 'Workflow 2: 1-Click Webhook Approval',
+      
       // CV Modal
       cv_modal_title: 'Curriculum Vitae – Vicky Juni Hendri',
       cv_modal_subtitle: 'Information Systems Undergraduate • Data & BI Analyst',
@@ -341,9 +375,9 @@
       kpi2_desc: 'Diproses, dibersihkan, dan dimodelkan ke alur analitik KPI dengan Python & SQL.',
       
       kpi3_title: 'Implementasi Sistem',
-      kpi3_score: '2',
+      kpi3_score: '3',
       kpi3_label: 'Proyek Akademik',
-      kpi3_desc: 'Deployment siklus penuh BI dan implementasi manufaktur ERP Odoo 17 secara menyeluruh.',
+      kpi3_desc: 'Deployment dasbor BI, implementasi ERP Odoo 17 menyeluruh, dan alur kerja pengadaan otonomus berbasis n8n + Gemini AI.',
       
       kpi4_title: 'Kompetisi',
       kpi4_score: 'Semifinalist',
@@ -381,6 +415,15 @@
       proj2_stat2_label: 'Validasi BOM',
       proj2_stat3_label: 'UAT Alur Bisnis',
       proj2_cta: 'Lihat Studi Kasus',
+      
+      proj3_badge: 'Otomasi AI & Proses',
+      proj3_badge_group: 'Proyek Kelompok • 2 Anggota',
+      proj3_date: '2026',
+      proj3_title: 'Sistem Otonomus Procure-to-Pay & RFQ – B2RP Collection',
+      proj3_desc: 'Membangun alur kerja otonomus n8n yang mengintegrasikan Google Sheets, Google Gemini AI, dan Gmail API untuk memantau 10 bahan baku harian, memprediksi laju konsumsi, dan persetujuan RFQ 1 klik.',
+      proj3_stat1_label: 'Bahan Baku Inti',
+      proj3_stat2_label: 'Alur Kerja n8n',
+      proj3_stat3_label: 'Duplikasi RFQ',
       
       // Achievement (03)
       achieve_tag: '03 • Prestasi Kompetisi',
@@ -537,6 +580,31 @@
       erp_o2c_caption: 'Alur Kerja To-Be Order-to-Cash (O2C)',
       erp_p2p_caption: 'Alur Kerja To-Be Procure-to-Pay (P2P)',
       erp_odoo_caption: 'Operasional Sistem Odoo 17 Enterprise',
+      
+      // Autonomous Procure-to-Pay & RFQ Modal
+      b2rp_auto_modal_title: 'Sistem Otonomus Procure-to-Pay & RFQ – B2RP Collection',
+      b2rp_auto_modal_role: 'Automation Engineer • n8n, Google Gemini AI & Gmail API',
+      b2rp_auto_overview_title: 'Ikhtisar & Rumusan Masalah',
+      b2rp_auto_overview_text: 'Konveksi B2RP Collection (kapasitas ~8.000 pcs hijab/bulan) menghadapi pencatatan ganda, pengadaan reaktif setelah stok habis, ketiadaan notifikasi proaktif ke Owner, serta lonjakan belanja (procurement spikes), sementara sistem ERP penuh terlalu kompleks untuk operasional harian UMKM.',
+      b2rp_auto_arch_title: 'Arsitektur Hybrid (2 Alur Kerja Otonomus)',
+      b2rp_auto_wf1_title: 'Alur Kerja 1 • Monitoring Harian & AI',
+      b2rp_auto_wf1_desc: 'Schedule Trigger (08.00 WIB) membaca 3 sheet terrelasi (Master_Stok, Log_Pemakaian, Log_RFQ), menerapkan filter deterministik JavaScript (stok kritis + anti-duplikasi), lalu Google Gemini AI + Structured Output Parser menghitung daily burn rate, days until stockout, tingkat urgensi, dan procurement smoothing sebelum mengirim laporan HTML ke Owner & Admin.',
+      b2rp_auto_wf2_title: 'Alur Kerja 2 • Persetujuan Webhook 1 Klik',
+      b2rp_auto_wf2_desc: 'Tombol hijau di email Owner memicu Webhook Trigger (GET /approve-rfq), memperbarui status Log_RFQ secara otomatis, dan mengirim email PO/RFQ resmi ke pemasok via Gmail API.',
+      b2rp_auto_role_1: 'Menyiapkan kontainer Docker n8n beserta pemetaan volume dan integrasi baca-tulis data 3 sheet terrelasi.',
+      b2rp_auto_role_2: 'Mengonfigurasi kredensial Google Cloud OAuth2 (Gmail API) dan Google Gemini API dengan Structured Output Parser JSON ketat.',
+      b2rp_auto_role_3: 'Membangun filter deterministik anti-duplikasi RFQ (JavaScript Code Node) dan mekanisme Webhook Approval 1 klik hingga pengiriman email resmi ke vendor.',
+      b2rp_auto_role_4: 'Melaksanakan simulasi dan pengujian teknis alur kerja (Unit, End-to-End, dan Negative Testing).',
+      b2rp_auto_result_title: 'Hasil & Proyeksi Efisiensi',
+      b2rp_auto_res1_val: '< 10 detik',
+      b2rp_auto_res1_label: 'Pemindaian stok otomatis vs ±30–45 menit manual',
+      b2rp_auto_res2_val: 'AI Smoothing',
+      b2rp_auto_res2_label: 'Cegah lonjakan belanja lewat prediksi burn rate',
+      b2rp_auto_res3_val: '0%',
+      b2rp_auto_res3_label: 'Target duplikasi RFQ melalui filter relasional',
+      b2rp_auto_overview_zoom: 'Tampilan Lengkap Arsitektur Hybrid (Klik untuk memperbesar)',
+      b2rp_auto_wf1_caption: 'Alur Kerja 1: Monitoring Harian & Gemini AI',
+      b2rp_auto_wf2_caption: 'Alur Kerja 2: Persetujuan Webhook 1 Klik',
       
       // CV Modal
       cv_modal_title: 'Curriculum Vitae – Vicky Juni Hendri',

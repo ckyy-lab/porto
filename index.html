@@ -407,11 +407,11 @@
             </div>
             <div class="my-5">
               <div class="text-3xl lg:text-4xl font-black text-amber-brand tracking-tight">
-                <span class="kpi-counter" data-target="2">2</span>
+                <span class="kpi-counter" data-target="3">3</span>
               </div>
               <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi3_label">Academic Projects</div>
             </div>
-            <p class="text-xs text-white/70 border-t border-white/10 pt-3" data-i18n="kpi3_desc">Full lifecycle BI deployment and end-to-end Odoo 17 ERP manufacturing implementation.</p>
+            <p class="text-xs text-white/70 border-t border-white/10 pt-3" data-i18n="kpi3_desc">Full lifecycle BI dashboard, end-to-end Odoo 17 ERP, and autonomous n8n + Gemini AI procurement workflow.</p>
           </div>
 
           <!-- KPI 4: Achievement -->
@@ -478,8 +478,8 @@
           
         </div>
 
-        <!-- 2 Large Cards Grid -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- 3 Projects Cards Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <!-- Project 1: MBG Dashboard (With Real Screenshots / Graceful Fallback) -->
           <div class="bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 group">
             <!-- Mockup / Real Screenshot Header -->
@@ -607,6 +607,76 @@
                 <button type="button" data-open-modal="modal-erp" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-bold text-sm px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm">
                   <span data-i18n="proj_cta">View Case Study</span>
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Autonomous Procure-to-Pay & RFQ System -->
+          <div class="bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 group">
+            <!-- Real n8n Workflow Cover Screenshot Header -->
+            <div class="h-52 lg:h-56 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
+              <!-- Real Project Cover Background -->
+              <img 
+                src="assets/images/cover-b2rp-auto.png" 
+                alt="Autonomous Procure-to-Pay n8n Hybrid Workflow Cover" 
+                loading="lazy" 
+                class="absolute inset-0 w-full h-full object-cover object-left group-hover:scale-105 transition-transform duration-700 ease-out pointer-events-none z-0"
+              >
+              <!-- Ambient Gradient Overlay for Readability -->
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/35 to-black/55 dark:from-[#0D2218]/85 dark:via-[#0D2218]/40 dark:to-black/65 backdrop-blur-[0.5px] pointer-events-none z-0"></div>
+
+              <!-- Top Badges -->
+              <div class="flex items-start justify-between relative z-10 gap-1.5">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11px] font-bold px-2.5 py-1 rounded-full border border-white/15" data-i18n="proj3_badge">AI &amp; Workflow Automation</span>
+                  <span class="bg-amber-brand text-ink text-[11px] font-black px-2.5 py-1 rounded-full shadow-xs" data-i18n="proj3_badge_group">Group Project • 2 Members</span>
+                </div>
+                <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-bold text-[11px] px-2.5 py-1 rounded-full shadow-xs shrink-0" data-i18n="proj3_date">2026</span>
+              </div>
+            </div>
+
+            <!-- Card Content Body -->
+            <div class="p-6 flex flex-col flex-1 justify-between space-y-6">
+              <div class="space-y-3">
+                <h3 class="text-2xl font-black text-ink dark:text-white group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj3_title">
+                  Autonomous Procure-to-Pay &amp; RFQ System – B2RP Collection
+                </h3>
+                <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="proj3_desc">
+                  Built an autonomous n8n workflow integrating Google Sheets, Google Gemini AI, and Gmail API to monitor 10 core raw materials daily. Predicts burn rate and enables 1-click RFQ approval to vendors.
+                </p>
+
+                <!-- Metric Summary Strip -->
+                <div class="grid grid-cols-3 gap-2 pt-2">
+                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj3_stat1_label">Core Materials</span>
+                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">10</span>
+                  </div>
+                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj3_stat2_label">n8n Workflows</span>
+                    <span class="text-sm font-extrabold text-amber-brand">2</span>
+                  </div>
+                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
+                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj3_stat3_label">Duplicate RFQ</span>
+                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">0%</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tool Tags & CTA -->
+              <div class="space-y-4">
+                <div class="flex flex-wrap gap-2">
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">n8n</span>
+                  <span class="bg-amber-brand text-ink text-xs font-extrabold px-3 py-1.5 rounded-full">Google Gemini AI</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Gmail API</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Google Sheets</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Docker</span>
+                </div>
+                <button type="button" data-open-modal="modal-b2rp-auto" aria-label="View Autonomous Procure-to-Pay &amp; RFQ Case Study" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-bold text-sm px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
+                  <span data-i18n="proj_cta">View Case Study</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
                   </svg>
                 </button>
@@ -981,6 +1051,9 @@
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Google Sheets</span>
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Power BI</span>
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Looker</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">n8n</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Gemini API</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Docker</span>
             </div>
           </div>
         </div>
@@ -1544,6 +1617,194 @@
 
       <div class="mt-8 pt-4 border-t border-gray-200 dark:border-[#1F3D30] flex justify-end">
         <button type="button" data-close-modal class="bg-forest hover:bg-forest-dark text-white font-bold text-sm px-6 py-2.5 rounded-full transition-all" data-i18n="modal_close">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2B: AUTONOMOUS PROCURE-TO-PAY & RFQ CASE STUDY -->
+  <div id="modal-b2rp-auto" class="modal-dialog hidden fixed inset-0 z-50 items-center justify-center p-4 bg-black/70 modal-overlay modal-enter" role="dialog" aria-modal="true" aria-labelledby="b2rp-auto-modal-title">
+    <div class="bg-white dark:bg-[#12211A] text-ink dark:text-white rounded-3xl max-w-3xl w-full max-h-[92vh] overflow-y-auto p-6 md:p-8 border border-gray-200 dark:border-[#1F3D30] shadow-2xl modal-content-enter relative">
+      <!-- Close button -->
+      <button type="button" data-close-modal class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gray-100 dark:bg-white/10 hover:bg-gray-200 dark:hover:bg-white/20 flex items-center justify-center text-ink dark:text-white transition-colors cursor-pointer" aria-label="Close modal">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <div class="pr-8">
+        <div class="flex flex-wrap items-center gap-2 mb-2">
+          <span class="inline-block px-3 py-1 rounded-full bg-forest/10 dark:bg-forest/40 text-forest dark:text-amber-brand text-xs font-bold uppercase tracking-wider" data-i18n="proj3_badge">AI &amp; Workflow Automation</span>
+          <span class="inline-block px-2.5 py-1 rounded-full bg-amber-brand text-ink text-[11px] font-black" data-i18n="proj3_badge_group">Group Project • 2 Members</span>
+        </div>
+        <h3 id="b2rp-auto-modal-title" class="text-2xl md:text-3xl font-extrabold text-ink dark:text-white" data-i18n="b2rp_auto_modal_title">Autonomous Procure-to-Pay &amp; RFQ System – B2RP Collection</h3>
+        <p class="text-xs font-bold text-amber-contrast dark:text-amber-brand mt-1" data-i18n="b2rp_auto_modal_role">Automation Engineer • n8n, Google Gemini AI &amp; Gmail API</p>
+      </div>
+
+      <div class="mt-6 space-y-6 text-sm leading-relaxed">
+        <!-- Overview & Problem Statement -->
+        <div>
+          <h4 class="font-extrabold text-base mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
+            <span data-i18n="b2rp_auto_overview_title">Overview &amp; Problem Statement</span>
+          </h4>
+          <p class="text-slate dark:text-[#9BA9A2]" data-i18n="b2rp_auto_overview_text">
+            Apparel manufacturer B2RP Collection (~8,000 hijab pcs/month capacity) struggled with duplicate manual logs, reactive purchasing after stockouts, lack of proactive alerts for the Owner, and procurement budget spikes—while a full ERP system was overly complex for daily MSME operations.
+          </p>
+        </div>
+
+        <!-- Hybrid Architecture (2 Autonomous Workflows) -->
+        <div>
+          <h4 class="font-extrabold text-base mb-3 text-forest dark:text-amber-brand flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
+            <span data-i18n="b2rp_auto_arch_title">Hybrid Architecture (2 Autonomous Workflows)</span>
+          </h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div class="p-4 rounded-2xl bg-[#F8F8F5] dark:bg-[#162920] border border-gray-200/80 dark:border-[#1F3D30] space-y-1.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-forest dark:text-[#64D8A4] block" data-i18n="b2rp_auto_wf1_title">Workflow 1 • Daily Monitoring &amp; AI</span>
+              <p class="text-xs text-slate dark:text-[#9BA9A2] leading-relaxed" data-i18n="b2rp_auto_wf1_desc">
+                Schedule Trigger (08:00 WIB) reads 3 relational sheets (Master_Stok, Log_Pemakaian, Log_RFQ), applies a deterministic JavaScript filter (critical stock + anti-duplication), and runs Google Gemini AI + Structured Output Parser to compute daily burn rate, days until stockout, urgency level, and procurement smoothing before emailing an HTML report to the Owner &amp; Admin.
+              </p>
+            </div>
+            <div class="p-4 rounded-2xl bg-[#F8F8F5] dark:bg-[#162920] border border-gray-200/80 dark:border-[#1F3D30] space-y-1.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-amber-contrast dark:text-amber-brand block" data-i18n="b2rp_auto_wf2_title">Workflow 2 • 1-Click Webhook Approval</span>
+              <p class="text-xs text-slate dark:text-[#9BA9A2] leading-relaxed" data-i18n="b2rp_auto_wf2_desc">
+                Clicking the green approval button in the Owner's email triggers a Webhook Trigger (GET /approve-rfq), automatically updates the status in Log_RFQ, and dispatches an official PO/RFQ email to the vendor via Gmail API.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- My Role & Contributions -->
+        <div>
+          <h4 class="font-extrabold text-base mb-2.5 text-forest dark:text-amber-brand flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
+            <span data-i18n="modal_my_role">My Role &amp; Contributions</span>
+          </h4>
+          <ul class="space-y-2 text-xs text-slate dark:text-[#9BA9A2]">
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-amber-brand flex items-center justify-center text-[10px] font-black shrink-0 mt-0.5">1</span>
+              <span data-i18n="b2rp_auto_role_1">Provisioned the Docker n8n container with persistent volume mapping and 3-sheet relational read/write integration.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-amber-brand flex items-center justify-center text-[10px] font-black shrink-0 mt-0.5">2</span>
+              <span data-i18n="b2rp_auto_role_2">Configured Google Cloud OAuth2 credentials (Gmail API) and Google Gemini API with a strict JSON Structured Output Parser.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-amber-brand flex items-center justify-center text-[10px] font-black shrink-0 mt-0.5">3</span>
+              <span data-i18n="b2rp_auto_role_3">Built the deterministic anti-duplication RFQ filter (JavaScript Code Node) and 1-click Webhook Approval flow through to official vendor email dispatch.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-forest text-amber-brand flex items-center justify-center text-[10px] font-black shrink-0 mt-0.5">4</span>
+              <span data-i18n="b2rp_auto_role_4">Executed workflow simulations and technical verification across Unit, End-to-End, and Negative Testing scenarios.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Results & Efficiency Projections -->
+        <div>
+          <h4 class="font-extrabold text-base mb-2.5 text-forest dark:text-amber-brand flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
+            <span data-i18n="b2rp_auto_result_title">Results &amp; Efficiency Projections</span>
+          </h4>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-[#F8F8F5] dark:bg-[#162920] p-4 rounded-2xl border border-gray-200/80 dark:border-[#1F3D30] text-center">
+            <div>
+              <span class="text-xl font-black text-forest dark:text-[#64D8A4] block" data-i18n="b2rp_auto_res1_val">&lt; 10 sec</span>
+              <span class="text-xs text-slate dark:text-white/70 font-semibold leading-tight block mt-1" data-i18n="b2rp_auto_res1_label">Automated stock scan vs ±30–45 min manual</span>
+            </div>
+            <div>
+              <span class="text-xl font-black text-amber-contrast dark:text-amber-brand block" data-i18n="b2rp_auto_res2_val">AI Smoothing</span>
+              <span class="text-xs text-slate dark:text-white/70 font-semibold leading-tight block mt-1" data-i18n="b2rp_auto_res2_label">Prevents procurement spikes with predictive burn rate</span>
+            </div>
+            <div>
+              <span class="text-xl font-black text-forest dark:text-[#64D8A4] block" data-i18n="b2rp_auto_res3_val">0%</span>
+              <span class="text-xs text-slate dark:text-white/70 font-semibold leading-tight block mt-1" data-i18n="b2rp_auto_res3_label">Target RFQ duplication via relational filtering</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technologies -->
+        <div>
+          <h4 class="font-extrabold text-base mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
+            <span data-i18n="modal_technologies">Technologies Used</span>
+          </h4>
+          <div class="flex flex-wrap gap-2">
+            <span class="bg-forest text-white text-xs font-semibold px-3 py-1.5 rounded-full">n8n</span>
+            <span class="bg-amber-brand text-ink text-xs font-extrabold px-3 py-1.5 rounded-full">Google Gemini AI</span>
+            <span class="bg-forest text-white text-xs font-semibold px-3 py-1.5 rounded-full">Gmail API</span>
+            <span class="bg-forest text-white text-xs font-semibold px-3 py-1.5 rounded-full">Google Sheets</span>
+            <span class="bg-forest text-white text-xs font-semibold px-3 py-1.5 rounded-full">Docker</span>
+            <span class="bg-forest text-white text-xs font-semibold px-3 py-1.5 rounded-full">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Project Gallery (Workflow Screenshots) -->
+        <div>
+          <h4 class="font-extrabold text-base mb-3 text-forest dark:text-amber-brand flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
+            <span data-i18n="modal_gallery">Project Gallery (Click to enlarge)</span>
+          </h4>
+          <div class="space-y-3">
+            <!-- Full Hybrid Workflow Overview -->
+            <button type="button" data-lightbox-src="assets/images/cover-b2rp-auto.png" data-lightbox-caption="Full n8n Hybrid Workflow Overview – B2RP Collection" class="w-full group text-left p-2.5 rounded-2xl bg-[#F8F8F5] dark:bg-[#162920] border border-gray-200/80 dark:border-[#1F3D30] hover:border-amber-brand transition-all block cursor-pointer">
+              <div class="h-40 sm:h-48 rounded-xl overflow-hidden bg-[#141619] relative flex items-center justify-center p-2">
+                <img 
+                  src="assets/images/cover-b2rp-auto.png" 
+                  alt="Full n8n Hybrid Workflow Overview" 
+                  loading="lazy"
+                  class="w-full h-full object-contain group-hover:scale-[1.02] transition-transform"
+                >
+                <div class="absolute inset-0 bg-black/15 group-hover:bg-black/5 transition-colors flex items-end p-3">
+                  <span class="text-xs font-bold text-white bg-black/75 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-1.5 shadow">
+                    <svg class="w-3.5 h-3.5 text-amber-brand" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"></path></svg>
+                    <span data-i18n="b2rp_auto_overview_zoom">Full Hybrid Workflow Overview (Click to enlarge)</span>
+                  </span>
+                </div>
+              </div>
+            </button>
+
+            <!-- 2 Workflow Screenshots Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <!-- Workflow 1 -->
+              <button type="button" data-lightbox-src="assets/images/b2rp-auto-wf1.png" data-lightbox-caption="Workflow 1: Daily Monitoring &amp; Gemini AI Analysis" class="group text-left p-2.5 rounded-2xl bg-[#F8F8F5] dark:bg-[#162920] border border-gray-200/80 dark:border-[#1F3D30] hover:border-amber-brand transition-all cursor-pointer">
+                <div class="h-32 rounded-xl overflow-hidden bg-[#141619] relative flex items-center justify-center p-1.5">
+                  <img 
+                    src="assets/images/b2rp-auto-wf1.png" 
+                    alt="Workflow 1: Daily Monitoring and Gemini AI Analysis" 
+                    loading="lazy" 
+                    class="w-full h-full object-contain group-hover:scale-105 transition-transform"
+                  >
+                </div>
+                <div class="flex items-center justify-between gap-2 mt-2 px-1">
+                  <span class="text-xs font-bold text-forest dark:text-amber-brand block" data-i18n="b2rp_auto_wf1_caption">Workflow 1: Daily Monitoring &amp; Gemini AI</span>
+                  <span class="text-[11px] text-slate dark:text-white/60 font-semibold shrink-0" data-i18n="modal_click_zoom">Click to enlarge ↗</span>
+                </div>
+              </button>
+
+              <!-- Workflow 2 -->
+              <button type="button" data-lightbox-src="assets/images/b2rp-auto-wf2.png" data-lightbox-caption="Workflow 2: 1-Click Webhook Approval &amp; Gmail Dispatch" class="group text-left p-2.5 rounded-2xl bg-[#F8F8F5] dark:bg-[#162920] border border-gray-200/80 dark:border-[#1F3D30] hover:border-amber-brand transition-all cursor-pointer">
+                <div class="h-32 rounded-xl overflow-hidden bg-[#141619] relative flex items-center justify-center p-1.5">
+                  <img 
+                    src="assets/images/b2rp-auto-wf2.png" 
+                    alt="Workflow 2: 1-Click Webhook Approval and Gmail Dispatch" 
+                    loading="lazy" 
+                    class="w-full h-full object-contain group-hover:scale-105 transition-transform"
+                  >
+                </div>
+                <div class="flex items-center justify-between gap-2 mt-2 px-1">
+                  <span class="text-xs font-bold text-forest dark:text-amber-brand block" data-i18n="b2rp_auto_wf2_caption">Workflow 2: 1-Click Webhook Approval</span>
+                  <span class="text-[11px] text-slate dark:text-white/60 font-semibold shrink-0" data-i18n="modal_click_zoom">Click to enlarge ↗</span>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-4 border-t border-gray-200 dark:border-[#1F3D30] flex justify-end">
+        <button type="button" data-close-modal class="bg-forest hover:bg-forest-dark text-white font-bold text-sm px-6 py-2.5 rounded-full transition-all cursor-pointer" data-i18n="modal_close">
           Close
         </button>
       </div>
