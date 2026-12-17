@@ -73,6 +73,27 @@ document.addEventListener('DOMContentLoaded', () => {
   const kpiSection = document.getElementById('about');
   let counted = false;
 
+  function formatCounterValue(value, isDecimal, suffix, lang) {
+    const isId = lang === 'id';
+    if (isDecimal) {
+      const fixed = Number(value).toFixed(2);
+      return (isId ? fixed.replace('.', ',') : fixed) + suffix;
+    }
+    const separator = isId ? '.' : ',';
+    const intStr = Math.floor(value).toString().replace(/\B(?=(\d{3})+(?!\d))/g, separator);
+    return intStr + suffix;
+  }
+
+  function updateCountersForLanguage(lang) {
+    const activeLang = lang || (document.documentElement.lang === 'id' ? 'id' : 'en');
+    document.querySelectorAll('.kpi-counter').forEach((counter) => {
+      const target = parseFloat(counter.getAttribute('data-target'));
+      const isDecimal = counter.getAttribute('data-decimal') === 'true';
+      const suffix = counter.getAttribute('data-suffix') || '';
+      counter.textContent = formatCounterValue(target, isDecimal, suffix, activeLang);
+    });
+  }
+
   function animateCounters() {
     const counterElements = document.querySelectorAll('.kpi-counter');
     counterElements.forEach((counter) => {
@@ -90,27 +111,24 @@ document.addEventListener('DOMContentLoaded', () => {
         // Ease-out cubic
         const easeOut = 1 - Math.pow(1 - progress, 3);
         const currentVal = start + (target - start) * easeOut;
-
-        if (isDecimal) {
-          counter.textContent = currentVal.toFixed(2) + suffix;
-        } else {
-          counter.textContent = Math.floor(currentVal).toLocaleString() + suffix;
-        }
+        const activeLang = document.documentElement.lang === 'id' ? 'id' : 'en';
 
         if (progress < 1) {
+          counter.textContent = formatCounterValue(currentVal, isDecimal, suffix, activeLang);
           requestAnimationFrame(updateCounter);
         } else {
-          if (isDecimal) {
-            counter.textContent = target.toFixed(2) + suffix;
-          } else {
-            counter.textContent = target.toLocaleString() + suffix;
-          }
+          counter.textContent = formatCounterValue(target, isDecimal, suffix, activeLang);
         }
       }
 
       requestAnimationFrame(updateCounter);
     });
   }
+
+  updateCountersForLanguage(document.documentElement.lang);
+  window.addEventListener('languageChanged', (e) => {
+    updateCountersForLanguage(e && e.detail && e.detail.lang);
+  });
 
   if (kpiSection && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
@@ -222,7 +240,10 @@ document.addEventListener('DOMContentLoaded', () => {
     if (trigger && lightboxModal && lightboxImg) {
       e.preventDefault();
       const src = trigger.getAttribute('data-lightbox-src');
-      const caption = trigger.getAttribute('data-lightbox-caption') || '';
+      const captionKey = trigger.getAttribute('data-lightbox-caption-i18n');
+      const currentLang = document.documentElement.lang === 'id' ? 'id' : 'en';
+      const dict = window.i18nManager ? window.i18nManager.getDictionary(currentLang) : null;
+      const caption = (captionKey && dict && dict[captionKey]) || trigger.getAttribute('data-lightbox-caption') || '';
       lightboxImg.onerror = function () {
         if (!this.dataset.tried) {
           this.dataset.tried = '1';

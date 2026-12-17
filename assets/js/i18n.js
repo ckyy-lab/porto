@@ -31,7 +31,7 @@
       hero_bio: 'Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. I turn operational data into KPI dashboards and insights using Python, SQL, and BI tools.',
       hero_location: 'Depok, Indonesia',
       hero_cta_projects: 'View My Projects',
-      hero_cta_cv: 'Download CV',
+      hero_cta_cv: 'Preview CV',
       hero_preview_cv: 'Preview CV',
       hero_univ_badge: 'Information Systems @ UPNVJ',
       hero_gpa_badge: 'GPA 3.84',
@@ -92,6 +92,7 @@
       proj1_kpi_title: 'MBG Operations KPI',
       proj1_tag_live: 'Live Streamlit',
       proj1_stat1_label: 'Records',
+      proj1_stat1_val: '5,000+',
       proj1_stat3_label: 'Provinces',
       proj1_title: 'Business Intelligence Dashboard – Nutritious Meal Program (MBG)',
       proj1_desc: 'Interactive BI dashboard turning 5,000+ operational records across 38 provinces into KPI insights; engineered data cleaning and ETL pipelines, and built geographic allocation heatmaps with high-frequency drill-down filters.',
@@ -177,6 +178,30 @@
       certificates_heading: 'Certificates',
       certificates_sub: 'Short courses and credentials in data and AI fundamentals.',
       cert_verify: 'Verify credential',
+      cert_credential_id_label: 'Credential ID:',
+      cert1_date: 'Jul 22, 2026',
+      cert1_desc: 'Data processing principles, identifying data pipelines, and applying data analysis logic to support business decisions.',
+      cert1_tag1: 'Data pipeline',
+      cert1_tag2: 'Data analysis',
+      cert2_date: 'Jul 22, 2026',
+      cert2_desc: 'Classifying data with the IBM Granite AI model and the basics of applying large language models to data analysis and governance.',
+      cert2_tag2: 'Data classification',
+      cert3_date: 'Jul 25, 2026',
+      cert3_desc: 'Fundamentals of AI autonomous agents and their architecture for automating workflows, and applying LLMs to business tasks.',
+      cert3_tag1: 'AI agents',
+      cert4_date: 'Jun 15, 2026 • Valid until Jun 15, 2029',
+      cert4_desc: 'Foundations of artificial intelligence, machine learning, and generative AI, and how AI solutions are applied to technical problems.',
+
+      // Experience & Business Skill Tags
+      skill_leadership_coord: 'Leadership & Team Coordination',
+      skill_operational_planning: 'Operational Planning',
+      skill_budgeting_cost: 'Budgeting & Cost Control',
+      skill_budgeting_inventory: 'Budgeting & Inventory Management',
+      skill_stakeholder_coord: 'Stakeholder Coordination',
+      skill_bp_process_modeling: 'Process Modeling',
+      skill_bp_erp_lifecycle: 'ERP Lifecycle',
+      skill_bp_supply_chain: 'Supply Chain',
+      skill_bp_inventory_mgmt: 'Inventory Management',
       
       // Skills (06)
       skills_tag: '06 • Competency Toolkit',
@@ -252,7 +277,10 @@
       mbg_modal_live_btn: 'Open Live Streamlit App ↗',
       mbg_source_code_btn: 'Source Code ↗',
       mbg_live_demo: 'Live Streamlit App ↗',
+      mbg_overview_caption: 'Full Streamlit BI Dashboard Overview',
       mbg_overview_zoom: 'Full Dashboard Overview (Click to enlarge)',
+      chart_preview_unavailable: 'Chart preview unavailable',
+      tech_etl_pipelines: 'ETL Pipelines',
       
       // ERP Modal
       erp_modal_title: 'ERP Supply Chain Implementation – B2RP Collection',
@@ -277,6 +305,8 @@
       erp_o2c_caption: 'To-Be Order-to-Cash (O2C) Workflow',
       erp_p2p_caption: 'To-Be Procure-to-Pay (P2P) Workflow',
       erp_odoo_caption: 'Odoo 17 Enterprise Operations',
+      erp_preview_unavailable: 'Dashboard preview unavailable',
+      diagram_preview_unavailable: 'Diagram preview unavailable',
       
       // Autonomous Procure-to-Pay & RFQ Modal
       b2rp_auto_modal_title: 'Autonomous Procure-to-Pay & RFQ System – B2RP Collection',
@@ -299,6 +329,7 @@
       b2rp_auto_res2_label: 'Prevents procurement spikes with predictive burn rate',
       b2rp_auto_res3_val: '0%',
       b2rp_auto_res3_label: 'Target RFQ duplication via relational filtering',
+      b2rp_auto_overview_caption: 'Full n8n Hybrid Workflow Overview – B2RP Collection',
       b2rp_auto_overview_zoom: 'Full Hybrid Workflow Overview (Click to enlarge)',
       b2rp_auto_wf1_caption: 'Workflow 1: Daily Monitoring & Gemini AI',
       b2rp_auto_wf2_caption: 'Workflow 2: 1-Click Webhook Approval',
@@ -308,7 +339,13 @@
       cv_modal_subtitle: 'Information Systems Undergraduate • Data & BI Analyst',
       cv_summary_title: 'Professional Summary',
       cv_summary_text: 'Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. Proficient in Python, SQL, Streamlit, Plotly, and Odoo 17 ERP.',
-      cv_download_btn: 'Download PDF CV',
+      cv_meta_email_label: 'Email:',
+      cv_meta_location_label: 'Location:',
+      cv_meta_gpa_label: 'GPA:',
+      cv_meta_gpa_val: '3.84 / 4.00 (UPN Veteran Jakarta)',
+      cv_meta_format_label: 'Format:',
+      cv_meta_format_val: 'PDF · Updated Dec 2026',
+      cv_download_btn: 'Download CV PDF',
       cv_contact_direct: 'Contact Directly via Email'
     },
     
@@ -334,10 +371,10 @@
       hero_bio: 'Mahasiswa S1 Sistem Informasi dengan pengalaman langsung dalam analisis data, Business Intelligence, dan analisis proses bisnis. Saya mentransformasikan data operasional menjadi dasbor KPI dan wawasan strategis menggunakan Python, SQL, dan tools BI.',
       hero_location: 'Depok, Indonesia',
       hero_cta_projects: 'Lihat Proyek Saya',
-      hero_cta_cv: 'Unduh CV',
+      hero_cta_cv: 'Pratinjau CV',
       hero_preview_cv: 'Pratinjau CV',
       hero_univ_badge: 'Sistem Informasi @ UPNVJ',
-      hero_gpa_badge: 'IPK 3.84',
+      hero_gpa_badge: 'IPK 3,84',
       hero_rotating_badge: 'ANALISIS DATA • BUSINESS INTELLIGENCE •',
       hero_chip_analyst: 'Analis Data',
       hero_chip_bierp: 'BI & ERP',
@@ -365,12 +402,12 @@
       
       // KPI Badges
       kpi1_title: 'Prestasi Akademik',
-      kpi1_score: '3.84',
-      kpi1_label: 'IPK / Skala 4.00',
+      kpi1_score: '3,84',
+      kpi1_label: 'IPK / Skala 4,00',
       kpi1_desc: 'Prestasi akademik yang konsisten tinggi dan predikat nilai kumulatif memuaskan di setiap semester.',
       
       kpi2_title: 'Volume Data',
-      kpi2_score: '5,000+',
+      kpi2_score: '5.000+',
       kpi2_label: 'Catatan Operasional Dianalisis',
       kpi2_desc: 'Diproses, dibersihkan, dan dimodelkan ke alur analitik KPI dengan Python & SQL.',
       
@@ -380,7 +417,7 @@
       kpi3_desc: 'Deployment dasbor BI, implementasi ERP Odoo 17 menyeluruh, dan alur kerja pengadaan otonomus berbasis n8n + Gemini AI.',
       
       kpi4_title: 'Kompetisi',
-      kpi4_score: 'Semifinalist',
+      kpi4_score: 'Semifinalis',
       kpi4_label: 'Gandeng Business Case 2026',
       kpi4_desc: 'Kompetisi tingkat nasional yang berkolaborasi dengan Bank Central Asia (BCA).',
       
@@ -395,12 +432,13 @@
       proj1_kpi_title: 'KPI Operasional MBG',
       proj1_tag_live: 'Live Streamlit',
       proj1_stat1_label: 'Catatan',
+      proj1_stat1_val: '5.000+',
       proj1_stat3_label: 'Provinsi',
       proj1_title: 'Dasbor Business Intelligence – Program Makanan Bergizi (MBG)',
       proj1_desc: 'Dasbor BI interaktif yang mengubah 5.000+ catatan operasional di 38 provinsi menjadi wawasan KPI; merancang alur pembersihan dan ETL data, serta membangun heatmap alokasi geografis dengan filter drill-down.',
       proj1_cta: 'Lihat Studi Kasus',
       proj_cta: 'Lihat Studi Kasus',
-      proj_live_demo: 'Live App ↗',
+      proj_live_demo: 'Buka Aplikasi ↗',
       
       proj2_badge: 'ERP & BPMN',
       proj2_date: 'Mei – Jul 2026',
@@ -427,50 +465,50 @@
       
       // Achievement (03)
       achieve_tag: '03 • Prestasi Kompetisi',
-      achieve_title: 'Semifinalist – Gandeng Business Case Competition 2026',
+      achieve_title: 'Semifinalis – Gandeng Business Case Competition 2026',
       achieve_collab: 'Gandeng Competition × PT Bank Central Asia (BCA) • Apr – Mei 2026',
       achieve_desc: 'Melakukan riset pasar mendalam, analisis kuantitatif perilaku konsumen, dan pemodelan pertumbuhan. Merumuskan strategi akuisisi pemasaran omnichannel dengan peta jalan keuangan dan eksekusi 12 bulan yang realistis.',
-      achieve_badge_top: 'Semifinalist',
-      achieve_badge_sub: 'National Semifinalist',
+      achieve_badge_top: 'Semifinalis',
+      achieve_badge_sub: 'Semifinalis Nasional',
       achieve_badge_eval: 'Dinilai berdasarkan kelayakan strategis, kedalaman analisis data, dan pemodelan keuangan.',
       
       // Experience (04)
       exp_tag: '04 • Linimasa Organisasi',
       exp_heading: 'Kepemimpinan & Dampak <span class="italic text-amber-brand">Organisasi</span>',
       
-      exp1_role: 'Staff Dinamika Mahasiswa',
+      exp1_role: 'Staf Dinamika Mahasiswa',
       exp1_org: 'HIMA S1 Sistem Informasi (Himpunan Mahasiswa)',
       exp1_date: 'Jan 2026 – Sekarang',
       exp1_desc: 'Menginisiasi program keterlibatan mahasiswa dan penguatan akademik bagi angkatan Sistem Informasi, memfasilitasi bimbingan akademik, serta mengoordinasikan sesi umpan balik berbasis data dengan pihak fakultas.',
       
       exp_gemas_role: 'Ketua Divisi Pengelolaan Konsumsi – GEMAS (Pengabdian Masyarakat)',
       exp_gemas_org: 'HIMA S1 Sistem Informasi UPNVJ',
-      exp_gemas_date: 'September 2026 – November 2026',
+      exp_gemas_date: 'Sep 2026 – Nov 2026',
       exp_gemas_desc: 'Memimpin dan mengoordinasikan 4 anggota tim dalam mengelola kebutuhan konsumsi bagi 40 orang selama 5 hari kegiatan. Mengoordinasikan perencanaan menu, pengadaan bahan makanan, serta proses memasak dan distribusi konsumsi. Berkolaborasi dengan anggota tim, Project Officer (PO), dan Vice Project Officer (VPO) dalam mengoptimalkan anggaran konsumsi dari Rp3 juta menjadi Rp2,5 juta (penghematan 16,7%), dengan seluruh kebutuhan konsumsi terpenuhi.',
       exp_gemas_skills: [
         'Google Sheets',
-        'Leadership & Team Coordination',
-        'Operational Planning',
-        'Budgeting & Cost Control'
+        'Kepemimpinan & Koordinasi Tim',
+        'Perencanaan Operasional',
+        'Penganggaran & Pengendalian Biaya'
       ],
 
       exp_visit_role: 'Ketua Divisi Sarana dan Prasarana – Studi Banding HIMSI UPNVJ × HIMATIK PNJ',
       exp_visit_org: 'HIMA S1 Sistem Informasi UPNVJ',
-      exp_visit_date: 'Juli 2026 – Agustus 2026',
+      exp_visit_date: 'Jul 2026 – Agu 2026',
       exp_visit_desc: 'Memimpin 3 anggota divisi dalam merencanakan dan mengelola kebutuhan perlengkapan kegiatan, mulai dari pengadaan hingga distribusi. Menyusun anggaran serta melakukan inventarisasi perlengkapan untuk memastikan seluruh kebutuhan kegiatan terpenuhi tepat waktu. Berkoordinasi dengan panitia internal dan HIMATIK PNJ dalam memenuhi kebutuhan logistik serta menangani perubahan kebutuhan operasional.',
       exp_visit_skills: [
-        'Leadership & Team Coordination',
-        'Operational Planning',
-        'Budgeting & Inventory Management',
-        'Stakeholder Coordination'
+        'Kepemimpinan & Koordinasi Tim',
+        'Perencanaan Operasional',
+        'Penganggaran & Manajemen Inventaris',
+        'Koordinasi Pemangku Kepentingan'
       ],
       
-      exp2_role: 'Head of Supervisory Division (Ketua Pengawas)',
+      exp2_role: 'Ketua Pengawas',
       exp2_org: 'Pemilihan Raya Universitas',
       exp2_date: 'Okt – Des 2025',
       exp2_desc: 'Memimpin tim pengawas lintas fungsi beranggotakan 4 orang dalam mengawal transparansi pemilu demokratis universitas, menegakkan aturan pemilihan konstitusional, dan mengaudit metrik partisipasi pemilih.',
       
-      exp3_role: 'Logistic Staff (Staf Logistik)',
+      exp3_role: 'Staf Logistik',
       exp3_org: 'UKM EXPO Universitas',
       exp3_date: 'Jul – Sep 2025',
       exp3_desc: 'Mengatur logistik sarana prasarana, penjadwalan aset vendor, serta tata letak panggung untuk puluhan organisasi mahasiswa, menjamin kelancaran jalannya acara dan pelacakan inventaris yang rapi.',
@@ -480,6 +518,30 @@
       certificates_heading: 'Sertifikat',
       certificates_sub: 'Kursus singkat dan kredensial dalam dasar-dasar data dan AI.',
       cert_verify: 'Verifikasi kredensial',
+      cert_credential_id_label: 'ID Kredensial:',
+      cert1_date: '22 Jul 2026',
+      cert1_desc: 'Prinsip pemrosesan data, identifikasi pipeline data, dan penerapan logika analisis data untuk mendukung keputusan bisnis.',
+      cert1_tag1: 'Pipeline data',
+      cert1_tag2: 'Analisis data',
+      cert2_date: '22 Jul 2026',
+      cert2_desc: 'Mengklasifikasikan data menggunakan model AI IBM Granite serta dasar penerapan large language model untuk analisis dan tata kelola data.',
+      cert2_tag2: 'Klasifikasi data',
+      cert3_date: '25 Jul 2026',
+      cert3_desc: 'Dasar-dasar agen otonom AI dan arsitekturnya untuk mengotomatiskan alur kerja, serta penerapan LLM pada tugas bisnis.',
+      cert3_tag1: 'Agen AI',
+      cert4_date: '15 Jun 2026 • Berlaku s.d. 15 Jun 2029',
+      cert4_desc: 'Dasar-dasar kecerdasan buatan, machine learning, dan generative AI, serta penerapan solusi AI untuk menyelesaikan masalah teknis.',
+
+      // Experience & Business Skill Tags
+      skill_leadership_coord: 'Kepemimpinan & Koordinasi Tim',
+      skill_operational_planning: 'Perencanaan Operasional',
+      skill_budgeting_cost: 'Penganggaran & Pengendalian Biaya',
+      skill_budgeting_inventory: 'Penganggaran & Manajemen Inventaris',
+      skill_stakeholder_coord: 'Koordinasi Pemangku Kepentingan',
+      skill_bp_process_modeling: 'Pemodelan Proses',
+      skill_bp_erp_lifecycle: 'Siklus Hidup ERP',
+      skill_bp_supply_chain: 'Rantai Pasok',
+      skill_bp_inventory_mgmt: 'Manajemen Inventaris',
       
       // Skills (06)
       skills_tag: '06 • Toolkit Kompetensi',
@@ -501,7 +563,7 @@
       
       skill_group4_title: 'Bahasa',
       lang_id_name: 'Bahasa Indonesia',
-      lang_id_lvl: 'Penutur Asli (Native)',
+      lang_id_lvl: 'Bahasa Ibu',
       lang_en_name: 'Bahasa Inggris',
       lang_en_lvl: 'Kemahiran Kerja Profesional',
       
@@ -552,10 +614,13 @@
       mbg_chart2_caption: 'Grafik 2: Kepadatan Distribusi Katering vs Biaya Harian',
       mbg_hosting_notice: 'Catatan: Aplikasi live mungkin membutuhkan beberapa detik untuk aktif (free hosting).',
       mbg_view_screenshots_btn: 'Lihat Tangkapan Layar',
-      mbg_modal_live_btn: 'Buka Live Streamlit App ↗',
+      mbg_modal_live_btn: 'Buka Aplikasi Streamlit ↗',
       mbg_source_code_btn: 'Kode Sumber ↗',
-      mbg_live_demo: 'Live Streamlit App ↗',
+      mbg_live_demo: 'Buka Aplikasi Streamlit ↗',
+      mbg_overview_caption: 'Tampilan Lengkap Dasbor BI Streamlit',
       mbg_overview_zoom: 'Tampilan Lengkap Dasbor (Klik untuk memperbesar)',
+      chart_preview_unavailable: 'Pratinjau grafik belum tersedia',
+      tech_etl_pipelines: 'Pipeline ETL',
       
       // ERP Modal
       erp_modal_title: 'Implementasi Supply Chain ERP – B2RP Collection',
@@ -580,10 +645,12 @@
       erp_o2c_caption: 'Alur Kerja To-Be Order-to-Cash (O2C)',
       erp_p2p_caption: 'Alur Kerja To-Be Procure-to-Pay (P2P)',
       erp_odoo_caption: 'Operasional Sistem Odoo 17 Enterprise',
+      erp_preview_unavailable: 'Pratinjau dasbor belum tersedia',
+      diagram_preview_unavailable: 'Pratinjau diagram belum tersedia',
       
       // Autonomous Procure-to-Pay & RFQ Modal
       b2rp_auto_modal_title: 'Sistem Otonomus Procure-to-Pay & RFQ – B2RP Collection',
-      b2rp_auto_modal_role: 'Automation Engineer • n8n, Google Gemini AI & Gmail API',
+      b2rp_auto_modal_role: 'Spesialis Otomasi Alur Kerja • n8n, Google Gemini AI & Gmail API',
       b2rp_auto_overview_title: 'Ikhtisar & Rumusan Masalah',
       b2rp_auto_overview_text: 'Konveksi B2RP Collection (kapasitas ~8.000 pcs hijab/bulan) menghadapi pencatatan ganda, pengadaan reaktif setelah stok habis, ketiadaan notifikasi proaktif ke Owner, serta lonjakan belanja (procurement spikes), sementara sistem ERP penuh terlalu kompleks untuk operasional harian UMKM.',
       b2rp_auto_arch_title: 'Arsitektur Hybrid (2 Alur Kerja Otonomus)',
@@ -602,6 +669,7 @@
       b2rp_auto_res2_label: 'Cegah lonjakan belanja lewat prediksi burn rate',
       b2rp_auto_res3_val: '0%',
       b2rp_auto_res3_label: 'Target duplikasi RFQ melalui filter relasional',
+      b2rp_auto_overview_caption: 'Tampilan Lengkap Arsitektur Hybrid n8n – B2RP Collection',
       b2rp_auto_overview_zoom: 'Tampilan Lengkap Arsitektur Hybrid (Klik untuk memperbesar)',
       b2rp_auto_wf1_caption: 'Alur Kerja 1: Monitoring Harian & Gemini AI',
       b2rp_auto_wf2_caption: 'Alur Kerja 2: Persetujuan Webhook 1 Klik',
@@ -611,12 +679,18 @@
       cv_modal_subtitle: 'Mahasiswa S1 Sistem Informasi • Analis Data & BI',
       cv_summary_title: 'Ringkasan Profesional',
       cv_summary_text: 'Mahasiswa S1 Sistem Informasi dengan pengalaman praktis dalam analisis data, Business Intelligence, dan analisis proses bisnis. Menguasai Python, SQL, Streamlit, Plotly, dan ERP Odoo 17.',
+      cv_meta_email_label: 'Email:',
+      cv_meta_location_label: 'Lokasi:',
+      cv_meta_gpa_label: 'IPK:',
+      cv_meta_gpa_val: '3,84 / 4,00 (UPN Veteran Jakarta)',
+      cv_meta_format_label: 'Format:',
+      cv_meta_format_val: 'PDF · Diperbarui Des 2026',
       cv_download_btn: 'Unduh PDF CV',
       cv_contact_direct: 'Hubungi Langsung via Email'
     }
   };
 
-  // Get initial language preference
+  // Get initial language preference (EN default on first load unless ?lang= or saved preference exists)
   function getPreferredLanguage() {
     const urlParams = new URLSearchParams(window.location.search);
     const queryLang = urlParams.get('lang');
@@ -627,10 +701,6 @@
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved === 'id' || saved === 'en') {
       return saved;
-    }
-    const browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-    if (browserLang.startsWith('id')) {
-      return 'id';
     }
     return 'en';
   }
