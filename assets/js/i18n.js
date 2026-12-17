@@ -235,7 +235,7 @@
       footer_desc: 'Open for internships, Business Intelligence analyst roles, and process modeling collaborations.',
       footer_internship_note: 'Open to Data, BI & Business Process internships — available immediately (Onsite / Hybrid).',
       footer_copy_email: 'Copy Email',
-      footer_credits: 'Designed with "The Friendly Analyst" System • Urbanist & Tailwind',
+      footer_credits: 'Designed with "The Friendly Analyst" System • Inter & Tailwind',
       footer_copyright: '© 2026 Vicky Juni Hendri. All rights reserved. Depok, Indonesia.',
       
       // Common Modal Terms
@@ -582,7 +582,7 @@
       footer_desc: 'Terbuka untuk posisi magang, peran analis Business Intelligence, dan kolaborasi pemodelan proses bisnis.',
       footer_internship_note: 'Terbuka untuk magang Data, BI & Proses Bisnis — siap mulai secepatnya (Onsite / Hybrid).',
       footer_copy_email: 'Salin Email',
-      footer_credits: 'Dirancang dengan Sistem "The Friendly Analyst" • Urbanist & Tailwind',
+      footer_credits: 'Dirancang dengan Sistem "The Friendly Analyst" • Inter & Tailwind',
       footer_copyright: '© 2026 Vicky Juni Hendri. Hak cipta dilindungi. Depok, Indonesia.',
       
       // Common Modal Terms
@@ -770,10 +770,10 @@
     langButtons.forEach((btn) => {
       const btnLang = btn.getAttribute('data-lang');
       if (btnLang === lang) {
-        btn.classList.add('bg-amber-brand', 'text-ink', 'font-black');
+        btn.classList.add('bg-amber-brand', 'text-ink', 'font-medium');
         btn.classList.remove('text-white/70', 'hover:text-white');
       } else {
-        btn.classList.remove('bg-amber-brand', 'text-ink', 'font-black');
+        btn.classList.remove('bg-amber-brand', 'text-ink', 'font-medium');
         btn.classList.add('text-white/70', 'hover:text-white');
       }
     });

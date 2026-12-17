@@ -53,11 +53,11 @@ document.addEventListener('DOMContentLoaded', () => {
       if (scrollPos >= top && scrollPos < top + height) {
         desktopNavLinks.forEach((link) => {
           if (link.getAttribute('href') === `#${id}`) {
-            link.classList.add('text-amber-brand', 'font-bold');
+            link.classList.add('text-amber-brand', 'font-semibold');
             link.classList.remove('text-white/80');
             link.classList.add('after:content-[\'\']', 'after:absolute', 'after:bottom-0', 'after:left-0', 'after:w-full', 'after:h-[2px]', 'after:bg-amber-brand', 'after:rounded-full');
           } else {
-            link.classList.remove('text-amber-brand', 'font-bold');
+            link.classList.remove('text-amber-brand', 'font-semibold');
             link.classList.add('text-white/80');
             link.classList.remove('after:content-[\'\']', 'after:absolute', 'after:bottom-0', 'after:left-0', 'after:w-full', 'after:h-[2px]', 'after:bg-amber-brand', 'after:rounded-full');
           }

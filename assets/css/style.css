@@ -76,7 +76,7 @@ html {
 }
 
 body {
-  font-family: 'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   background-color: var(--color-bg);
   color: var(--color-ink);
   overflow-x: hidden;
@@ -151,7 +151,7 @@ body {
 
 .nav-link.active {
   color: var(--color-amber);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .nav-link.active::after {
@@ -179,7 +179,7 @@ a:focus-visible, button:focus-visible {
 .lang-btn.active {
   background-color: var(--color-amber);
   color: #111111;
-  font-weight: 800;
+  font-weight: 500;
 }
 
 /* Modal Backdrop */

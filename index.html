@@ -30,7 +30,7 @@
       theme: {
         extend: {
           fontFamily: {
-            urbanist: ['Urbanist', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
           },
           colors: {
             forest: {
@@ -52,10 +52,10 @@
     }
   </script>
 
-  <!-- Google Fonts: Urbanist -->
+  <!-- Google Fonts: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;display=swap" rel="stylesheet">
 
   <!-- Custom Stylesheets -->
   <link rel="stylesheet" href="assets/css/style.css">
@@ -68,12 +68,12 @@
     <nav class="bg-forest dark:bg-[#0D2218] text-white rounded-full px-5 sm:px-7 py-3 flex items-center justify-between shadow-[0_8px_30px_rgba(18,67,46,0.18)] dark:shadow-[0_8px_32px_rgba(0,0,0,0.6)] border border-[#1b563d]/40 dark:border-[#1E4A34] backdrop-blur-md transition-colors">
       <!-- Brand Logo -->
       <a class="flex items-center gap-2.5 group" href="#hero">
-        <span class="w-8 h-8 rounded-full bg-amber-brand flex items-center justify-center text-ink font-black text-base shadow-sm group-hover:scale-105 transition-transform">
+        <span class="w-8 h-8 rounded-full bg-amber-brand flex items-center justify-center text-ink font-semibold text-base shadow-sm group-hover:scale-105 transition-transform">
           <svg class="w-4 h-4 text-forest-dark" fill="currentColor" viewBox="0 0 24 24">
             <path d="M4 19h16v-2H4v2zm4-6h12v-2H8v2zm-4-6h16V5H4v2z"></path>
           </svg>
         </span>
-        <span class="text-xl font-extrabold tracking-tight text-white group-hover:text-amber-brand transition-colors">
+        <span class="text-xl font-semibold tracking-tight text-white group-hover:text-amber-brand transition-colors">
           Vicky<span class="text-amber-brand">.</span>
         </span>
       </a>
@@ -81,7 +81,7 @@
       <!-- Center Links (Desktop) -->
       <ul class="hidden lg:flex items-center gap-4 xl:gap-6 text-[14px] xl:text-[15px] font-medium tracking-wide">
         <li>
-          <a class="desktop-nav-link text-amber-brand font-bold relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-amber-brand after:rounded-full transition-colors" href="#hero" data-i18n="nav_home">Home</a>
+          <a class="desktop-nav-link text-amber-brand font-semibold relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-amber-brand after:rounded-full transition-colors" href="#hero" data-i18n="nav_home">Home</a>
         </li>
         <li><a class="desktop-nav-link text-white/80 hover:text-white transition-colors py-1 relative" href="#about" data-i18n="nav_about">About</a></li>
         <li><a class="desktop-nav-link text-white/80 hover:text-white transition-colors py-1 relative" href="#projects" data-i18n="nav_projects">Projects</a></li>
@@ -94,7 +94,7 @@
       <!-- Right Controls: Language Switcher + Theme Toggle + CTA -->
       <div class="flex items-center gap-2 sm:gap-3">
         <!-- Language Switcher Pill -->
-        <div class="flex items-center bg-black/25 dark:bg-black/40 rounded-full p-0.5 border border-white/15 text-xs font-bold" role="group" aria-label="Language selection">
+        <div class="flex items-center bg-black/25 dark:bg-black/40 rounded-full p-0.5 border border-white/15 text-[11px] font-medium" role="group" aria-label="Language selection">
           <button type="button" class="lang-btn px-2.5 py-1 rounded-full transition-all text-white/70 hover:text-white" data-lang="en">EN</button>
           <button type="button" class="lang-btn px-2.5 py-1 rounded-full transition-all text-white/70 hover:text-white" data-lang="id">ID</button>
         </div>
@@ -113,7 +113,7 @@
         </button>
 
         <!-- Contact CTA Button -->
-        <a class="hidden sm:inline-flex bg-white hover:bg-softwhite text-forest font-bold text-[14px] px-5 sm:px-6 py-2 rounded-full transition-all duration-200 shadow-sm hover:shadow hover:scale-[1.02]" href="mailto:vickyjunihendri@gmail.com" data-i18n="nav_contact">
+        <a class="hidden sm:inline-flex bg-white hover:bg-softwhite text-forest font-medium text-[13.5px] px-5 sm:px-6 py-2 rounded-full transition-all duration-200 shadow-sm hover:shadow hover:scale-[1.02]" href="mailto:vickyjunihendri@gmail.com" data-i18n="nav_contact">
           Contact Me
         </a>
 
@@ -132,8 +132,8 @@
     <div class="fixed top-4 right-4 left-4 bg-forest dark:bg-[#0D2218] rounded-3xl p-6 shadow-2xl border border-white/20 text-white max-w-sm mx-auto">
       <div class="flex items-center justify-between pb-4 border-b border-white/15">
         <a class="flex items-center gap-2 group" href="#hero">
-          <span class="w-7 h-7 rounded-full bg-amber-brand flex items-center justify-center text-ink font-black text-sm">V</span>
-          <span class="text-lg font-extrabold text-white">Vicky<span class="text-amber-brand">.</span></span>
+          <span class="w-7 h-7 rounded-full bg-amber-brand flex items-center justify-center text-ink font-semibold text-sm">V</span>
+          <span class="text-lg font-semibold text-white">Vicky<span class="text-amber-brand">.</span></span>
         </a>
         <button type="button" id="mobile-menu-close" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white" aria-label="Close menu">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -154,10 +154,10 @@
 
       <div class="pt-4 border-t border-white/15 flex flex-col gap-3">
         <div class="flex items-center justify-between">
-          <span class="text-xs text-white/70 font-semibold uppercase tracking-wider" data-i18n="nav_settings">Settings</span>
+          <span class="text-[11px] text-white/70 font-medium uppercase tracking-wider" data-i18n="nav_settings">Settings</span>
           <div class="flex items-center gap-2">
             <!-- Language toggle inside mobile menu -->
-            <div class="flex items-center bg-black/30 rounded-full p-0.5 border border-white/15 text-xs font-bold">
+            <div class="flex items-center bg-black/30 rounded-full p-0.5 border border-white/15 text-[11px] font-medium">
               <button type="button" class="lang-btn px-2.5 py-1 rounded-full text-white/70" data-lang="en">EN</button>
               <button type="button" class="lang-btn px-2.5 py-1 rounded-full text-white/70" data-lang="id">ID</button>
             </div>
@@ -174,7 +174,7 @@
           </div>
         </div>
 
-        <a class="mobile-nav-link w-full bg-white text-forest text-center font-bold text-sm py-2.5 rounded-full shadow-sm" href="mailto:vickyjunihendri@gmail.com" data-i18n="nav_contact">
+        <a class="mobile-nav-link w-full bg-white text-forest text-center font-medium text-[13.5px] py-2.5 rounded-full shadow-sm" href="mailto:vickyjunihendri@gmail.com" data-i18n="nav_contact">
           Contact Me
         </a>
       </div>
@@ -194,32 +194,32 @@
             <span class="selection-handle -top-[4.5px] -right-[4.5px]"></span>
             <span class="selection-handle -bottom-[4.5px] -left-[4.5px]"></span>
             <span class="selection-handle -bottom-[4.5px] -right-[4.5px]"></span>
-            <span class="text-forest dark:text-amber-brand text-[13px] font-extrabold tracking-wider uppercase flex items-center gap-2">
+            <span class="text-forest dark:text-amber-brand text-[12px] font-medium tracking-wider uppercase flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-amber-brand animate-ping inline-block"></span>
               <span data-i18n="hero_badge">Hello There!</span>
             </span>
           </div>
 
           <!-- Headline (with accessible contrast on light background) -->
-          <h1 class="text-ink dark:text-white text-3xl sm:text-4xl lg:text-[46px] xl:text-[52px] font-black leading-[1.2] tracking-tight" data-i18n-html="hero_headline">
+          <h1 class="text-ink dark:text-white text-[2.25rem] sm:text-[2.75rem] lg:text-[3.25rem] xl:text-[3.5rem] font-semibold leading-[1.15] tracking-tight" data-i18n-html="hero_headline">
             I'm <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Information Systems Student Focused on <span class="whitespace-nowrap">Data &amp; BI.</span>
           </h1>
 
           <!-- Bio Paragraph -->
-          <p class="text-slate dark:text-[#9BA9A2] text-base lg:text-[17px] leading-relaxed max-w-xl font-normal" data-i18n="hero_bio">
+          <p class="text-slate dark:text-[#9BA9A2] text-[14px] lg:text-[15px] leading-relaxed max-w-xl font-normal" data-i18n="hero_bio">
             Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. I turn operational data into KPI dashboards and insights using Python, SQL, and BI tools.
           </p>
 
           <!-- Location & Availability Badges -->
           <div class="flex flex-wrap items-center gap-2.5 pt-1">
-            <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-forest/10 dark:bg-forest/30 text-forest dark:text-[#64D8A4]">
+            <span class="inline-flex items-center gap-1.5 text-[11.5px] font-medium px-3 py-1.5 rounded-full bg-forest/10 dark:bg-forest/30 text-forest dark:text-[#64D8A4]">
               <svg class="w-3.5 h-3.5 text-forest dark:text-[#64D8A4]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"></path>
                 <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
               <span data-i18n="hero_location">Depok, Indonesia</span>
             </span>
-            <span class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full bg-amber-brand/15 dark:bg-amber-brand/15 text-amber-contrast dark:text-amber-brand border border-amber-brand/30">
+            <span class="inline-flex items-center gap-1.5 text-[11.5px] font-medium px-3 py-1.5 rounded-full bg-amber-brand/15 dark:bg-amber-brand/15 text-amber-contrast dark:text-amber-brand border border-amber-brand/30">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" aria-hidden="true"></span>
               <span data-i18n="hero_availability">Available immediately · Onsite / Hybrid</span>
             </span>
@@ -228,7 +228,7 @@
           <!-- Action Buttons -->
           <div class="flex flex-wrap items-center gap-4 pt-3">
             <!-- Primary CTA Button -->
-            <a class="group bg-forest hover:bg-forest-dark dark:bg-forest dark:hover:bg-[#18533a] text-white font-bold text-[15px] pl-3 pr-7 py-3 rounded-full flex items-center gap-3 transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5 border border-[#1b563d]" href="#projects">
+            <a class="group bg-forest hover:bg-forest-dark dark:bg-forest dark:hover:bg-[#18533a] text-white font-medium text-[13.5px] pl-3 pr-7 py-3 rounded-full flex items-center gap-3 transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5 border border-[#1b563d]" href="#projects">
               <span class="w-9 h-9 rounded-full bg-amber-brand flex items-center justify-center text-forest group-hover:rotate-45 transition-transform duration-300">
                 <svg class="w-4 h-4 stroke-[2.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -238,7 +238,7 @@
             </a>
 
             <!-- Outlined CTA Button (Preview CV - Opens CV Preview Modal) -->
-            <button type="button" data-open-modal="modal-cv" class="group border-2 border-forest dark:border-amber-brand hover:bg-forest hover:text-white dark:hover:bg-amber-brand dark:hover:text-ink text-forest dark:text-amber-brand font-bold text-[15px] pl-3 pr-7 py-3 rounded-full transition-all duration-200 flex items-center gap-3 shadow-xs hover:shadow-md hover:-translate-y-0.5 cursor-pointer">
+            <button type="button" data-open-modal="modal-cv" class="group border-2 border-forest dark:border-amber-brand hover:bg-forest hover:text-white dark:hover:bg-amber-brand dark:hover:text-ink text-forest dark:text-amber-brand font-medium text-[13.5px] pl-3 pr-7 py-3 rounded-full transition-all duration-200 flex items-center gap-3 shadow-xs hover:shadow-md hover:-translate-y-0.5 cursor-pointer">
               <span class="w-9 h-9 rounded-full bg-forest/10 dark:bg-amber-brand/15 group-hover:bg-white dark:group-hover:bg-ink text-forest dark:text-amber-brand group-hover:text-forest dark:group-hover:text-amber-brand flex items-center justify-center transition-all duration-300">
                 <svg class="w-4 h-4 stroke-[2.5] transition-transform duration-300 group-hover:translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -270,12 +270,12 @@
                   style="mask-image: linear-gradient(to top, transparent 2%, black 20%); -webkit-mask-image: linear-gradient(to top, transparent 2%, black 20%);">
                 
                 <!-- Subtle badge on portrait bottom -->
-                <div class="absolute bottom-3 left-4 right-4 bg-forest/90 dark:bg-[#0A2218]/95 backdrop-blur-md text-white text-xs px-3.5 py-2 rounded-full flex items-center justify-between border border-white/20">
-                  <span class="font-bold flex items-center gap-1.5">
+                <div class="absolute bottom-3 left-4 right-4 bg-forest/90 dark:bg-[#0A2218]/95 backdrop-blur-md text-white text-[11.5px] px-3.5 py-2 rounded-full flex items-center justify-between border border-white/20">
+                  <span class="font-medium flex items-center gap-1.5">
                     <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
                     <span data-i18n="hero_univ_badge">Information Systems @ UPNVJ</span>
                   </span>
-                  <span class="text-amber-brand font-black" data-i18n="hero_gpa_badge">GPA 3.84</span>
+                  <span class="text-amber-brand font-semibold" data-i18n="hero_gpa_badge">GPA 3.84</span>
                 </div>
               </div>
             </div>
@@ -302,13 +302,13 @@
             </div>
 
             <!-- Floating Chip 1: Orange "Data Analyst" (Bottom-Left) -->
-            <div class="absolute -bottom-3 -left-5 z-20 bg-amber-brand text-ink font-extrabold text-[14px] px-5 py-2.5 rounded-full shadow-[0_10px_25px_rgba(255,168,0,0.35)] border-2 border-white flex items-center gap-2 animate-floatSlow select-none">
+            <div class="absolute -bottom-3 -left-5 z-20 bg-amber-brand text-ink font-medium text-[13px] px-5 py-2.5 rounded-full shadow-[0_10px_25px_rgba(255,168,0,0.35)] border-2 border-white flex items-center gap-2 animate-floatSlow select-none">
               <span class="w-2.5 h-2.5 rounded-full bg-forest"></span>
               <span data-i18n="hero_chip_analyst">Data Analyst</span>
             </div>
 
             <!-- Floating Chip 2: Green "BI & ERP" with Cursor (Mid-Right) -->
-            <div class="absolute top-1/2 -right-6 z-20 bg-forest text-white font-bold text-[14px] px-5 py-2.5 rounded-full shadow-[0_10px_25px_rgba(18,67,46,0.3)] border-2 border-white flex items-center gap-2.5 select-none animate-floatSubtle">
+            <div class="absolute top-1/2 -right-6 z-20 bg-forest text-white font-medium text-[13px] px-5 py-2.5 rounded-full shadow-[0_10px_25px_rgba(18,67,46,0.3)] border-2 border-white flex items-center gap-2.5 select-none animate-floatSubtle">
               <svg class="w-4 h-4 text-amber-brand fill-amber-brand" viewBox="0 0 24 24">
                 <path d="M4 0l16 12.279-6.951 1.17 4.325 8.817-3.596 1.734-4.35-8.879-5.428 5.702z"></path>
               </svg>
@@ -323,7 +323,7 @@
     <div class="relative w-full bg-amber-brand py-4.5 overflow-hidden border-y-2 border-ink dark:border-amber-soft select-none">
       <div class="flex whitespace-nowrap animate-marquee">
         <!-- Set 1 -->
-        <div class="flex items-center space-x-8 text-ink text-xl md:text-2xl font-black uppercase tracking-wider px-4">
+        <div class="flex items-center space-x-8 text-ink text-lg md:text-xl font-semibold uppercase tracking-wider px-4">
           <span data-i18n="marquee_data_analysis">Data Analysis</span><span class="text-forest font-bold">✳</span>
           <span data-i18n="marquee_bi">Business Intelligence</span><span class="text-forest font-bold">✳</span>
           <span data-i18n="marquee_erp">ERP Implementation</span><span class="text-forest font-bold">✳</span>
@@ -337,7 +337,7 @@
           <span data-i18n="marquee_supply">Supply Chain</span><span class="text-forest font-bold">✳</span>
         </div>
         <!-- Set 2 (for seamless loop) -->
-        <div class="flex items-center space-x-8 text-ink text-xl md:text-2xl font-black uppercase tracking-wider px-4">
+        <div class="flex items-center space-x-8 text-ink text-lg md:text-xl font-semibold uppercase tracking-wider px-4">
           <span data-i18n="marquee_data_analysis">Data Analysis</span><span class="text-forest font-bold">✳</span>
           <span data-i18n="marquee_bi">Business Intelligence</span><span class="text-forest font-bold">✳</span>
           <span data-i18n="marquee_erp">ERP Implementation</span><span class="text-forest font-bold">✳</span>
@@ -360,13 +360,13 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <!-- Bio Summary Left -->
         <div class="lg:col-span-5 space-y-6">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest border border-forest-light/40">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-medium text-[11px] uppercase tracking-widest border border-forest-light/40">
             <span data-i18n="about_tag">01 • About Vicky</span>
           </div>
-          <h2 class="text-3xl md:text-4xl font-extrabold text-ink dark:text-white leading-tight" data-i18n-html="about_heading">
+          <h2 class="text-[2rem] md:text-[2.75rem] font-semibold text-ink dark:text-white leading-tight" data-i18n-html="about_heading">
             Translating complex operational workflows into <span class="text-amber-contrast dark:text-amber-brand italic">actionable</span> intelligence.
           </h2>
-          <p class="text-slate dark:text-[#9BA9A2] text-base leading-relaxed" data-i18n="about_bio">
+          <p class="text-slate dark:text-[#9BA9A2] text-[14px] md:text-[15px] font-normal leading-relaxed" data-i18n="about_bio">
             I combine data analytical rigor with end-to-end business process modeling. My core focus lies in extracting raw records from databases, conducting structured ETL pipelines, and synthesizing them into intuitive executive dashboards.
           </p>
         </div>
@@ -375,60 +375,60 @@
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
           <!-- KPI 1: GPA -->
           <div class="bg-forest dark:bg-[#0F2A1E] rounded-[24px] p-7 text-white shadow-[0_8px_24px_rgba(18,67,46,0.12)] border border-[#1b563d] dark:border-[#1E4E37] flex flex-col justify-between hover:-translate-y-1 transition-transform">
-            <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-white/70">
+            <div class="flex items-center justify-between text-[11px] font-medium uppercase tracking-wider text-white/70">
               <span data-i18n="kpi1_title">Academic Performance</span>
               <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             </div>
             <div class="my-5">
-              <div class="text-3xl lg:text-4xl font-black text-amber-brand tracking-tight">
+              <div class="text-[2rem] lg:text-[2.25rem] font-semibold text-amber-brand tracking-tight">
                 <span class="kpi-counter" data-target="3.84" data-decimal="true">3.84</span>
               </div>
-              <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi1_label">GPA / 4.00 Scale</div>
+              <div class="text-white/80 font-medium text-[13px] mt-1" data-i18n="kpi1_label">GPA / 4.00 Scale</div>
             </div>
-            <p class="text-xs text-white/70 border-t border-white/10 pt-3" data-i18n="kpi1_desc">Consistently high academic standing and cumulative grade distinction across all semesters.</p>
+            <p class="text-[12px] font-normal text-white/70 border-t border-white/10 pt-3" data-i18n="kpi1_desc">Consistently high academic standing and cumulative grade distinction across all semesters.</p>
           </div>
 
           <!-- KPI 2: Records Analyzed -->
           <div class="bg-forest dark:bg-[#0F2A1E] rounded-[24px] p-7 text-white shadow-[0_8px_24px_rgba(18,67,46,0.12)] border border-[#1b563d] dark:border-[#1E4E37] flex flex-col justify-between hover:-translate-y-1 transition-transform">
-            <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-white/70">
+            <div class="flex items-center justify-between text-[11px] font-medium uppercase tracking-wider text-white/70">
               <span data-i18n="kpi2_title">Data Volume</span>
               <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             </div>
             <div class="my-5">
-              <div class="text-3xl lg:text-4xl font-black text-amber-brand tracking-tight">
+              <div class="text-[2rem] lg:text-[2.25rem] font-semibold text-amber-brand tracking-tight">
                 <span class="kpi-counter" data-target="5000" data-suffix="+">5,000+</span>
               </div>
-              <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi2_label">Operational Records Analyzed</div>
+              <div class="text-white/80 font-medium text-[13px] mt-1" data-i18n="kpi2_label">Operational Records Analyzed</div>
             </div>
-            <p class="text-xs text-white/70 border-t border-white/10 pt-3" data-i18n="kpi2_desc">Processed, cleaned, and modeled into KPI analytics pipelines with Python &amp; SQL.</p>
+            <p class="text-[12px] font-normal text-white/70 border-t border-white/10 pt-3" data-i18n="kpi2_desc">Processed, cleaned, and modeled into KPI analytics pipelines with Python &amp; SQL.</p>
           </div>
 
           <!-- KPI 3: Academic Projects (Updated Claim) -->
           <div class="bg-forest dark:bg-[#0F2A1E] rounded-[24px] p-7 text-white shadow-[0_8px_24px_rgba(18,67,46,0.12)] border border-[#1b563d] dark:border-[#1E4E37] flex flex-col justify-between hover:-translate-y-1 transition-transform">
-            <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-white/70">
+            <div class="flex items-center justify-between text-[11px] font-medium uppercase tracking-wider text-white/70">
               <span data-i18n="kpi3_title">System Delivery</span>
               <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             </div>
             <div class="my-5">
-              <div class="text-3xl lg:text-4xl font-black text-amber-brand tracking-tight">
+              <div class="text-[2rem] lg:text-[2.25rem] font-semibold text-amber-brand tracking-tight">
                 <span class="kpi-counter" data-target="3">3</span>
               </div>
-              <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi3_label">Academic Projects</div>
+              <div class="text-white/80 font-medium text-[13px] mt-1" data-i18n="kpi3_label">Academic Projects</div>
             </div>
-            <p class="text-xs text-white/70 border-t border-white/10 pt-3" data-i18n="kpi3_desc">Full lifecycle BI dashboard, end-to-end Odoo 17 ERP, and autonomous n8n + Gemini AI procurement workflow.</p>
+            <p class="text-[12px] font-normal text-white/70 border-t border-white/10 pt-3" data-i18n="kpi3_desc">Full lifecycle BI dashboard, end-to-end Odoo 17 ERP, and autonomous n8n + Gemini AI procurement workflow.</p>
           </div>
 
           <!-- KPI 4: Achievement -->
           <div class="bg-forest dark:bg-[#0F2A1E] rounded-[24px] p-7 text-white shadow-[0_8px_24px_rgba(18,67,46,0.12)] border border-[#1b563d] dark:border-[#1E4E37] flex flex-col justify-between hover:-translate-y-1 transition-transform">
-            <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-white/70">
+            <div class="flex items-center justify-between text-[11px] font-medium uppercase tracking-wider text-white/70">
               <span data-i18n="kpi4_title">Competition</span>
               <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             </div>
             <div class="my-5">
-              <div class="text-3xl font-black text-amber-brand tracking-tight" data-i18n="kpi4_score">Semifinalist</div>
-              <div class="text-white/80 font-bold text-sm mt-1" data-i18n="kpi4_label">Gandeng Business Case 2026</div>
+              <div class="text-[1.75rem] lg:text-[2rem] font-semibold text-amber-brand tracking-tight" data-i18n="kpi4_score">Semifinalist</div>
+              <div class="text-white/80 font-medium text-[13px] mt-1" data-i18n="kpi4_label">Gandeng Business Case 2026</div>
             </div>
-            <p class="text-xs text-white/70 border-t border-white/10 pt-3" data-i18n="kpi4_desc">National competition in collaboration with Bank Central Asia (BCA).</p>
+            <p class="text-[12px] font-normal text-white/70 border-t border-white/10 pt-3" data-i18n="kpi4_desc">National competition in collaboration with Bank Central Asia (BCA).</p>
           </div>
         </div>
       </div>
@@ -445,24 +445,24 @@
           </div>
           <div>
             <div class="flex flex-wrap items-center gap-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-amber-contrast dark:text-amber-brand" data-i18n="edu_tag">Education</span>
+              <span class="text-[11px] font-medium uppercase tracking-wider text-amber-contrast dark:text-amber-brand" data-i18n="edu_tag">Education</span>
               <span class="text-xs text-slate dark:text-[#83928B]" aria-hidden="true">•</span>
-              <span class="text-xs text-slate dark:text-[#83928B] font-semibold" data-i18n="edu_period">Aug 2024 – Present</span>
+              <span class="text-[12px] text-slate dark:text-[#83928B] font-normal" data-i18n="edu_period">Aug 2024 – Present</span>
               <span class="text-xs text-slate dark:text-[#83928B]" aria-hidden="true">•</span>
-              <span class="text-xs text-forest dark:text-[#64D8A4] font-semibold" data-i18n="edu_graduation">Expected graduation: 2028</span>
+              <span class="text-[12px] text-forest dark:text-[#64D8A4] font-normal" data-i18n="edu_graduation">Expected graduation: 2028</span>
             </div>
-            <div class="font-extrabold text-ink dark:text-white text-base mt-0.5" data-i18n="edu_degree">B.Sc. Information Systems</div>
-            <div class="text-slate dark:text-[#9BA9A2] text-sm font-medium" data-i18n="edu_school">Universitas Pembangunan Nasional "Veteran" Jakarta</div>
+            <div class="font-semibold text-ink dark:text-white text-[15px] mt-0.5" data-i18n="edu_degree">B.Sc. Information Systems</div>
+            <div class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal" data-i18n="edu_school">Universitas Pembangunan Nasional "Veteran" Jakarta</div>
           </div>
         </div>
 
         <!-- Right: Relevant Coursework Label + 3 Pills -->
         <div class="flex flex-col lg:items-end gap-2 lg:shrink-0 pt-4 border-t border-gray-200/70 dark:border-[#1F3D30] lg:pt-0 lg:border-t-0">
-          <span class="text-xs font-bold uppercase tracking-wider text-slate dark:text-[#9BA9A2]" data-i18n="edu_coursework_label">Relevant Coursework</span>
+          <span class="text-[11px] font-medium uppercase tracking-wider text-slate dark:text-[#9BA9A2]" data-i18n="edu_coursework_label">Relevant Coursework</span>
           <div class="flex flex-wrap lg:justify-end gap-2">
-            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-xs font-bold px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_1">Business Intelligence</span>
-            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-xs font-bold px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_2">Database Systems</span>
-            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-xs font-bold px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_3">Supply Chain Management</span>
+            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_1">Business Intelligence</span>
+            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_2">Database Systems</span>
+            <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="edu_cw_3">Supply Chain Management</span>
           </div>
         </div>
       </div>
@@ -474,10 +474,10 @@
         <!-- Section Header -->
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 lg:mb-10 gap-4">
           <div>
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-medium text-[11px] uppercase tracking-widest mb-3 border border-forest-light/40">
               <span data-i18n="projects_tag">02 • Featured Case Studies</span>
             </div>
-            <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white" data-i18n-html="projects_heading">
+            <h2 class="text-[2rem] md:text-[2.75rem] font-semibold text-ink dark:text-white leading-tight" data-i18n-html="projects_heading">
               High-Impact <span class="italic text-amber-brand">Data &amp; Systems</span> Projects
             </h2>
           </div>
@@ -502,32 +502,32 @@
 
               <div class="flex items-center justify-between relative z-10 gap-2 flex-wrap">
                 <div class="flex items-center gap-2">
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-bold px-3 py-1.5 rounded-full" data-i18n="proj1_badge">BI Dashboard</span>
-                  <span class="bg-amber-brand text-ink text-[11px] font-black px-2.5 py-1 rounded-full shadow-xs" data-i18n="proj1_badge_group">Group Project • 4 Members</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11px] font-medium px-3 py-1.5 rounded-full" data-i18n="proj1_badge">BI Dashboard</span>
+                  <span class="bg-amber-brand text-ink text-[11px] font-medium px-2.5 py-1 rounded-full shadow-xs" data-i18n="proj1_badge_group">Group Project • 4 Members</span>
                 </div>
-                <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-bold text-xs px-3 py-1.5 rounded-full shadow-xs" data-i18n="proj1_date">Mar – Apr 2026</span>
+                <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-normal text-[11px] px-3 py-1.5 rounded-full shadow-xs" data-i18n="proj1_date">Mar – Apr 2026</span>
               </div>
             </div>
 
             <!-- Card Content Body -->
             <div class="p-6 flex flex-col flex-1 justify-between space-y-6">
               <div class="space-y-3">
-                <h3 class="text-2xl font-black text-ink dark:text-white group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj1_title">
+                <h3 class="text-[15px] font-semibold text-ink dark:text-white leading-snug group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj1_title">
                   Business Intelligence Dashboard – Nutritious Meal Program (MBG)
                 </h3>
-                <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="proj1_desc">
+                <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="proj1_desc">
                   Interactive BI dashboard turning 5,000+ operational records across 38 provinces into KPI insights; engineered data cleaning and ETL pipelines, and built geographic allocation heatmaps with high-frequency drill-down filters.
                 </p>
 
                 <!-- Metric Summary Strip (Consistent & Verified) -->
                 <div class="grid grid-cols-2 gap-2 pt-2">
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj1_stat1_label">Records</span>
-                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]" data-i18n="proj1_stat1_val">5,000+</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj1_stat1_label">Records</span>
+                    <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4]" data-i18n="proj1_stat1_val">5,000+</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj1_stat3_label">Provinces</span>
-                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">38</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj1_stat3_label">Provinces</span>
+                    <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4]">38</span>
                   </div>
                 </div>
               </div>
@@ -535,19 +535,19 @@
               <!-- Tool Tags & CTA -->
               <div class="space-y-4">
                 <div class="flex flex-wrap gap-2">
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Python</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Streamlit</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Pandas</span>
-                  <span class="bg-amber-brand text-ink text-xs font-extrabold px-3 py-1.5 rounded-full">Plotly Geo</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Python</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Streamlit</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Pandas</span>
+                  <span class="bg-amber-brand text-ink text-[11.5px] font-medium px-3 py-1.5 rounded-full">Plotly Geo</span>
                 </div>
                 <div class="flex items-center gap-2.5">
-                  <button type="button" data-open-modal="modal-mbg" aria-label="View MBG Dashboard Case Study" class="flex-1 inline-flex items-center justify-between bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-bold text-sm px-5 sm:px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
+                  <button type="button" data-open-modal="modal-mbg" aria-label="View MBG Dashboard Case Study" class="flex-1 inline-flex items-center justify-between bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-5 sm:px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
                     <span data-i18n="proj_cta">View Case Study</span>
                     <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                       <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
                     </svg>
                   </button>
-                  <a href="https://dashboard-mbg-kelompok-4.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Live MBG Streamlit App in a new tab" class="inline-flex items-center justify-center bg-amber-brand hover:bg-amber-soft text-ink font-extrabold text-sm px-4 py-3 rounded-full whitespace-nowrap transition-all duration-200 shadow-sm hover:shadow" data-i18n="proj_live_demo">
+                  <a href="https://dashboard-mbg-kelompok-4.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Live MBG Streamlit App in a new tab" class="inline-flex items-center justify-center bg-amber-brand hover:bg-amber-soft text-ink font-medium text-[13px] px-4 py-3 rounded-full whitespace-nowrap transition-all duration-200 shadow-sm hover:shadow" data-i18n="proj_live_demo">
                     Live App ↗
                   </a>
                 </div>
@@ -570,34 +570,34 @@
               <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/60 dark:from-[#0D2218]/90 dark:via-[#0D2218]/50 dark:to-black/70 backdrop-blur-[0.5px] pointer-events-none z-0"></div>
 
               <div class="flex items-center justify-between relative z-10 gap-2 flex-wrap">
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-bold px-3 py-1.5 rounded-full" data-i18n="proj2_badge">ERP &amp; BPMN</span>
-                <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-bold text-xs px-3 py-1.5 rounded-full shadow-xs" data-i18n="proj2_date">May – Jul 2026</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11px] font-medium px-3 py-1.5 rounded-full" data-i18n="proj2_badge">ERP &amp; BPMN</span>
+                <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-normal text-[11px] px-3 py-1.5 rounded-full shadow-xs" data-i18n="proj2_date">May – Jul 2026</span>
               </div>
             </div>
 
             <!-- Card Content Body -->
             <div class="p-6 flex flex-col flex-1 justify-between space-y-6">
               <div class="space-y-3">
-                <h3 class="text-2xl font-black text-ink dark:text-white group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj2_title">
+                <h3 class="text-[15px] font-semibold text-ink dark:text-white leading-snug group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj2_title">
                   ERP Supply Chain Implementation – B2RP Collection
                 </h3>
-                <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="proj2_desc">
+                <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="proj2_desc">
                   Simulated end-to-end supply chain and manufacturing in Odoo 17; redesigned P2P, O2C, and production workflows using rigorous BPMN models; unified procurement, inventory, manufacturing, and accounting modules.
                 </p>
 
                 <!-- Metric Summary Strip (Verified ERP Results) -->
                 <div class="grid grid-cols-3 gap-2 pt-2">
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj2_stat1_label">Core Modules</span>
-                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">4</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj2_stat1_label">Core Modules</span>
+                    <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4]">4</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj2_stat2_label">BOM Validation</span>
-                    <span class="text-sm font-extrabold text-amber-brand">100%</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj2_stat2_label">BOM Validation</span>
+                    <span class="text-[14px] font-semibold text-amber-brand">100%</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj2_stat3_label">Business UAT</span>
-                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">100%</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj2_stat3_label">Business UAT</span>
+                    <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4]">100%</span>
                   </div>
                 </div>
               </div>
@@ -605,12 +605,12 @@
               <!-- Tool Tags & CTA -->
               <div class="space-y-4">
                 <div class="flex flex-wrap gap-2">
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Odoo 17</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">PostgreSQL</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">BPMN 2.0</span>
-                  <span class="bg-amber-brand text-ink text-xs font-extrabold px-3 py-1.5 rounded-full" data-i18n="skill_bp_erp_lifecycle">ERP Lifecycle</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Odoo 17</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">PostgreSQL</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">BPMN 2.0</span>
+                  <span class="bg-amber-brand text-ink text-[11.5px] font-medium px-3 py-1.5 rounded-full" data-i18n="skill_bp_erp_lifecycle">ERP Lifecycle</span>
                 </div>
-                <button type="button" data-open-modal="modal-erp" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-bold text-sm px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm">
+                <button type="button" data-open-modal="modal-erp" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm">
                   <span data-i18n="proj_cta">View Case Study</span>
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                     <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -637,36 +637,36 @@
               <!-- Top Badges -->
               <div class="flex items-start justify-between relative z-10 gap-1.5">
                 <div class="flex items-center gap-1.5 flex-wrap">
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11px] font-bold px-2.5 py-1 rounded-full border border-white/15" data-i18n="proj3_badge">AI &amp; Workflow Automation</span>
-                  <span class="bg-amber-brand text-ink text-[11px] font-black px-2.5 py-1 rounded-full shadow-xs" data-i18n="proj3_badge_group">Group Project • 2 Members</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11px] font-medium px-2.5 py-1 rounded-full border border-white/15" data-i18n="proj3_badge">AI &amp; Workflow Automation</span>
+                  <span class="bg-amber-brand text-ink text-[11px] font-medium px-2.5 py-1 rounded-full shadow-xs" data-i18n="proj3_badge_group">Group Project • 2 Members</span>
                 </div>
-                <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-bold text-[11px] px-2.5 py-1 rounded-full shadow-xs shrink-0" data-i18n="proj3_date">2026</span>
+                <span class="bg-white/90 dark:bg-black/50 text-slate dark:text-white/80 font-normal text-[11px] px-2.5 py-1 rounded-full shadow-xs shrink-0" data-i18n="proj3_date">2026</span>
               </div>
             </div>
 
             <!-- Card Content Body -->
             <div class="p-6 flex flex-col flex-1 justify-between space-y-6">
               <div class="space-y-3">
-                <h3 class="text-2xl font-black text-ink dark:text-white group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj3_title">
+                <h3 class="text-[15px] font-semibold text-ink dark:text-white leading-snug group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" data-i18n="proj3_title">
                   Autonomous Procure-to-Pay &amp; RFQ System – B2RP Collection
                 </h3>
-                <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="proj3_desc">
+                <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="proj3_desc">
                   Built an autonomous n8n workflow integrating Google Sheets, Google Gemini AI, and Gmail API to monitor 10 core raw materials daily. Predicts burn rate and enables 1-click RFQ approval to vendors.
                 </p>
 
                 <!-- Metric Summary Strip -->
                 <div class="grid grid-cols-3 gap-2 pt-2">
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj3_stat1_label">Core Materials</span>
-                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">10</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj3_stat1_label">Core Materials</span>
+                    <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4]">10</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj3_stat2_label">n8n Workflows</span>
-                    <span class="text-sm font-extrabold text-amber-brand">2</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj3_stat2_label">n8n Workflows</span>
+                    <span class="text-[14px] font-semibold text-amber-brand">2</span>
                   </div>
                   <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30]">
-                    <span class="text-xs text-slate dark:text-white/60 block" data-i18n="proj3_stat3_label">Duplicate RFQ</span>
-                    <span class="text-sm font-extrabold text-forest dark:text-[#64D8A4]">0%</span>
+                    <span class="text-[11px] font-normal text-slate dark:text-white/60 block" data-i18n="proj3_stat3_label">Duplicate RFQ</span>
+                    <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4]">0%</span>
                   </div>
                 </div>
               </div>
@@ -674,13 +674,13 @@
               <!-- Tool Tags & CTA -->
               <div class="space-y-4">
                 <div class="flex flex-wrap gap-2">
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">n8n</span>
-                  <span class="bg-amber-brand text-ink text-xs font-extrabold px-3 py-1.5 rounded-full">Google Gemini AI</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Gmail API</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Google Sheets</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Docker</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">n8n</span>
+                  <span class="bg-amber-brand text-ink text-[11.5px] font-medium px-3 py-1.5 rounded-full">Google Gemini AI</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Gmail API</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Google Sheets</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Docker</span>
                 </div>
-                <button type="button" data-open-modal="modal-b2rp-auto" aria-label="View Autonomous Procure-to-Pay &amp; RFQ Case Study" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-bold text-sm px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
+                <button type="button" data-open-modal="modal-b2rp-auto" aria-label="View Autonomous Procure-to-Pay &amp; RFQ Case Study" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
                   <span data-i18n="proj_cta">View Case Study</span>
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -702,25 +702,25 @@
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
           <div class="lg:col-span-8 space-y-4">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-brand text-ink font-black text-xs uppercase tracking-widest">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-brand text-ink font-medium text-[11px] uppercase tracking-widest">
               <span data-i18n="achieve_tag">03 • Semifinalist Distinction</span>
             </div>
-            <h2 class="text-3xl md:text-4xl font-extrabold text-white leading-tight" data-i18n="achieve_title">
+            <h2 class="text-[2rem] md:text-[2.75rem] font-semibold text-white leading-tight" data-i18n="achieve_title">
               Semifinalist – Gandeng Business Case Competition 2026
             </h2>
-            <div class="text-amber-brand font-bold text-sm" data-i18n="achieve_collab">
+            <div class="text-amber-brand font-normal text-[13.5px]" data-i18n="achieve_collab">
               Gandeng Competition × PT Bank Central Asia (BCA) • Apr – May 2026
             </div>
-            <p class="text-white/80 text-base leading-relaxed max-w-2xl" data-i18n="achieve_desc">
+            <p class="text-white/80 text-[14px] md:text-[15px] font-normal leading-relaxed max-w-2xl" data-i18n="achieve_desc">
               Conducted granular market research, quantitative consumer behavior analysis, and growth modeling. Formulated an omnichannel marketing acquisition strategy backed by a realistic 12-month financial and execution roadmap.
             </p>
           </div>
 
           <div class="lg:col-span-4 flex justify-start lg:justify-end">
             <div class="bg-white/10 dark:bg-black/30 backdrop-blur-md border border-white/20 dark:border-white/10 rounded-2xl p-6 text-center w-full max-w-xs shadow-inner">
-              <span class="text-3xl font-black text-amber-brand block mb-1" data-i18n="achieve_badge_top">Semifinalist</span>
-              <span class="text-white text-xs font-semibold uppercase tracking-wider block" data-i18n="achieve_badge_sub">National Semifinalist</span>
-              <div class="mt-4 pt-4 border-t border-white/10 text-xs text-white/70" data-i18n="achieve_badge_eval">
+              <span class="text-[1.75rem] font-semibold text-amber-brand block mb-1" data-i18n="achieve_badge_top">Semifinalist</span>
+              <span class="text-white text-[11.5px] font-medium uppercase tracking-wider block" data-i18n="achieve_badge_sub">National Semifinalist</span>
+              <div class="mt-4 pt-4 border-t border-white/10 text-[12px] font-normal text-white/70" data-i18n="achieve_badge_eval">
                 Evaluated on strategic feasibility, analytical data depth, and financial modeling.
               </div>
             </div>
@@ -734,10 +734,10 @@
       <div class="max-w-6xl mx-auto px-6">
         <!-- Section Header -->
         <div class="mb-8 lg:mb-10">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-medium text-[11px] uppercase tracking-widest mb-3 border border-forest-light/40">
             <span data-i18n="exp_tag">04 • Organizational Timeline</span>
           </div>
-          <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white" data-i18n-html="exp_heading">
+          <h2 class="text-[2rem] md:text-[2.75rem] font-semibold text-ink dark:text-white leading-tight" data-i18n-html="exp_heading">
             Leadership &amp; <span class="italic text-amber-brand">Organizational</span> Impact
           </h2>
         </div>
@@ -749,11 +749,11 @@
             <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-brand border-4 border-forest dark:border-[#101C16] shadow-sm group-hover:scale-125 transition-transform"></div>
             <div class="bg-[#F8F8F5] dark:bg-[#15251E] p-7 rounded-3xl border border-gray-200/80 dark:border-[#1F3D30] hover:border-forest/40 dark:hover:border-amber-brand/40 transition-colors shadow-xs">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h3 class="text-xl font-extrabold text-ink dark:text-white" data-i18n="exp1_role">Staff Dinamika Mahasiswa</h3>
-                <span class="text-xs font-bold px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp1_date">Jan 2026 – Present</span>
+                <h3 class="text-[13.5px] font-medium text-ink dark:text-white" data-i18n="exp1_role">Staff Dinamika Mahasiswa</h3>
+                <span class="text-[11px] font-normal px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp1_date">Jan 2026 – Present</span>
               </div>
-              <div class="text-sm font-bold text-forest dark:text-amber-brand mb-3" data-i18n="exp1_org">HIMA S1 Sistem Informasi (Himpunan Mahasiswa)</div>
-              <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="exp1_desc">
+              <div class="text-[13px] font-normal text-forest dark:text-amber-brand mb-3" data-i18n="exp1_org">HIMA S1 Sistem Informasi (Himpunan Mahasiswa)</div>
+              <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="exp1_desc">
                 Spearheading student engagement and academic empowerment initiatives for Information Systems cohorts, facilitating academic mentorship, and coordinating data-backed faculty feedback sessions.
               </p>
             </div>
@@ -764,18 +764,18 @@
             <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-brand border-4 border-forest dark:border-[#101C16] shadow-sm group-hover:scale-125 transition-transform"></div>
             <div class="bg-[#F8F8F5] dark:bg-[#15251E] p-7 rounded-3xl border border-gray-200/80 dark:border-[#1F3D30] hover:border-forest/40 dark:hover:border-amber-brand/40 transition-colors shadow-xs">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h3 class="text-xl font-extrabold text-ink dark:text-white" data-i18n="exp_gemas_role">Head of Consumption Management Division, GEMAS (Community Service Program)</h3>
-                <span class="text-xs font-bold px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp_gemas_date">Sep 2026 – Nov 2026</span>
+                <h3 class="text-[13.5px] font-medium text-ink dark:text-white" data-i18n="exp_gemas_role">Head of Consumption Management Division, GEMAS (Community Service Program)</h3>
+                <span class="text-[11px] font-normal px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp_gemas_date">Sep 2026 – Nov 2026</span>
               </div>
-              <div class="text-sm font-bold text-forest dark:text-amber-brand mb-3" data-i18n="exp_gemas_org">HIMA S1 Sistem Informasi UPNVJ</div>
-              <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="exp_gemas_desc">
+              <div class="text-[13px] font-normal text-forest dark:text-amber-brand mb-3" data-i18n="exp_gemas_org">HIMA S1 Sistem Informasi UPNVJ</div>
+              <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="exp_gemas_desc">
                 Led and coordinated a 4-member team managing meals for 40 people over 5 days of activities. Coordinated menu planning, food procurement, and the cooking and distribution of meals. Worked with team members, the Project Officer (PO), and the Vice Project Officer (VPO) to reduce the meal budget from Rp3 million to Rp2.5 million (16.7% savings) while meeting all meal needs.
               </p>
               <div class="flex flex-wrap gap-2 mt-4">
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Google Sheets</span>
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_leadership_coord">Leadership &amp; Team Coordination</span>
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_operational_planning">Operational Planning</span>
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_budgeting_cost">Budgeting &amp; Cost Control</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Google Sheets</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_leadership_coord">Leadership &amp; Team Coordination</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_operational_planning">Operational Planning</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_budgeting_cost">Budgeting &amp; Cost Control</span>
               </div>
             </div>
           </div>
@@ -785,18 +785,18 @@
             <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-brand border-4 border-forest dark:border-[#101C16] shadow-sm group-hover:scale-125 transition-transform"></div>
             <div class="bg-[#F8F8F5] dark:bg-[#15251E] p-7 rounded-3xl border border-gray-200/80 dark:border-[#1F3D30] hover:border-forest/40 dark:hover:border-amber-brand/40 transition-colors shadow-xs">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h3 class="text-xl font-extrabold text-ink dark:text-white" data-i18n="exp_visit_role">Head of Facilities and Infrastructure Division, Joint Study Visit HIMSI UPNVJ × HIMATIK PNJ</h3>
-                <span class="text-xs font-bold px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp_visit_date">Jul 2026 – Aug 2026</span>
+                <h3 class="text-[13.5px] font-medium text-ink dark:text-white" data-i18n="exp_visit_role">Head of Facilities and Infrastructure Division, Joint Study Visit HIMSI UPNVJ × HIMATIK PNJ</h3>
+                <span class="text-[11px] font-normal px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp_visit_date">Jul 2026 – Aug 2026</span>
               </div>
-              <div class="text-sm font-bold text-forest dark:text-amber-brand mb-3" data-i18n="exp_visit_org">HIMA S1 Sistem Informasi UPNVJ</div>
-              <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="exp_visit_desc">
+              <div class="text-[13px] font-normal text-forest dark:text-amber-brand mb-3" data-i18n="exp_visit_org">HIMA S1 Sistem Informasi UPNVJ</div>
+              <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="exp_visit_desc">
                 Led a 3-member division in planning and managing event equipment needs, from procurement to distribution. Prepared the budget and carried out an equipment inventory to ensure all event needs were met on time. Coordinated with the internal committee and HIMATIK PNJ to fulfill logistics needs and handle changing operational requirements.
               </p>
               <div class="flex flex-wrap gap-2 mt-4">
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_leadership_coord">Leadership &amp; Team Coordination</span>
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_operational_planning">Operational Planning</span>
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_budgeting_inventory">Budgeting &amp; Inventory Management</span>
-                <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_stakeholder_coord">Stakeholder Coordination</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_leadership_coord">Leadership &amp; Team Coordination</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_operational_planning">Operational Planning</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_budgeting_inventory">Budgeting &amp; Inventory Management</span>
+                <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="skill_stakeholder_coord">Stakeholder Coordination</span>
               </div>
             </div>
           </div>
@@ -806,11 +806,11 @@
             <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-brand border-4 border-forest dark:border-[#101C16] shadow-sm group-hover:scale-125 transition-transform"></div>
             <div class="bg-[#F8F8F5] dark:bg-[#15251E] p-7 rounded-3xl border border-gray-200/80 dark:border-[#1F3D30] hover:border-forest/40 dark:hover:border-amber-brand/40 transition-colors shadow-xs">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h3 class="text-xl font-extrabold text-ink dark:text-white" data-i18n="exp2_role">Head of Supervisory Division</h3>
-                <span class="text-xs font-bold px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp2_date">Oct – Dec 2025</span>
+                <h3 class="text-[13.5px] font-medium text-ink dark:text-white" data-i18n="exp2_role">Head of Supervisory Division</h3>
+                <span class="text-[11px] font-normal px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp2_date">Oct – Dec 2025</span>
               </div>
-              <div class="text-sm font-bold text-forest dark:text-amber-brand mb-3" data-i18n="exp2_org">Pemilihan Raya Universitas (University General Election)</div>
-              <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="exp2_desc">
+              <div class="text-[13px] font-normal text-forest dark:text-amber-brand mb-3" data-i18n="exp2_org">Pemilihan Raya Universitas (University General Election)</div>
+              <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="exp2_desc">
                 Led a 4-member cross-functional supervisory team overseeing campus-wide democratic voting transparency, enforcing constitutional electoral guidelines, and auditing voter turnout metrics.
               </p>
             </div>
@@ -821,11 +821,11 @@
             <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-brand border-4 border-forest dark:border-[#101C16] shadow-sm group-hover:scale-125 transition-transform"></div>
             <div class="bg-[#F8F8F5] dark:bg-[#15251E] p-7 rounded-3xl border border-gray-200/80 dark:border-[#1F3D30] hover:border-forest/40 dark:hover:border-amber-brand/40 transition-colors shadow-xs">
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <h3 class="text-xl font-extrabold text-ink dark:text-white" data-i18n="exp3_role">Logistic Staff</h3>
-                <span class="text-xs font-bold px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp3_date">Jul – Sep 2025</span>
+                <h3 class="text-[13.5px] font-medium text-ink dark:text-white" data-i18n="exp3_role">Logistic Staff</h3>
+                <span class="text-[11px] font-normal px-3 py-1 rounded-full bg-forest dark:bg-[#0A2419] text-white w-fit border border-forest-light/40" data-i18n="exp3_date">Jul – Sep 2025</span>
               </div>
-              <div class="text-sm font-bold text-forest dark:text-amber-brand mb-3" data-i18n="exp3_org">UKM EXPO (University Student Activity Units Fair)</div>
-              <p class="text-slate dark:text-[#9BA9A2] text-sm leading-relaxed" data-i18n="exp3_desc">
+              <div class="text-[13px] font-normal text-forest dark:text-amber-brand mb-3" data-i18n="exp3_org">UKM EXPO (University Student Activity Units Fair)</div>
+              <p class="text-slate dark:text-[#9BA9A2] text-[13.5px] font-normal leading-relaxed" data-i18n="exp3_desc">
                 Orchestrated resource logistics, vendor asset scheduling, and spatial staging for dozens of university organizations, guaranteeing seamless event execution and inventory tracking.
               </p>
             </div>
@@ -838,13 +838,13 @@
     <section class="py-14 lg:py-16 max-w-6xl mx-auto px-6" id="certificates">
       <!-- Section Header -->
       <div class="mb-8 lg:mb-10">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-medium text-[11px] uppercase tracking-widest mb-3 border border-forest-light/40">
           <span data-i18n="certificates_tag">05 • Credentials</span>
         </div>
-        <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white mb-3" data-i18n="certificates_heading">
+        <h2 class="text-[2rem] md:text-[2.75rem] font-semibold text-ink dark:text-white mb-3 leading-tight" data-i18n="certificates_heading">
           Certificates
         </h2>
-        <p class="text-slate dark:text-[#9BA9A2] text-base" data-i18n="certificates_sub">
+        <p class="text-slate dark:text-[#9BA9A2] text-[14px] md:text-[15px] font-normal" data-i18n="certificates_sub">
           Short courses and credentials in data and AI fundamentals.
         </p>
       </div>
@@ -869,27 +869,27 @@
           <!-- Content (Right) -->
           <div class="flex flex-col justify-between flex-1 min-w-0 space-y-2.5">
             <div>
-              <span class="text-xs font-semibold text-slate dark:text-[#9BA9A2] uppercase tracking-wider block">IBM SkillsBuild</span>
-              <h3 class="text-xl lg:text-2xl font-black text-ink dark:text-white leading-snug mt-1">
+              <span class="text-xs font-bold text-slate dark:text-[#9BA9A2] uppercase tracking-[0.14em] block">IBM SkillsBuild</span>
+              <h3 class="text-[13.5px] font-medium text-ink dark:text-white leading-snug mt-1">
                 Getting Started with Data
               </h3>
-              <p class="text-xs text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert1_date">
+              <p class="text-[12px] font-normal text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert1_date">
                 Jul 22, 2026
               </p>
               <div class="mt-1">
-                <a href="https://www.credly.com/badges/bdfafea2-83ac-4ade-8fbc-e3ac549908e1" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors" data-i18n="cert_verify">
+                <a href="https://www.credly.com/badges/bdfafea2-83ac-4ade-8fbc-e3ac549908e1" target="_blank" rel="noopener noreferrer" class="text-[12px] font-medium text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors" data-i18n="cert_verify">
                   Verify credential
                 </a>
               </div>
             </div>
 
-            <p class="text-sm text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert1_desc">
+            <p class="text-[13px] font-normal text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert1_desc">
               Data processing principles, identifying data pipelines, and applying data analysis logic to support business decisions.
             </p>
 
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert1_tag1">Data pipeline</span>
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert1_tag2">Data analysis</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert1_tag1">Data pipeline</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert1_tag2">Data analysis</span>
             </div>
           </div>
         </article>
@@ -912,25 +912,25 @@
           <!-- Content (Right) -->
           <div class="flex flex-col justify-between flex-1 min-w-0 space-y-2.5">
             <div>
-              <span class="text-xs font-semibold text-slate dark:text-[#9BA9A2] uppercase tracking-wider block">IBM SkillsBuild</span>
-              <h3 class="text-xl lg:text-2xl font-black text-ink dark:text-white leading-snug mt-1">
+              <span class="text-xs font-bold text-slate dark:text-[#9BA9A2] uppercase tracking-[0.14em] block">IBM SkillsBuild</span>
+              <h3 class="text-[13.5px] font-medium text-ink dark:text-white leading-snug mt-1">
                 Classifying Data Using IBM Granite
               </h3>
-              <p class="text-xs text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert2_date">
+              <p class="text-[12px] font-normal text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert2_date">
                 Jul 22, 2026
               </p>
               <div class="mt-1">
-                <span class="text-xs text-slate dark:text-[#9BA9A2]"><span data-i18n="cert_credential_id_label">Credential ID:</span> ALM-COURSE_4058910</span>
+                <span class="text-[11px] font-normal text-slate dark:text-[#9BA9A2]"><span data-i18n="cert_credential_id_label">Credential ID:</span> <span class="font-mono text-[10px]">ALM-COURSE_4058910</span></span>
               </div>
             </div>
 
-            <p class="text-sm text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert2_desc">
+            <p class="text-[13px] font-normal text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert2_desc">
               Classifying data with the IBM Granite AI model and the basics of applying large language models to data analysis and governance.
             </p>
 
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">LLM</span>
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert2_tag2">Data classification</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">LLM</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert2_tag2">Data classification</span>
             </div>
           </div>
         </article>
@@ -953,25 +953,25 @@
           <!-- Content (Right) -->
           <div class="flex flex-col justify-between flex-1 min-w-0 space-y-2.5">
             <div>
-              <span class="text-xs font-semibold text-slate dark:text-[#9BA9A2] uppercase tracking-wider block">IBM SkillsBuild</span>
-              <h3 class="text-xl lg:text-2xl font-black text-ink dark:text-white leading-snug mt-1">
+              <span class="text-xs font-bold text-slate dark:text-[#9BA9A2] uppercase tracking-[0.14em] block">IBM SkillsBuild</span>
+              <h3 class="text-[13.5px] font-medium text-ink dark:text-white leading-snug mt-1">
                 Unleashing the Power of AI Agents
               </h3>
-              <p class="text-xs text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert3_date">
+              <p class="text-[12px] font-normal text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert3_date">
                 Jul 25, 2026
               </p>
               <div class="mt-1">
-                <span class="text-xs text-slate dark:text-[#9BA9A2]"><span data-i18n="cert_credential_id_label">Credential ID:</span> ALM-COURSE_3825456</span>
+                <span class="text-[11px] font-normal text-slate dark:text-[#9BA9A2]"><span data-i18n="cert_credential_id_label">Credential ID:</span> <span class="font-mono text-[10px]">ALM-COURSE_3825456</span></span>
               </div>
             </div>
 
-            <p class="text-sm text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert3_desc">
+            <p class="text-[13px] font-normal text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert3_desc">
               Fundamentals of AI autonomous agents and their architecture for automating workflows, and applying LLMs to business tasks.
             </p>
 
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert3_tag1">AI agents</span>
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">LLM</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40" data-i18n="cert3_tag1">AI agents</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">LLM</span>
             </div>
           </div>
         </article>
@@ -994,28 +994,28 @@
           <!-- Content (Right) -->
           <div class="flex flex-col justify-between flex-1 min-w-0 space-y-2.5">
             <div>
-              <span class="text-xs font-semibold text-slate dark:text-[#9BA9A2] uppercase tracking-wider block">Dicoding Indonesia</span>
-              <h3 class="text-xl lg:text-2xl font-black text-ink dark:text-white leading-snug mt-1">
+              <span class="text-xs font-bold text-slate dark:text-[#9BA9A2] uppercase tracking-[0.14em] block">Dicoding Indonesia</span>
+              <h3 class="text-[13.5px] font-medium text-ink dark:text-white leading-snug mt-1">
                 Belajar Dasar AI
               </h3>
-              <p class="text-xs text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert4_date">
+              <p class="text-[12px] font-normal text-slate dark:text-[#9BA9A2] mt-1" data-i18n="cert4_date">
                 Jun 15, 2026 • Valid until Jun 15, 2029
               </p>
               <div class="mt-1">
-                <a href="https://dicoding.com/certificates/ERZRLV4VMZYV" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors" data-i18n="cert_verify">
+                <a href="https://dicoding.com/certificates/ERZRLV4VMZYV" target="_blank" rel="noopener noreferrer" class="text-[12px] font-medium text-forest dark:text-[#64D8A4] hover:text-forest-dark dark:hover:text-amber-brand underline underline-offset-2 transition-colors" data-i18n="cert_verify">
                   Verify credential
                 </a>
               </div>
             </div>
 
-            <p class="text-sm text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert4_desc">
+            <p class="text-[13px] font-normal text-slate dark:text-[#9BA9A2] line-clamp-2 leading-relaxed" data-i18n="cert4_desc">
               Foundations of artificial intelligence, machine learning, and generative AI, and how AI solutions are applied to technical problems.
             </p>
 
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">AI</span>
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Machine learning</span>
-              <span class="bg-forest dark:bg-[#0A2419] text-white text-xs font-semibold px-3 py-1.5 rounded-full border border-forest-light/40">Generative AI</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">AI</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Machine learning</span>
+              <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Generative AI</span>
             </div>
           </div>
         </article>
@@ -1025,13 +1025,13 @@
     <!-- SECTION 6: SKILLS MATRIX (06) -->
     <section class="py-14 lg:py-16 max-w-6xl mx-auto px-6" id="skills">
       <div class="text-center max-w-2xl mx-auto mb-10">
-        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-bold text-xs uppercase tracking-widest mb-3 border border-forest-light/40">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest dark:bg-[#153828] text-amber-brand font-medium text-[11px] uppercase tracking-widest mb-3 border border-forest-light/40">
           <span data-i18n="skills_tag">06 • Competency Toolkit</span>
         </div>
-        <h2 class="text-2xl md:text-4xl font-black text-ink dark:text-white mb-4" data-i18n-html="skills_heading">
+        <h2 class="text-[2rem] md:text-[2.75rem] font-semibold text-ink dark:text-white mb-4 leading-tight" data-i18n-html="skills_heading">
           Technical &amp; <span class="italic text-amber-brand">Analytical</span> Capabilities
         </h2>
-        <p class="text-slate dark:text-[#9BA9A2] text-base" data-i18n="skills_sub">
+        <p class="text-slate dark:text-[#9BA9A2] text-[14px] md:text-[15px] font-normal" data-i18n="skills_sub">
           A balanced synergy of technical scripting, database queries, enterprise process modeling, and cross-functional leadership.
         </p>
       </div>
@@ -1046,20 +1046,20 @@
                 <path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </div>
-            <h3 class="text-xl font-black text-ink dark:text-white mb-4" data-i18n="skill_group1_title">Technical Stack</h3>
+            <h3 class="text-[15px] font-semibold text-ink dark:text-white mb-4" data-i18n="skill_group1_title">Technical Stack</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">SQL</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Python</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Pandas</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Streamlit</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Plotly</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Git / GitHub</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Google Sheets</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Power BI</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Looker</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">n8n</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Gemini API</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Docker</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">SQL</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Python</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Pandas</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Streamlit</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Plotly</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Git / GitHub</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Google Sheets</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Power BI</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Looker</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">n8n</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Gemini API</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Docker</span>
             </div>
           </div>
         </div>
@@ -1072,16 +1072,16 @@
                 <path d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </div>
-            <h3 class="text-xl font-black text-ink dark:text-white mb-4" data-i18n="skill_group2_title">Business &amp; Process</h3>
+            <h3 class="text-[15px] font-semibold text-ink dark:text-white mb-4" data-i18n="skill_group2_title">Business &amp; Process</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">BPMN 2.0</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_process_modeling">Process Modeling</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_erp_lifecycle">ERP Lifecycle</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Odoo 17</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_supply_chain">Supply Chain</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_budgeting_cost">Budgeting &amp; Cost Control</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_operational_planning">Operational Planning</span>
-              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-bold text-xs px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_inventory_mgmt">Inventory Management</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">BPMN 2.0</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_process_modeling">Process Modeling</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_erp_lifecycle">ERP Lifecycle</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Odoo 17</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_supply_chain">Supply Chain</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_budgeting_cost">Budgeting &amp; Cost Control</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_operational_planning">Operational Planning</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]" data-i18n="skill_bp_inventory_mgmt">Inventory Management</span>
             </div>
           </div>
         </div>
@@ -1094,23 +1094,23 @@
                 <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
             </div>
-            <h3 class="text-xl font-black text-ink dark:text-white mb-3" data-i18n="skill_group3_title">Demonstrated Soft Skills</h3>
-            <div class="space-y-2 text-xs">
+            <h3 class="text-[15px] font-semibold text-ink dark:text-white mb-3" data-i18n="skill_group3_title">Demonstrated Soft Skills</h3>
+            <div class="space-y-2 text-[12px]">
               <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
-                <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft1_title">Cross-Functional Team Leadership</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft1_desc">Audited voting transparency for 4-member supervisory team.</span>
+                <strong class="font-medium text-forest dark:text-amber-brand block" data-i18n="skill_soft1_title">Cross-Functional Team Leadership</strong>
+                <span class="font-normal text-slate dark:text-white/70" data-i18n="skill_soft1_desc">Audited voting transparency for 4-member supervisory team.</span>
               </div>
               <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
-                <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft2_title">Operational Coordination &amp; Logistics</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft2_desc">Managed facility &amp; vendor logistics for dozens of student orgs.</span>
+                <strong class="font-medium text-forest dark:text-amber-brand block" data-i18n="skill_soft2_title">Operational Coordination &amp; Logistics</strong>
+                <span class="font-normal text-slate dark:text-white/70" data-i18n="skill_soft2_desc">Managed facility &amp; vendor logistics for dozens of student orgs.</span>
               </div>
               <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
-                <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft3_title">Stakeholder Engagement &amp; Mentorship</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft3_desc">Coordinated academic programs &amp; faculty feedback at HIMA SI.</span>
+                <strong class="font-medium text-forest dark:text-amber-brand block" data-i18n="skill_soft3_title">Stakeholder Engagement &amp; Mentorship</strong>
+                <span class="font-normal text-slate dark:text-white/70" data-i18n="skill_soft3_desc">Coordinated academic programs &amp; faculty feedback at HIMA SI.</span>
               </div>
               <div class="p-2.5 bg-[#F8F8F5] dark:bg-[#172B22] rounded-xl border border-gray-200/60 dark:border-[#214334]">
-                <strong class="text-forest dark:text-amber-brand block" data-i18n="skill_soft4_title">Team Coordination</strong>
-                <span class="text-slate dark:text-white/70" data-i18n="skill_soft4_desc">Led multi-member divisions in logistics and meal operations.</span>
+                <strong class="font-medium text-forest dark:text-amber-brand block" data-i18n="skill_soft4_title">Team Coordination</strong>
+                <span class="font-normal text-slate dark:text-white/70" data-i18n="skill_soft4_desc">Led multi-member divisions in logistics and meal operations.</span>
               </div>
             </div>
           </div>
@@ -1125,17 +1125,17 @@
               <path d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" stroke-linecap="round" stroke-linejoin="round"></path>
             </svg>
           </div>
-          <h3 class="text-lg sm:text-xl font-black text-ink dark:text-white" data-i18n="skill_group4_title">Languages</h3>
+          <h3 class="text-[15px] font-semibold text-ink dark:text-white" data-i18n="skill_group4_title">Languages</h3>
         </div>
 
         <div class="flex flex-wrap items-center gap-4 sm:gap-6">
-          <div class="flex items-center gap-2.5 text-sm">
-            <span class="font-bold text-ink dark:text-white" data-i18n="lang_id_name">Indonesian</span>
-            <span class="bg-forest/10 dark:bg-forest/40 text-forest dark:text-[#64D8A4] text-xs font-semibold px-2.5 py-1 rounded-full border border-forest/20" data-i18n="lang_id_lvl">Native</span>
+          <div class="flex items-center gap-2.5 text-[13.5px]">
+            <span class="font-medium text-ink dark:text-white" data-i18n="lang_id_name">Indonesian</span>
+            <span class="bg-forest/10 dark:bg-forest/40 text-forest dark:text-[#64D8A4] text-[11.5px] font-medium px-2.5 py-1 rounded-full border border-forest/20" data-i18n="lang_id_lvl">Native</span>
           </div>
-          <div class="flex items-center gap-2.5 text-sm">
-            <span class="font-bold text-ink dark:text-white" data-i18n="lang_en_name">English</span>
-            <span class="bg-amber-brand/20 dark:bg-amber-brand/30 text-ink dark:text-amber-brand text-xs font-bold px-2.5 py-1 rounded-full border border-amber-brand/30" data-i18n="lang_en_lvl">Professional Working</span>
+          <div class="flex items-center gap-2.5 text-[13.5px]">
+            <span class="font-medium text-ink dark:text-white" data-i18n="lang_en_name">English</span>
+            <span class="bg-amber-brand/20 dark:bg-amber-brand/30 text-ink dark:text-amber-brand text-[11.5px] font-medium px-2.5 py-1 rounded-full border border-amber-brand/30" data-i18n="lang_en_lvl">Professional Working</span>
           </div>
         </div>
       </div>
@@ -1152,13 +1152,13 @@
       <!-- Big CTA Banner -->
       <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 pb-10 border-b border-white/15">
         <div class="space-y-3 max-w-xl lg:max-w-md xl:max-w-lg">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-brand text-ink font-black text-xs uppercase tracking-wider">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-brand text-ink font-medium text-[11px] uppercase tracking-wider">
             <span data-i18n="footer_tag">Let's Collaborate</span>
           </div>
-          <h2 class="text-3xl md:text-4xl font-black tracking-tight leading-tight" data-i18n-html="footer_heading">
+          <h2 class="text-[2rem] md:text-[2.75rem] font-semibold tracking-tight leading-tight" data-i18n-html="footer_heading">
             Let's turn data into <span class="italic text-amber-brand">decisions.</span>
           </h2>
-          <p class="text-white/70 text-base" data-i18n="footer_desc">
+          <p class="text-white/70 text-[14px] md:text-[15px] font-normal" data-i18n="footer_desc">
             Open for internships, Business Intelligence analyst roles, and process modeling collaborations.
           </p>
         </div>
@@ -1182,7 +1182,7 @@
             </div>
 
             <!-- Email Button -->
-            <a class="bg-white hover:bg-softwhite text-forest font-bold text-sm xl:text-base px-5 xl:px-6 py-3 rounded-full flex items-center justify-center gap-2.5 transition-all duration-200 shadow-lg hover:scale-105 whitespace-nowrap shrink-0" href="mailto:vickyjunihendri@gmail.com">
+            <a class="bg-white hover:bg-softwhite text-forest font-normal text-[13.5px] xl:text-[14px] px-5 xl:px-6 py-3 rounded-full flex items-center justify-center gap-2.5 transition-all duration-200 shadow-lg hover:scale-105 whitespace-nowrap shrink-0" href="mailto:vickyjunihendri@gmail.com">
               <svg class="w-5 h-5 text-forest shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"></path>
               </svg>
@@ -1190,7 +1190,7 @@
             </a>
 
             <!-- Copy Email Button -->
-            <button type="button" id="copy-email-btn" aria-label="Copy email address vickyjunihendri@gmail.com" class="bg-white/10 hover:bg-white/20 dark:bg-white/10 dark:hover:bg-white/20 text-white font-bold text-sm px-4 xl:px-5 py-3 rounded-full border border-white/25 flex items-center justify-center gap-2 transition-all duration-200 cursor-pointer whitespace-nowrap shrink-0">
+            <button type="button" id="copy-email-btn" aria-label="Copy email address vickyjunihendri@gmail.com" class="bg-white/10 hover:bg-white/20 dark:bg-white/10 dark:hover:bg-white/20 text-white font-medium text-[13px] px-4 xl:px-5 py-3 rounded-full border border-white/25 flex items-center justify-center gap-2 transition-all duration-200 cursor-pointer whitespace-nowrap shrink-0">
               <svg class="w-4 h-4 text-amber-brand shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="9" y="9" width="13" height="13" rx="2" ry="2" stroke-linecap="round" stroke-linejoin="round"></rect>
                 <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -1198,7 +1198,7 @@
               <span data-i18n="footer_copy_email">Copy Email</span>
             </button>
           </div>
-          <div class="inline-flex items-start sm:items-center gap-2 text-xs font-medium text-white/85 bg-white/10 border border-white/15 px-3.5 py-2 rounded-2xl sm:rounded-full w-fit lg:max-w-full">
+          <div class="inline-flex items-start sm:items-center gap-2 text-[12px] font-normal text-white/85 bg-white/10 border border-white/15 px-3.5 py-2 rounded-2xl sm:rounded-full w-fit lg:max-w-full">
             <span class="w-1.5 h-1.5 rounded-full bg-amber-brand shrink-0 mt-1 sm:mt-0" aria-hidden="true"></span>
             <span data-i18n="footer_internship_note">Open to Data, BI &amp; Business Process internships — available immediately (Onsite / Hybrid).</span>
           </div>
@@ -1206,10 +1206,10 @@
       </div>
 
       <!-- Bottom Credits & Meta -->
-      <div class="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-white/60 gap-4">
+      <div class="pt-8 flex flex-col md:flex-row items-center justify-between text-[12px] font-normal text-white/60 gap-4">
         <div class="flex items-center gap-2">
           <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
-          <span data-i18n="footer_credits">Designed with "The Friendly Analyst" System • Urbanist &amp; Tailwind</span>
+          <span data-i18n="footer_credits">Designed with "The Friendly Analyst" System • Inter &amp; Tailwind</span>
         </div>
         <p data-i18n="footer_copyright">© 2026 Vicky Juni Hendri. All rights reserved. Depok, Indonesia.</p>
       </div>
@@ -1236,23 +1236,23 @@
       <!-- Header & Badges -->
       <div class="pr-8 space-y-2">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="inline-block px-3 py-1 rounded-full bg-forest/10 dark:bg-forest/40 text-forest dark:text-amber-brand text-xs font-bold uppercase tracking-wider" data-i18n="proj1_badge">BI Dashboard</span>
-          <span class="inline-block px-3 py-1 rounded-full bg-amber-brand text-ink text-xs font-black shadow-xs" data-i18n="mbg_modal_badge_group">Group Project • 4 Members</span>
-          <a href="https://dashboard-mbg-kelompok-4.streamlit.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-xs font-extrabold hover:scale-105 transition-transform border border-emerald-300/40">
+          <span class="inline-block px-3 py-1 rounded-full bg-forest/10 dark:bg-forest/40 text-forest dark:text-amber-brand text-[11px] font-medium uppercase tracking-wider" data-i18n="proj1_badge">BI Dashboard</span>
+          <span class="inline-block px-3 py-1 rounded-full bg-amber-brand text-ink text-[11px] font-medium shadow-xs" data-i18n="mbg_modal_badge_group">Group Project • 4 Members</span>
+          <a href="https://dashboard-mbg-kelompok-4.streamlit.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-800 dark:text-emerald-300 text-[11px] font-medium hover:scale-105 transition-transform border border-emerald-300/40">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse-dot"></span>
             <span data-i18n="mbg_live_demo">Live Streamlit App ↗</span>
           </a>
         </div>
-        <h3 id="mbg-modal-title" class="text-2xl md:text-3xl font-extrabold text-ink dark:text-white" data-i18n="mbg_modal_title">Nutritious Meal Program (MBG) – BI Dashboard</h3>
-        <p class="text-xs font-bold text-amber-contrast dark:text-amber-brand" data-i18n="mbg_modal_role">Data &amp; BI Analyst • Streamlit &amp; Python</p>
+        <h3 id="mbg-modal-title" class="text-[1.5rem] md:text-[2rem] font-semibold text-ink dark:text-white leading-tight" data-i18n="mbg_modal_title">Nutritious Meal Program (MBG) – BI Dashboard</h3>
+        <p class="text-[12px] font-medium text-amber-contrast dark:text-amber-brand" data-i18n="mbg_modal_role">Data &amp; BI Analyst • Streamlit &amp; Python</p>
       </div>
 
       <!-- Restructured Body Sections -->
-      <div class="mt-6 space-y-6 text-sm leading-relaxed">
+      <div class="mt-6 space-y-6 text-[13.5px] font-normal leading-relaxed">
         
         <!-- 1. Overview -->
         <div class="p-4 bg-[#F8F8F5] dark:bg-[#162920] rounded-2xl border border-gray-200/80 dark:border-[#1F3D30]">
-          <h4 class="font-extrabold text-base mb-1.5 text-forest dark:text-amber-brand flex items-center gap-2">
+          <h4 class="font-semibold text-[15px] mb-1.5 text-forest dark:text-amber-brand flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             <span data-i18n="modal_overview">Overview</span>
           </h4>
@@ -1263,7 +1263,7 @@
 
         <!-- 2. Problem Statement -->
         <div>
-          <h4 class="font-extrabold text-base mb-1.5 text-forest dark:text-amber-brand flex items-center gap-2">
+          <h4 class="font-semibold text-[15px] mb-1.5 text-forest dark:text-amber-brand flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             <span data-i18n="modal_problem">Problem Statement</span>
           </h4>
@@ -1274,22 +1274,22 @@
 
         <!-- 3. Data & Methodology -->
         <div>
-          <h4 class="font-extrabold text-base mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
+          <h4 class="font-semibold text-[15px] mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             <span data-i18n="modal_data_method">Data &amp; Methodology</span>
           </h4>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
             <div class="p-3 bg-[#F8F8F5] dark:bg-[#162920] rounded-xl border border-gray-200/80 dark:border-[#1F3D30]">
-              <span class="text-[11px] font-bold text-slate dark:text-white/60 block uppercase tracking-wider" data-i18n="mbg_data_source_label">Data Source</span>
-              <span class="font-extrabold text-forest dark:text-amber-brand text-xs" data-i18n="mbg_data_source_val">Public Dataset</span>
+              <span class="text-[11px] font-medium text-slate dark:text-white/60 block uppercase tracking-wider" data-i18n="mbg_data_source_label">Data Source</span>
+              <span class="font-semibold text-forest dark:text-amber-brand text-[12.5px]" data-i18n="mbg_data_source_val">Public Dataset</span>
             </div>
             <div class="p-3 bg-[#F8F8F5] dark:bg-[#162920] rounded-xl border border-gray-200/80 dark:border-[#1F3D30]">
-              <span class="text-[11px] font-bold text-slate dark:text-white/60 block uppercase tracking-wider" data-i18n="mbg_data_scope_label">Regional Scope</span>
-              <span class="font-extrabold text-forest dark:text-amber-brand text-xs" data-i18n="mbg_data_scope_val">38 Provinces (National Scale)</span>
+              <span class="text-[11px] font-medium text-slate dark:text-white/60 block uppercase tracking-wider" data-i18n="mbg_data_scope_label">Regional Scope</span>
+              <span class="font-semibold text-forest dark:text-amber-brand text-[12.5px]" data-i18n="mbg_data_scope_val">38 Provinces (National Scale)</span>
             </div>
             <div class="p-3 bg-[#F8F8F5] dark:bg-[#162920] rounded-xl border border-gray-200/80 dark:border-[#1F3D30]">
-              <span class="text-[11px] font-bold text-slate dark:text-white/60 block uppercase tracking-wider" data-i18n="mbg_data_records_label">Volume</span>
-              <span class="font-extrabold text-forest dark:text-amber-brand text-xs" data-i18n="mbg_data_records_val">5,000+ Cleaned Records</span>
+              <span class="text-[11px] font-medium text-slate dark:text-white/60 block uppercase tracking-wider" data-i18n="mbg_data_records_label">Volume</span>
+              <span class="font-semibold text-forest dark:text-amber-brand text-[12.5px]" data-i18n="mbg_data_records_val">5,000+ Cleaned Records</span>
             </div>
           </div>
 
@@ -1444,7 +1444,7 @@
       <div class="mt-8 pt-4 border-t border-gray-200 dark:border-[#1F3D30] flex flex-wrap items-center justify-between gap-3">
         <div class="flex flex-wrap items-center gap-2">
           <!-- Primary Streamlit Button -->
-          <a href="https://dashboard-mbg-kelompok-4.streamlit.app/" target="_blank" rel="noopener noreferrer" class="bg-amber-brand hover:bg-amber-soft text-ink font-black text-sm px-5 py-2.5 rounded-full flex items-center justify-center gap-2 transition-all shadow-md hover:scale-[1.02]">
+          <a href="https://dashboard-mbg-kelompok-4.streamlit.app/" target="_blank" rel="noopener noreferrer" class="bg-amber-brand hover:bg-amber-soft text-ink font-medium text-[13px] px-5 py-2.5 rounded-full flex items-center justify-center gap-2 transition-all shadow-md hover:scale-[1.02]">
             <svg class="w-4 h-4 text-red-600 fill-current" viewBox="0 0 24 24">
               <path d="M16.634 8.766L23.999 15.688H15.02L12.012 12.825L16.634 8.766ZM7.366 8.766L0 15.688H8.98L11.988 12.825L7.366 8.766ZM12 0L4.354 7.37L12 14.739L19.646 7.37L12 0Z"/>
             </svg>
@@ -1459,7 +1459,7 @@
           -->
         </div>
 
-        <button type="button" data-close-modal class="bg-forest hover:bg-forest-dark text-white font-bold text-sm px-6 py-2.5 rounded-full transition-all" data-i18n="modal_close">
+        <button type="button" data-close-modal class="bg-forest hover:bg-forest-dark text-white font-medium text-[13px] px-6 py-2.5 rounded-full transition-all" data-i18n="modal_close">
           Close
         </button>
       </div>
@@ -1477,15 +1477,15 @@
       </button>
 
       <div class="pr-8">
-        <span class="inline-block px-3 py-1 rounded-full bg-forest/10 dark:bg-forest/40 text-forest dark:text-amber-brand text-xs font-bold uppercase tracking-wider mb-2" data-i18n="proj2_badge">ERP &amp; BPMN</span>
-        <h3 id="erp-modal-title" class="text-2xl md:text-3xl font-extrabold text-ink dark:text-white" data-i18n="erp_modal_title">ERP Supply Chain Implementation – B2RP Collection</h3>
-        <p class="text-xs font-bold text-amber-contrast dark:text-amber-brand mt-1" data-i18n="erp_modal_role">ERP Specialist &amp; Business Process Analyst • Odoo 17</p>
+        <span class="inline-block px-3 py-1 rounded-full bg-forest/10 dark:bg-forest/40 text-forest dark:text-amber-brand text-[11px] font-medium uppercase tracking-wider mb-2" data-i18n="proj2_badge">ERP &amp; BPMN</span>
+        <h3 id="erp-modal-title" class="text-[1.5rem] md:text-[2rem] font-semibold text-ink dark:text-white leading-tight" data-i18n="erp_modal_title">ERP Supply Chain Implementation – B2RP Collection</h3>
+        <p class="text-[12px] font-medium text-amber-contrast dark:text-amber-brand mt-1" data-i18n="erp_modal_role">ERP Specialist &amp; Business Process Analyst • Odoo 17</p>
       </div>
 
-      <div class="mt-6 space-y-6 text-sm leading-relaxed">
+      <div class="mt-6 space-y-6 text-[13.5px] font-normal leading-relaxed">
         <!-- Problem -->
         <div>
-          <h4 class="font-extrabold text-base mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
+          <h4 class="font-semibold text-[15px] mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             <span data-i18n="erp_problem_title">Problem Statement</span>
           </h4>
@@ -1496,14 +1496,14 @@
 
         <!-- My Role & Execution -->
         <div>
-          <h4 class="font-extrabold text-base mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
+          <h4 class="font-semibold text-[15px] mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             <span data-i18n="erp_my_role_title">My Role &amp; Execution</span>
           </h4>
           <p class="text-slate dark:text-[#9BA9A2] mb-3" data-i18n="erp_my_role_text">
             Designed end-to-end supply chain processes in Odoo 17 Enterprise; structured and aligned Procure-to-Pay (P2P), Order-to-Cash (O2C), and production workflows using BPMN 2.0; and configured PostgreSQL database synchronization.
           </p>
-          <ul class="space-y-2 text-slate dark:text-[#9BA9A2] list-disc list-inside text-xs">
+          <ul class="space-y-2 text-slate dark:text-[#9BA9A2] list-disc list-inside text-[12px]">
             <li data-i18n="erp_f1">Unified Procure-to-Pay (P2P) and Order-to-Cash (O2C) flows with multi-level approvals.</li>
             <li data-i18n="erp_f2">Configured automated Bill of Materials (BOM) and dynamic reordering rules.</li>
             <li data-i18n="erp_f3">Synchronized inventory movements with relational database ledger.</li>
@@ -1512,22 +1512,22 @@
 
         <!-- Result & Verification Metrics -->
         <div>
-          <h4 class="font-extrabold text-base mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
+          <h4 class="font-semibold text-[15px] mb-2 text-forest dark:text-amber-brand flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-amber-brand"></span>
             <span data-i18n="erp_result_title">Key Results &amp; Verification</span>
           </h4>
           <div class="grid grid-cols-3 gap-3 bg-[#F8F8F5] dark:bg-[#162920] p-4 rounded-2xl border border-gray-200/80 dark:border-[#1F3D30] text-center">
             <div>
-              <span class="text-2xl font-black text-forest dark:text-amber-brand block">4</span>
-              <span class="text-[11px] text-slate dark:text-white/70 font-semibold leading-tight block mt-0.5" data-i18n="erp_stat1">4 Core Modules Integrated</span>
+              <span class="text-2xl font-semibold text-forest dark:text-amber-brand block">4</span>
+              <span class="text-[11px] text-slate dark:text-white/70 font-normal leading-tight block mt-0.5" data-i18n="erp_stat1">4 Core Modules Integrated</span>
             </div>
             <div>
-              <span class="text-2xl font-black text-amber-contrast dark:text-amber-brand block">100%</span>
-              <span class="text-[11px] text-slate dark:text-white/70 font-semibold leading-tight block mt-0.5" data-i18n="erp_stat2">Accurate BOM Validation</span>
+              <span class="text-2xl font-semibold text-amber-contrast dark:text-amber-brand block">100%</span>
+              <span class="text-[11px] text-slate dark:text-white/70 font-normal leading-tight block mt-0.5" data-i18n="erp_stat2">Accurate BOM Validation</span>
             </div>
             <div>
-              <span class="text-2xl font-black text-forest dark:text-[#64D8A4] block">100%</span>
-              <span class="text-[11px] text-slate dark:text-white/70 font-semibold leading-tight block mt-0.5" data-i18n="erp_stat3">Business Flow UAT Passed</span>
+              <span class="text-2xl font-semibold text-forest dark:text-[#64D8A4] block">100%</span>
+              <span class="text-[11px] text-slate dark:text-white/70 font-normal leading-tight block mt-0.5" data-i18n="erp_stat3">Business Flow UAT Passed</span>
             </div>
           </div>
         </div>
@@ -1630,7 +1630,7 @@
       </div>
 
       <div class="mt-8 pt-4 border-t border-gray-200 dark:border-[#1F3D30] flex justify-end">
-        <button type="button" data-close-modal class="bg-forest hover:bg-forest-dark text-white font-bold text-sm px-6 py-2.5 rounded-full transition-all" data-i18n="modal_close">
+        <button type="button" data-close-modal class="bg-forest hover:bg-forest-dark text-white font-medium text-[13px] px-6 py-2.5 rounded-full transition-all" data-i18n="modal_close">
           Close
         </button>
       </div>
@@ -1649,11 +1649,11 @@
 
       <div class="pr-8">
         <div class="flex flex-wrap items-center gap-2 mb-2">
-          <span class="inline-block px-3 py-1 rounded-full bg-forest/10 dark:bg-forest/40 text-forest dark:text-amber-brand text-xs font-bold uppercase tracking-wider" data-i18n="proj3_badge">AI &amp; Workflow Automation</span>
-          <span class="inline-block px-2.5 py-1 rounded-full bg-amber-brand text-ink text-[11px] font-black" data-i18n="proj3_badge_group">Group Project • 2 Members</span>
+          <span class="inline-block px-3 py-1 rounded-full bg-forest/10 dark:bg-forest/40 text-forest dark:text-amber-brand text-[11px] font-medium uppercase tracking-wider" data-i18n="proj3_badge">AI &amp; Workflow Automation</span>
+          <span class="inline-block px-2.5 py-1 rounded-full bg-amber-brand text-ink text-[11px] font-medium" data-i18n="proj3_badge_group">Group Project • 2 Members</span>
         </div>
-        <h3 id="b2rp-auto-modal-title" class="text-2xl md:text-3xl font-extrabold text-ink dark:text-white" data-i18n="b2rp_auto_modal_title">Autonomous Procure-to-Pay &amp; RFQ System – B2RP Collection</h3>
-        <p class="text-xs font-bold text-amber-contrast dark:text-amber-brand mt-1" data-i18n="b2rp_auto_modal_role">Automation Engineer • n8n, Google Gemini AI &amp; Gmail API</p>
+        <h3 id="b2rp-auto-modal-title" class="text-[1.5rem] md:text-[2rem] font-semibold text-ink dark:text-white leading-tight" data-i18n="b2rp_auto_modal_title">Autonomous Procure-to-Pay &amp; RFQ System – B2RP Collection</h3>
+        <p class="text-[12px] font-medium text-amber-contrast dark:text-amber-brand mt-1" data-i18n="b2rp_auto_modal_role">Automation Engineer • n8n, Google Gemini AI &amp; Gmail API</p>
       </div>
 
       <div class="mt-6 space-y-6 text-sm leading-relaxed">
@@ -1724,16 +1724,16 @@
           </h4>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 bg-[#F8F8F5] dark:bg-[#162920] p-4 rounded-2xl border border-gray-200/80 dark:border-[#1F3D30] text-center">
             <div>
-              <span class="text-xl font-black text-forest dark:text-[#64D8A4] block" data-i18n="b2rp_auto_res1_val">&lt; 10 sec</span>
-              <span class="text-xs text-slate dark:text-white/70 font-semibold leading-tight block mt-1" data-i18n="b2rp_auto_res1_label">Automated stock scan vs ±30–45 min manual</span>
+              <span class="text-xl font-semibold text-forest dark:text-[#64D8A4] block" data-i18n="b2rp_auto_res1_val">&lt; 10 sec</span>
+              <span class="text-[11.5px] text-slate dark:text-white/70 font-normal leading-tight block mt-1" data-i18n="b2rp_auto_res1_label">Automated stock scan vs ±30–45 min manual</span>
             </div>
             <div>
-              <span class="text-xl font-black text-amber-contrast dark:text-amber-brand block" data-i18n="b2rp_auto_res2_val">AI Smoothing</span>
-              <span class="text-xs text-slate dark:text-white/70 font-semibold leading-tight block mt-1" data-i18n="b2rp_auto_res2_label">Prevents procurement spikes with predictive burn rate</span>
+              <span class="text-xl font-semibold text-amber-contrast dark:text-amber-brand block" data-i18n="b2rp_auto_res2_val">AI Smoothing</span>
+              <span class="text-[11.5px] text-slate dark:text-white/70 font-normal leading-tight block mt-1" data-i18n="b2rp_auto_res2_label">Prevents procurement spikes with predictive burn rate</span>
             </div>
             <div>
-              <span class="text-xl font-black text-forest dark:text-[#64D8A4] block" data-i18n="b2rp_auto_res3_val">0%</span>
-              <span class="text-xs text-slate dark:text-white/70 font-semibold leading-tight block mt-1" data-i18n="b2rp_auto_res3_label">Target RFQ duplication via relational filtering</span>
+              <span class="text-xl font-semibold text-forest dark:text-[#64D8A4] block" data-i18n="b2rp_auto_res3_val">0%</span>
+              <span class="text-[11.5px] text-slate dark:text-white/70 font-normal leading-tight block mt-1" data-i18n="b2rp_auto_res3_label">Target RFQ duplication via relational filtering</span>
             </div>
           </div>
         </div>
@@ -1842,31 +1842,31 @@
           </svg>
         </div>
         <div>
-          <h3 id="cv-modal-title" class="text-xl font-extrabold text-ink dark:text-white" data-i18n="cv_modal_title">Curriculum Vitae</h3>
-          <p class="text-xs text-amber-contrast dark:text-amber-brand font-semibold" data-i18n="cv_modal_subtitle">Information Systems Undergraduate</p>
+          <h3 id="cv-modal-title" class="text-xl font-semibold text-ink dark:text-white" data-i18n="cv_modal_title">Curriculum Vitae</h3>
+          <p class="text-[12px] text-amber-contrast dark:text-amber-brand font-medium" data-i18n="cv_modal_subtitle">Information Systems Undergraduate</p>
         </div>
       </div>
 
-      <div class="space-y-4 my-6 text-sm text-slate dark:text-[#9BA9A2] leading-relaxed">
+      <div class="space-y-4 my-6 text-[13.5px] font-normal text-slate dark:text-[#9BA9A2] leading-relaxed">
         <div class="p-4 bg-[#F8F8F5] dark:bg-[#162920] rounded-2xl border border-gray-200/80 dark:border-[#1F3D30]">
-          <h4 class="font-bold text-ink dark:text-white text-xs uppercase tracking-wider mb-1" data-i18n="cv_summary_title">Professional Summary</h4>
+          <h4 class="font-semibold text-ink dark:text-white text-[11.5px] uppercase tracking-wider mb-1" data-i18n="cv_summary_title">Professional Summary</h4>
           <p data-i18n="cv_summary_text">
             Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. Proficient in Python, SQL, Streamlit, Plotly, and Odoo 17 ERP.
           </p>
         </div>
-        <div class="text-xs space-y-1.5 p-3 rounded-xl bg-white dark:bg-[#112019] border border-gray-200/70 dark:border-[#1F3D30]">
-          <div><strong class="text-ink dark:text-white" data-i18n="cv_meta_email_label">Email:</strong> vickyjunihendri@gmail.com</div>
-          <div><strong class="text-ink dark:text-white" data-i18n="cv_meta_location_label">Location:</strong> <span data-i18n="hero_location">Depok, Indonesia</span></div>
-          <div><strong class="text-ink dark:text-white" data-i18n="cv_meta_gpa_label">GPA:</strong> <span data-i18n="cv_meta_gpa_val">3.84 / 4.00 (UPN Veteran Jakarta)</span></div>
-          <div><strong class="text-ink dark:text-white" data-i18n="cv_meta_grad_label">Expected Graduation:</strong> <span data-i18n="cv_meta_grad_val">2028</span></div>
-          <div><strong class="text-ink dark:text-white" data-i18n="cv_meta_avail_label">Availability:</strong> <span data-i18n="cv_meta_avail_val">Immediately (Onsite / Hybrid)</span></div>
-          <div><strong class="text-ink dark:text-white" data-i18n="cv_meta_format_label">Format:</strong> <span data-i18n="cv_meta_format_val">PDF · Updated Dec 2026</span></div>
+        <div class="text-[12px] space-y-1.5 p-3 rounded-xl bg-white dark:bg-[#112019] border border-gray-200/70 dark:border-[#1F3D30]">
+          <div><strong class="font-medium text-ink dark:text-white" data-i18n="cv_meta_email_label">Email:</strong> vickyjunihendri@gmail.com</div>
+          <div><strong class="font-medium text-ink dark:text-white" data-i18n="cv_meta_location_label">Location:</strong> <span data-i18n="hero_location">Depok, Indonesia</span></div>
+          <div><strong class="font-medium text-ink dark:text-white" data-i18n="cv_meta_gpa_label">GPA:</strong> <span data-i18n="cv_meta_gpa_val">3.84 / 4.00 (UPN Veteran Jakarta)</span></div>
+          <div><strong class="font-medium text-ink dark:text-white" data-i18n="cv_meta_grad_label">Expected Graduation:</strong> <span data-i18n="cv_meta_grad_val">2028</span></div>
+          <div><strong class="font-medium text-ink dark:text-white" data-i18n="cv_meta_avail_label">Availability:</strong> <span data-i18n="cv_meta_avail_val">Immediately (Onsite / Hybrid)</span></div>
+          <div><strong class="font-medium text-ink dark:text-white" data-i18n="cv_meta_format_label">Format:</strong> <span data-i18n="cv_meta_format_val">PDF · Updated Dec 2026</span></div>
         </div>
       </div>
 
       <!-- Action Buttons (Direct PDF Download as Primary) -->
       <div class="flex flex-col sm:flex-row gap-3 pt-2">
-        <a href="assets/cv/Vicky-Juni-Hendri-CV.pdf" download="Vicky-Juni-Hendri-CV.pdf" class="group flex-1 bg-amber-brand hover:bg-amber-soft text-ink font-black text-sm py-3 px-5 rounded-full text-center transition-all shadow-md flex items-center justify-center gap-2">
+        <a href="assets/cv/Vicky-Juni-Hendri-CV.pdf" download="Vicky-Juni-Hendri-CV.pdf" class="group flex-1 bg-amber-brand hover:bg-amber-soft text-ink font-medium text-[13px] py-3 px-5 rounded-full text-center transition-all shadow-md flex items-center justify-center gap-2">
           <svg class="w-4 h-4 stroke-[2.5] transition-transform duration-200 group-hover:translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" stroke-linecap="round" stroke-linejoin="round"></path>
             <polyline points="7 10 12 15 17 10" stroke-linecap="round" stroke-linejoin="round"></polyline>
@@ -1874,7 +1874,7 @@
           </svg>
           <span data-i18n="cv_download_btn">Download CV PDF</span>
         </a>
-        <a href="mailto:vickyjunihendri@gmail.com?subject=Inquiry%20regarding%20Vicky%20Juni%20Hendri%20CV" class="bg-forest hover:bg-forest-dark text-white font-bold text-xs py-3 px-5 rounded-full text-center transition-colors flex items-center justify-center gap-1.5">
+        <a href="mailto:vickyjunihendri@gmail.com?subject=Inquiry%20regarding%20Vicky%20Juni%20Hendri%20CV" class="bg-forest hover:bg-forest-dark text-white font-medium text-[13px] py-3 px-5 rounded-full text-center transition-colors flex items-center justify-center gap-1.5">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
           </svg>
