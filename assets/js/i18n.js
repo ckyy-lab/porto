@@ -38,7 +38,7 @@
       hero_gpa_badge: 'GPA 3.84',
       hero_rotating_badge: 'DATA ANALYSIS • BUSINESS INTELLIGENCE •',
       hero_chip_analyst: 'Data Analyst',
-      hero_chip_bierp: 'BI & ERP',
+      hero_chip_bierp: 'Data & BI',
       
       // Marquee
       marquee_data_analysis: 'Data Analysis',
@@ -385,7 +385,7 @@
       hero_gpa_badge: 'IPK 3,84',
       hero_rotating_badge: 'ANALISIS DATA • BUSINESS INTELLIGENCE •',
       hero_chip_analyst: 'Analis Data',
-      hero_chip_bierp: 'BI & ERP',
+      hero_chip_bierp: 'Data & BI',
       
       // Marquee
       marquee_data_analysis: 'Analisis Data',
