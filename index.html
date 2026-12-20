@@ -271,7 +271,6 @@
                 <!-- Centered Bottom Credential Pill -->
                 <div class="absolute bottom-3 inset-x-3 flex justify-center">
                   <div class="bg-forest/90 dark:bg-[#0A2218]/95 backdrop-blur-md text-white text-[11px] sm:text-[11.5px] px-3.5 py-2 rounded-full flex items-center justify-center gap-2 border border-white/40 dark:border-white/15 shadow-sm max-w-full">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0" aria-hidden="true"></span>
                     <span class="font-medium truncate" data-i18n="hero_univ_badge">Information Systems @ UPNVJ</span>
                     <span class="text-white/40 shrink-0" aria-hidden="true">|</span>
                     <span class="text-amber-brand font-semibold shrink-0" data-i18n="hero_gpa_badge">GPA 3.84</span>
@@ -290,41 +289,132 @@
       </div>
     </section>
 
-    <!-- MARQUEE STRIP SECTION -->
-    <div class="relative w-full bg-amber-brand py-4.5 overflow-hidden border-y-2 border-ink dark:border-amber-soft select-none">
-      <div class="flex whitespace-nowrap animate-marquee">
+    <!-- SCROLLING LOGO WALL SECTION -->
+    <section class="relative w-full py-7 md:py-9 overflow-hidden select-none bg-white dark:bg-[#101C16] transition-colors" aria-label="Core Capabilities">
+      <!-- Subtle edge fade masks -->
+      <div class="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-28 bg-gradient-to-r from-white dark:from-[#101C16] to-transparent z-10"></div>
+      <div class="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-28 bg-gradient-to-l from-white dark:from-[#101C16] to-transparent z-10"></div>
+
+      <div class="flex w-max whitespace-nowrap animate-marquee">
         <!-- Set 1 -->
-        <div class="flex items-center space-x-8 text-ink text-lg md:text-xl font-semibold uppercase tracking-wider px-4">
-          <span data-i18n="marquee_data_analysis">Data Analysis</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_bi">Business Intelligence</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_erp">ERP Implementation</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_process">Process Modeling</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_supply">Supply Chain</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_etl">ETL &amp; Dashboarding</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_data_analysis">Data Analysis</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_bi">Business Intelligence</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_erp">ERP Implementation</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_process">Process Modeling</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_supply">Supply Chain</span><span class="text-forest font-bold">✳</span>
+        <div class="flex items-center gap-10 md:gap-14 pr-10 md:pr-14">
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 3v18h18"></path>
+              <path d="M7 16v-4"></path>
+              <path d="M12 16V8"></path>
+              <path d="M17 16v-6"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_data_analysis">Data Analysis</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+              <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_bi">Business Intelligence</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_erp">ERP Implementation</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="6" height="6" rx="1"></rect>
+              <rect x="15" y="15" width="6" height="6" rx="1"></rect>
+              <path d="M9 6h4a2 2 0 0 1 2 2v7"></path>
+              <path d="M15 15l-3-3"></path>
+              <path d="M15 15l3-3"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_process">Process Modeling</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path>
+              <path d="m3.3 7 8.7 5 8.7-5"></path>
+              <path d="M12 22V12"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_supply">Supply Chain</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+              <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+              <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_etl">ETL &amp; Dashboarding</span>
+          </div>
         </div>
-        <!-- Set 2 (for seamless loop) -->
-        <div class="flex items-center space-x-8 text-ink text-lg md:text-xl font-semibold uppercase tracking-wider px-4">
-          <span data-i18n="marquee_data_analysis">Data Analysis</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_bi">Business Intelligence</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_erp">ERP Implementation</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_process">Process Modeling</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_supply">Supply Chain</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_etl">ETL &amp; Dashboarding</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_data_analysis">Data Analysis</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_bi">Business Intelligence</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_erp">ERP Implementation</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_process">Process Modeling</span><span class="text-forest font-bold">✳</span>
-          <span data-i18n="marquee_supply">Supply Chain</span><span class="text-forest font-bold">✳</span>
+
+        <!-- Set 2 (seamless loop duplicate) -->
+        <div class="flex items-center gap-10 md:gap-14 pr-10 md:pr-14" aria-hidden="true">
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"></path>
+              <path d="M7 16v-4"></path>
+              <path d="M12 16V8"></path>
+              <path d="M17 16v-6"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_data_analysis">Data Analysis</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+              <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_bi">Business Intelligence</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_erp">ERP Implementation</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="6" height="6" rx="1"></rect>
+              <rect x="15" y="15" width="6" height="6" rx="1"></rect>
+              <path d="M9 6h4a2 2 0 0 1 2 2v7"></path>
+              <path d="M15 15l-3-3"></path>
+              <path d="M15 15l3-3"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_process">Process Modeling</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path>
+              <path d="m3.3 7 8.7 5 8.7-5"></path>
+              <path d="M12 22V12"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_supply">Supply Chain</span>
+          </div>
+
+          <div class="group flex items-center gap-3 text-slate/80 dark:text-[#8FA59A] hover:text-forest dark:hover:text-amber-brand transition-colors duration-200">
+            <svg class="w-5 h-5 shrink-0 text-forest/75 dark:text-amber-brand/80 group-hover:text-forest dark:group-hover:text-amber-brand transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+              <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+              <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
+            </svg>
+            <span class="text-[15px] md:text-[16px] font-semibold tracking-tight" data-i18n="marquee_etl">ETL &amp; Dashboarding</span>
+          </div>
         </div>
       </div>
-      <!-- Diagonal Forest Green Wedge Accent at Bottom Right -->
-      <div class="absolute -right-4 -bottom-6 w-16 h-16 bg-forest dark:bg-[#0A2218] rotate-45 pointer-events-none hidden md:block"></div>
-    </div>
+    </section>
 
     <!-- SECTION 1: ABOUT & KPI BADGE CARDS (01) -->
     <section class="py-14 lg:py-16 max-w-6xl mx-auto px-6" id="about">

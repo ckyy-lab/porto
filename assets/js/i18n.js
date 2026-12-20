@@ -40,7 +40,7 @@
       hero_chip_analyst: 'Data Analyst',
       hero_chip_bierp: 'Data & BI',
       
-      // Marquee
+      // Marquee / Logo Wall
       marquee_data_analysis: 'Data Analysis',
       marquee_bi: 'Business Intelligence',
       marquee_erp: 'ERP Implementation',
@@ -387,7 +387,7 @@
       hero_chip_analyst: 'Analis Data',
       hero_chip_bierp: 'Data & BI',
       
-      // Marquee
+      // Marquee / Logo Wall
       marquee_data_analysis: 'Analisis Data',
       marquee_bi: 'Business Intelligence',
       marquee_erp: 'Implementasi ERP',
