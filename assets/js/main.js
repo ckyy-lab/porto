@@ -95,12 +95,19 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function animateCounters() {
+    const prefersReducedMotion =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReducedMotion) {
+      updateCountersForLanguage(document.documentElement.lang);
+      return;
+    }
+
     const counterElements = document.querySelectorAll('.kpi-counter');
     counterElements.forEach((counter) => {
       const target = parseFloat(counter.getAttribute('data-target'));
       const isDecimal = counter.getAttribute('data-decimal') === 'true';
       const suffix = counter.getAttribute('data-suffix') || '';
-      const duration = 1600;
+      const duration = 500;
       const start = 0;
       const startTime = performance.now();
 
