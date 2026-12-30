@@ -168,8 +168,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const modal = document.getElementById(modalId);
     if (!modal) return;
     lastFocusedElement = triggerEl || document.activeElement;
-    modal.classList.remove('hidden');
+    modal.classList.remove('hidden', 'modal-enter');
     modal.classList.add('flex');
+    // Force reflow so enter animation replays smoothly on each open
+    void modal.offsetWidth;
+    modal.classList.add('modal-enter');
+    const modalPanel = modal.firstElementChild;
+    if (modalPanel) {
+      modalPanel.classList.remove('modal-content-enter');
+      void modalPanel.offsetWidth;
+      modalPanel.classList.add('modal-content-enter');
+    }
     document.body.style.overflow = 'hidden';
 
     // Focus close button or first focusable element for accessibility
@@ -338,12 +347,14 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!labelSpan) return;
       const isIndonesian = document.documentElement.lang === 'id';
       labelSpan.textContent = isIndonesian ? 'Tersalin!' : 'Copied!';
+      copyEmailBtn.classList.add('is-copied');
 
       if (resetTimer) clearTimeout(resetTimer);
       resetTimer = setTimeout(() => {
         const currentLang = document.documentElement.lang === 'id' ? 'id' : 'en';
         const dict = window.i18nManager ? window.i18nManager.getDictionary(currentLang) : null;
         labelSpan.textContent = (dict && dict.footer_copy_email) || (currentLang === 'id' ? 'Salin Email' : 'Copy Email');
+        copyEmailBtn.classList.remove('is-copied');
         resetTimer = null;
       }, 2000);
     }
@@ -364,6 +375,55 @@ document.addEventListener('DOMContentLoaded', () => {
         showCopiedFeedback();
       }
     });
+  }
+
+  // 7. Navbar Scroll Elevation
+  const siteHeader = document.querySelector('header');
+
+  function updateScrollUI() {
+    if (siteHeader) {
+      siteHeader.classList.toggle('is-scrolled', window.scrollY > 40);
+    }
+  }
+
+  window.addEventListener('scroll', updateScrollUI, { passive: true });
+  updateScrollUI();
+
+  // 8. Staggered Scroll Reveal Microinteraction
+  const prefersReducedMotion =
+    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const revealTargets = document.querySelectorAll(
+    '#about .bg-forest, .project-card, #achievement > div, #experience .space-y-6 > div, #certificates .grid > *, #skills .grid > *'
+  );
+
+  revealTargets.forEach((el) => {
+    el.classList.add('reveal-item');
+    const parent = el.parentElement;
+    if (parent) {
+      const index = Array.from(parent.children).indexOf(el);
+      if (index > 0 && index < 6) {
+        el.style.setProperty('--reveal-delay', `${index * 70}ms`);
+      }
+    }
+  });
+
+  if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+    revealTargets.forEach((el) => el.classList.add('is-visible'));
+  } else {
+    const revealObserver = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+    );
+
+    revealTargets.forEach((el) => revealObserver.observe(el));
   }
 
   // Open modal from URL query parameter (e.g. ?modal=modal-mbg)

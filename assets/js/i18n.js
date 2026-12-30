@@ -27,8 +27,8 @@
       
       // Hero
       hero_badge: 'Hello There!',
-      hero_headline: 'I\'m <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Information Systems Student Focused on <span class="whitespace-nowrap">Data &amp; BI.</span>',
-      hero_bio: 'Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. I turn operational data into KPI dashboards and insights using Python, SQL, and BI tools.',
+      hero_headline: 'I\'m <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Information Systems Student Focused on <span class="whitespace-nowrap">Data &amp; Automation.</span>',
+      hero_bio: 'Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, process analysis, and workflow automation. I turn operational data into KPI dashboards, automated workflows, and actionable insights using Python, SQL, BI tools, and n8n.',
       hero_location: 'South Jakarta, Indonesia',
       hero_availability: 'Available immediately · Onsite / Hybrid',
       hero_cta_projects: 'View My Projects',
@@ -232,7 +232,6 @@
       // Footer
       footer_tag: 'Let\'s Collaborate',
       footer_heading: 'Let\'s turn data into <span class="italic text-amber-brand">decisions.</span>',
-      footer_desc: 'Open for internships, Business Intelligence analyst roles, and process modeling collaborations.',
       footer_internship_note: 'Open to Data, BI & Business Process internships — available immediately (Onsite / Hybrid).',
       footer_copy_email: 'Copy Email',
       footer_credits: 'Designed with "The Friendly Analyst" System • Inter & Tailwind',
@@ -374,8 +373,8 @@
       
       // Hero
       hero_badge: 'Halo Semuanya!',
-      hero_headline: 'Saya <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Mahasiswa Sistem Informasi Fokus pada <span class="whitespace-nowrap">Data &amp; BI.</span>',
-      hero_bio: 'Mahasiswa S1 Sistem Informasi dengan pengalaman langsung dalam analisis data, Business Intelligence, dan analisis proses bisnis. Saya mentransformasikan data operasional menjadi dasbor KPI dan wawasan strategis menggunakan Python, SQL, dan tools BI.',
+      hero_headline: 'Saya <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Mahasiswa Sistem Informasi Fokus pada <span class="whitespace-nowrap">Data &amp; Otomasi.</span>',
+      hero_bio: 'Mahasiswa S1 Sistem Informasi dengan pengalaman langsung dalam analisis data, Business Intelligence, analisis proses, dan otomasi alur kerja. Saya mentransformasikan data operasional menjadi dasbor KPI, alur kerja otomatis, dan wawasan yang dapat ditindaklanjuti menggunakan Python, SQL, tools BI, dan n8n.',
       hero_location: 'Jakarta Selatan, Indonesia',
       hero_availability: 'Siap mulai segera · Onsite / Hybrid',
       hero_cta_projects: 'Lihat Proyek Saya',
@@ -579,7 +578,6 @@
       // Footer
       footer_tag: 'Mari Berkolaborasi',
       footer_heading: 'Mari ubah data menjadi <span class="italic text-amber-brand">keputusan.</span>',
-      footer_desc: 'Terbuka untuk posisi magang, peran analis Business Intelligence, dan kolaborasi pemodelan proses bisnis.',
       footer_internship_note: 'Terbuka untuk magang Data, BI & Proses Bisnis — siap mulai secepatnya (Onsite / Hybrid).',
       footer_copy_email: 'Salin Email',
       footer_credits: 'Dirancang dengan Sistem "The Friendly Analyst" • Inter & Tailwind',

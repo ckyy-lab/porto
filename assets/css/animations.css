@@ -102,6 +102,107 @@
   animation: modalContentPopIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
+/* Floating Navbar Scrolled State */
+header nav {
+  transition: padding 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.25s ease,
+              background-color 0.3s ease,
+              border-color 0.3s ease;
+}
+
+header.is-scrolled nav {
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+  box-shadow: 0 14px 36px rgba(18, 67, 46, 0.26);
+}
+
+html.dark header.is-scrolled nav {
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.72);
+}
+
+/* Scroll Reveal Entrance */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Tactile Press Microinteraction */
+.theme-toggle-btn:active,
+.lang-btn:active,
+#copy-email-btn:active,
+#back-to-top:active {
+  transform: scale(0.94);
+}
+
+.theme-toggle-btn:hover .theme-moon-icon {
+  transform: rotate(-16deg);
+}
+
+.theme-toggle-btn:hover .theme-sun-icon {
+  transform: rotate(35deg);
+}
+
+.theme-toggle-btn svg {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Project Card Metric Tile & CTA Microinteractions */
+.project-card {
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 168, 0, 0.45);
+}
+
+.project-card .metric-tile {
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.22s ease;
+}
+
+.project-card .metric-tile:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 168, 0, 0.55);
+}
+
+.project-cta-btn {
+  transition: background-color 0.22s ease,
+              transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.22s ease;
+}
+
+.project-cta-btn:active {
+  transform: scale(0.98);
+}
+
+.project-cta-btn svg {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-cta-btn:hover svg {
+  transform: translateX(4px);
+}
+
+/* Copy Email Success Flash */
+#copy-email-btn.is-copied {
+  background-color: #10B981 !important;
+  color: #FFFFFF !important;
+  border-color: #10B981 !important;
+  transform: scale(1.03);
+}
+
 /* Reduced Motion for Accessibility */
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -124,6 +225,10 @@
   .modal-enter,
   .modal-content-enter {
     animation: none !important;
+    transform: none !important;
+  }
+  .reveal-item {
+    opacity: 1 !important;
     transform: none !important;
   }
 }

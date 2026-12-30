@@ -6,7 +6,9 @@
   <title data-i18n="page_title">Vicky Juni Hendri – Data &amp; BI Portfolio</title>
   <meta name="description" content="Portfolio of Vicky Juni Hendri – Information Systems student specializing in Data Analysis, Business Intelligence, and ERP Process Modeling." data-i18n="meta_description">
   <link rel="canonical" href="https://ckyy-lab.github.io/">
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
 
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
@@ -205,12 +207,12 @@
 
           <!-- Headline (with accessible contrast on light background) -->
           <h1 class="text-ink dark:text-white text-[2.25rem] sm:text-[2.75rem] lg:text-[3.25rem] xl:text-[3.5rem] font-semibold leading-[1.15] tracking-tight" data-i18n-html="hero_headline">
-            I'm <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Information Systems Student Focused on <span class="whitespace-nowrap">Data &amp; BI.</span>
+            I'm <span class="italic text-amber-contrast dark:text-amber-brand">Vicky Juni Hendri</span>, Information Systems Student Focused on <span class="whitespace-nowrap">Data &amp; Automation.</span>
           </h1>
 
           <!-- Bio Paragraph -->
           <p class="text-slate dark:text-[#9BA9A2] text-[14px] lg:text-[15px] leading-relaxed max-w-xl font-normal" data-i18n="hero_bio">
-            Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, and process analysis. I turn operational data into KPI dashboards and insights using Python, SQL, and BI tools.
+            Information Systems undergraduate with hands-on experience in data analysis, Business Intelligence, process analysis, and workflow automation. I turn operational data into KPI dashboards, automated workflows, and actionable insights using Python, SQL, BI tools, and n8n.
           </p>
 
           <!-- Location & Availability Badges -->
@@ -550,7 +552,7 @@
         <!-- 3 Projects Cards Grid -->
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
           <!-- Project 1: MBG Dashboard (With Real Screenshots / Graceful Fallback) -->
-          <div class="bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 group">
+          <div class="project-card bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl group">
             <!-- Mockup / Real Screenshot Header -->
             <div class="h-52 lg:h-56 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
               <!-- Real Project Cover Background -->
@@ -583,11 +585,11 @@
               <div class="mt-auto space-y-4">
                 <!-- Metric Summary Strip (Consistent & Verified) -->
                 <div class="grid grid-cols-2 gap-2">
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj1_stat1_label">Records</span>
                     <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4] mt-0.5" data-i18n="proj1_stat1_val">5,000+</span>
                   </div>
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj1_stat3_label">Provinces</span>
                     <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4] mt-0.5">38</span>
                   </div>
@@ -597,7 +599,7 @@
                   <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Pandas</span>
                   <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Streamlit</span>
                 </div>
-                <button type="button" data-open-modal="modal-mbg" aria-label="View MBG Dashboard Case Study" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
+                <button type="button" data-open-modal="modal-mbg" aria-label="View MBG Dashboard Case Study" class="project-cta-btn inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
                   <span data-i18n="proj_cta">View Case Study</span>
                   <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -608,7 +610,7 @@
           </div>
 
           <!-- Project 2: ERP Implementation -->
-          <div class="bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 group">
+          <div class="project-card bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl group">
             <!-- Mockup / Real Screenshot Header -->
             <div class="h-52 lg:h-56 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
               <!-- Real Project Cover Background -->
@@ -641,15 +643,15 @@
               <div class="mt-auto space-y-4">
                 <!-- Metric Summary Strip (Verified ERP Results) -->
                 <div class="grid grid-cols-3 gap-2">
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj2_stat1_label">Core Modules</span>
                     <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4] mt-0.5">4</span>
                   </div>
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj2_stat2_label">BOM Validation</span>
                     <span class="text-[14px] font-semibold text-amber-brand mt-0.5">100%</span>
                   </div>
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj2_stat3_label">Business UAT</span>
                     <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4] mt-0.5">100%</span>
                   </div>
@@ -659,7 +661,7 @@
                   <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">PostgreSQL</span>
                   <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">BPMN 2.0</span>
                 </div>
-                <button type="button" data-open-modal="modal-erp" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm">
+                <button type="button" data-open-modal="modal-erp" class="project-cta-btn inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
                   <span data-i18n="proj_cta">View Case Study</span>
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                     <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -670,7 +672,7 @@
           </div>
 
           <!-- Project 3: Autonomous Procure-to-Pay & RFQ System -->
-          <div class="bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 group">
+          <div class="project-card bg-[#F8F8F5] dark:bg-[#15251E] rounded-[24px] border border-gray-200 dark:border-[#1F3D30] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl group">
             <!-- Real n8n Workflow Cover Screenshot Header -->
             <div class="h-52 lg:h-56 p-5 flex flex-col justify-between relative overflow-hidden border-b border-gray-200 dark:border-[#1F3D30] bg-[#0E1A14]">
               <!-- Real Project Cover Background -->
@@ -704,25 +706,25 @@
               <div class="mt-auto space-y-4">
                 <!-- Metric Summary Strip -->
                 <div class="grid grid-cols-3 gap-2">
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj3_stat1_label">Core Materials</span>
                     <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4] mt-0.5">10</span>
                   </div>
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj3_stat2_label">n8n Workflows</span>
                     <span class="text-[14px] font-semibold text-amber-brand mt-0.5">2</span>
                   </div>
-                  <div class="bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
+                  <div class="metric-tile bg-white dark:bg-[#112019] p-2.5 rounded-xl text-center border border-gray-200/70 dark:border-[#1F3D30] flex flex-col items-center justify-center min-h-[60px]">
                     <span class="text-[11px] font-normal text-slate dark:text-white/60 leading-tight block" data-i18n="proj3_stat3_label">Duplicate RFQ</span>
                     <span class="text-[14px] font-semibold text-forest dark:text-[#64D8A4] mt-0.5">0%</span>
                   </div>
                 </div>
                 <div class="flex flex-wrap gap-2">
                   <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">n8n</span>
-                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Google Gemini AI</span>
+                  <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">JavaScript</span>
                   <span class="bg-forest dark:bg-[#0A2419] text-white text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-forest-light/40">Docker</span>
                 </div>
-                <button type="button" data-open-modal="modal-b2rp-auto" aria-label="View Autonomous Procure-to-Pay &amp; RFQ Case Study" class="inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full transition-all duration-200 border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
+                <button type="button" data-open-modal="modal-b2rp-auto" aria-label="View Autonomous Procure-to-Pay &amp; RFQ Case Study" class="project-cta-btn inline-flex items-center justify-between w-full bg-forest hover:bg-forest-dark dark:bg-[#0F2A1E] dark:hover:bg-forest text-white font-medium text-[13px] px-6 py-3 rounded-full border border-[#1b563d] dark:border-[#1E4E37] shadow-sm cursor-pointer">
                   <span data-i18n="proj_cta">View Case Study</span>
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
@@ -1092,6 +1094,7 @@
             <div class="flex flex-wrap gap-2">
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">SQL</span>
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Python</span>
+              <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">JavaScript</span>
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Pandas</span>
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Streamlit</span>
               <span class="bg-[#F8F8F5] dark:bg-[#172B22] text-forest dark:text-[#76E4B1] font-medium text-[11.5px] px-3 py-1.5 rounded-full border border-gray-200 dark:border-[#214334]">Plotly</span>
@@ -1200,9 +1203,6 @@
           <h2 class="text-[2rem] md:text-[2.75rem] font-semibold tracking-tight leading-tight" data-i18n-html="footer_heading">
             Let's turn data into <span class="italic text-amber-brand">decisions.</span>
           </h2>
-          <p class="text-white/70 text-[14px] md:text-[15px] font-normal" data-i18n="footer_desc">
-            Open for internships, Business Intelligence analyst roles, and process modeling collaborations.
-          </p>
         </div>
 
         <div class="flex flex-col items-stretch lg:items-end gap-3">
