@@ -10,7 +10,7 @@
 
   const translations = {
     en: {
-      page_title: 'Vicky Juni Hendri – Data & BI Portfolio',
+      page_title: 'Vicky Juni Hendri – Portfolio',
       meta_description: 'Portfolio of Vicky Juni Hendri – Information Systems student specializing in Data Analysis, Business Intelligence, and ERP Process Modeling.',
       
       // Navbar
@@ -358,7 +358,7 @@
     },
     
     id: {
-      page_title: 'Vicky Juni Hendri – Portofolio Data & BI',
+      page_title: 'Vicky Juni Hendri – Portofolio',
       meta_description: 'Portofolio Vicky Juni Hendri – Mahasiswa Sistem Informasi dengan spesialisasi Analisis Data, Business Intelligence, dan Pemodelan Proses ERP.',
       
       // Navbar
